@@ -4,8 +4,8 @@
   backup.manifest = {
   "schemaVersion": 1,
   "workspaceId": "senkolib",
-  "exportedAt": "2026-10-26T12:59:05.263Z",
-  "dataVersion": 39,
+  "exportedAt": "2026-11-04T12:02:47.945Z",
+  "dataVersion": 50,
   "features": [
     "biblioteca",
     "colecoes",
@@ -13,10 +13,10 @@
   ],
   "counts": {
     "bibliotecaLayouts": 38,
-    "bibliotecaVariants": 12,
-    "bibliotecaAnalyses": 1,
+    "bibliotecaVariants": 11,
+    "bibliotecaAnalyses": 2,
     "collections": 5,
-    "collectionLayouts": 51,
+    "collectionLayouts": 53,
     "groups": 5,
     "copyBaseTemplates": 1,
     "teamNoteSections": 1,

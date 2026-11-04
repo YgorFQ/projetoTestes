@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "workspaceId": "senkolib",
-  "exportedAt": "2026-10-26T12:59:05.263Z",
-  "dataVersion": 39,
+  "exportedAt": "2026-11-04T12:02:47.945Z",
+  "dataVersion": 50,
   "files": [
     "backup/data/workspaces/senkolib/bibliotecaLayouts/1ylS1MZZx8Kqiypo5cSu.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/1ylS1MZZx8Kqiypo5cSu/revisions/UfD9pT1cJb6ayQP4j9nR.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH.json",
+    "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/revisions/W0ytKk9FfP9EHZ1AYtb6.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/revisions/wsWCQX0J0Azz1YIEGOVd.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/variants/YCKlLQluSqFqlIZlqdL8.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/variants/YCKlLQluSqFqlIZlqdL8/revisions/M2LDMpPTxQEa8DCxU1xI.json",
@@ -43,8 +44,6 @@
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-14/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/revisions/legacy-import-v1.json",
-    "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/variants/varicao-1.json",
-    "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/variants/varicao-1/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-16.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-16/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-17.json",
@@ -80,6 +79,8 @@
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-27/variants/variante-1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-27/variants/variante-1/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28.json",
+    "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28/analysis/current.json",
+    "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28/revisions/aocy50LS56nhcXDbqnP7.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-3.json",
     "backup/data/workspaces/senkolib/bibliotecaLayouts/section-3/revisions/legacy-import-v1.json",
@@ -119,6 +120,12 @@
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes.json",
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/Dx7z99Yqchra4ptPLivd.json",
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/Dx7z99Yqchra4ptPLivd/revisions/9iBMaWkD3rgKYH9EnC19.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/SZciDjqtcD2bmJ6wIm7H.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/SZciDjqtcD2bmJ6wIm7H/revisions/fs3xri45r11yBmQCVOQp.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/lkYGgkeMBkxidkb886Cb.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/oyFiFzzWhMTkDawJqbfG.json",
+    "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/yjlRkRrRvX3itg2sMf0z.json",
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/modelo2.json",
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/modelo2/revisions/legacy-import-v1.json",
     "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/padrao-4.json",
@@ -230,7 +237,7 @@
     "backup/data/workspaces/senkolib/groups/selecao-francesa.json",
     "backup/data/workspaces/senkolib/groups/ygor.json",
     "backup/data/workspaces/senkolib/settings/copyBase.json",
-    "backup/data/workspaces/senkolib/teamNoteSections/lista-de-fazeres-17d59300e92b.json",
-    "backup/data/workspaces/senkolib/teamNoteSections/lista-de-fazeres-17d59300e92b/pages/nova-pagina-63498db66b5a.json"
+    "backup/data/workspaces/senkolib/teamNoteSections/prompts-testes-cdd42ef307f0.json",
+    "backup/data/workspaces/senkolib/teamNoteSections/prompts-testes-cdd42ef307f0/pages/nova-pagina-40e6dbb244c2.json"
   ]
 }
