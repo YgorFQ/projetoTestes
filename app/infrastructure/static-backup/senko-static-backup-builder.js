@@ -163,6 +163,7 @@
     var bibliotecaLayouts = [];
     var bibliotecaAnalyses = {};
     var bibliotecaVariants = [];
+    var bibliotecaHistory = Object.create(null);
     var collections = [];
     var collectionLayouts = [];
     var groups = [];
@@ -172,12 +173,24 @@
 
     Object.keys(files).sort().forEach(function (path) {
       if (path.indexOf(workspaceRoot) !== 0 || !path.endsWith('.json')) return;
-      if (path.indexOf('/revisions/') !== -1) return;
 
       var relativePath = path.slice(workspaceRoot.length, -5);
       var segments = relativePath.split('/');
       var data = parseJson(files[path], path);
       if (data.deleting) return;
+
+      if (segments[0] === 'bibliotecaLayouts' &&
+          ((segments.length === 4 && segments[2] === 'revisions') ||
+           (segments.length === 6 && segments[2] === 'variants' && segments[4] === 'revisions'))) {
+        var key = JSON.stringify(segments.length === 4 ? [segments[1]] : [segments[1], segments[3]]);
+        if (!bibliotecaHistory[key]) bibliotecaHistory[key] = [];
+        // Projecao publica: nunca exporta autoria nem codigo de revisoes antigas.
+        bibliotecaHistory[key].push({ id: data.revisionId || segments[segments.length - 1],
+          calver: data.calver || '', description: data.description || '',
+          createdAt: data.createdAt || null, legacy: !data.calver });
+        return;
+      }
+      if (path.indexOf('/revisions/') !== -1) return;
 
       if (segments[0] === 'groups' && segments.length === 2) {
         groups.push(publicGroup(segments[1], data));
@@ -220,6 +233,13 @@
     bibliotecaLayouts.forEach(function (layout) {
       if (bibliotecaAnalyses[layout.id]) layout.analysis = bibliotecaAnalyses[layout.id];
     });
+    var historyKeys = Object.create(null);
+    bibliotecaLayouts.forEach(function (layout) { historyKeys[JSON.stringify([layout.id])] = true; });
+    bibliotecaVariants.forEach(function (variant) { historyKeys[JSON.stringify([variant.layoutId, variant.id])] = true; });
+    Object.keys(bibliotecaHistory).forEach(function (key) {
+      if (!historyKeys[key]) delete bibliotecaHistory[key];
+      else bibliotecaHistory[key].sort(function (a, b) { return String(b.createdAt).localeCompare(String(a.createdAt)); });
+    });
     bibliotecaLayouts.sort(compareByName);
     bibliotecaVariants.sort(compareByName);
     collections.sort(compareByName);
@@ -257,7 +277,8 @@
       biblioteca: {
         layouts: bibliotecaLayouts,
         variants: bibliotecaVariants,
-        copyBase: copyBase
+        copyBase: copyBase,
+        history: bibliotecaHistory
       },
       colecoes: {
         collections: collections,

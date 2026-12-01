@@ -562,6 +562,540 @@
     "id": "copyBase",
     "html": "<div class=\"lp-container\">\n    <!-- ---------------------------------------- ÁREA PARA COLOCAR STYLES ----------------------------------------------------------- -->\n    <link rel=\"stylesheet\" href=\"https://imgprd.martinsatacado.com.br/catalogoimg/catalogo/style-faq-padrao.css\">\n    <link rel=\"stylesheet\" href=\"https://imgprd.martinsatacado.com.br/catalogoimg/catalogo/style-html-padrao.css\">\n\n    <!-- ----------------------------------------------------------------------------------------------------------------------------- -->\n    <article class=\"pdp\" id=\"pdp\" aria-label=\"Conteúdo rico do produto\"> <!-- HTML fica dentro dessa diiiiiiiiiiv PDP -->\n\n\n\n        <p style=\"color: #8a8a8a; font-size: clamp(1rem, 2vw, 1.2rem); text-wrap: pretty;\n            text-align: center; padding: 30px 0;\">\n            IMAGENS MERAMENTE ILUSTRATIVAS\n        </p>\n\n        <!-- Área de FAQ -->\n        <section id=\"faq-section\" aria-label=\"Perguntas frequentes\">\n            <div id=\"faq-section__header\">\n                <h2 id=\"faq-section__title\" id=\"faq-section-title\">Título Principal</h2>\n                <p id=\"faq-section__subtitle\">Sub-título</p>\n            </div>\n            <ul id=\"faq-section__list\">\n                <li id=\"faq-section__item\">\n                    <details id=\"faq-section__item\">\n                        <summary>\n                            <h3 id=\"faq-section__q-text\">Pergunta</h3>\n                            <span id=\"faq-section__icon\" aria-hidden=\"true\"></span>\n                        </summary>\n                        <div id=\"faq-section__a-inner\">\n                            <p id=\"faq-section__a-text\">Resposta</p>\n                        </div>\n                    </details>\n                </li>\n                <li id=\"faq-section__item\">\n                    <details id=\"faq-section__item\">\n                        <summary>\n                            <h3 id=\"faq-section__q-text\">Pergunta</h3>\n                            <span id=\"faq-section__icon\" aria-hidden=\"true\"></span>\n                        </summary>\n                        <div id=\"faq-section__a-inner\">\n                            <p id=\"faq-section__a-text\">Resposta</p>\n                        </div>\n                    </details>\n                </li>\n                <li id=\"faq-section__item\">\n                    <details id=\"faq-section__item\">\n                        <summary>\n                            <h3 id=\"faq-section__q-text\">Pergunta</h3>\n                            <span id=\"faq-section__icon\" aria-hidden=\"true\"></span>\n                        </summary>\n                        <div id=\"faq-section__a-inner\">\n                            <p id=\"faq-section__a-text\">Resposta</p>\n                        </div>\n                    </details>\n                </li>\n                <li id=\"faq-section__item\">\n                    <details id=\"faq-section__item\">\n                        <summary>\n                            <h3 id=\"faq-section__q-text\">Pergunta</h3>\n                            <span id=\"faq-section__icon\" aria-hidden=\"true\"></span>\n                        </summary>\n                        <div id=\"faq-section__a-inner\">\n                            <p id=\"faq-section__a-text\">Resposta</p>\n                        </div>\n                    </details>\n                </li>\n                <li id=\"faq-section__item\">\n                    <details id=\"faq-section__item\">\n                        <summary>\n                            <h3 id=\"faq-section__q-text\">Pergunta</h3>\n                            <span id=\"faq-section__icon\" aria-hidden=\"true\"></span>\n                        </summary>\n                        <div id=\"faq-section__a-inner\">\n                            <p id=\"faq-section__a-text\">Resposta</p>\n                        </div>\n                    </details>\n                </li>\n            </ul>\n        </section>\n\n    </article>\n</div>",
     "version": 1
+  },
+  "history": {
+    "[\"1ylS1MZZx8Kqiypo5cSu\"]": [
+      {
+        "id": "UfD9pT1cJb6ayQP4j9nR",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-09-02T14:23:41.948Z",
+        "legacy": true
+      }
+    ],
+    "[\"5zlr987NQG00uWJaGKTH\"]": [
+      {
+        "id": "W0ytKk9FfP9EHZ1AYtb6",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-10-26T13:17:23.569Z",
+        "legacy": true
+      },
+      {
+        "id": "wsWCQX0J0Azz1YIEGOVd",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-24T14:36:08.470Z",
+        "legacy": true
+      }
+    ],
+    "[\"5zlr987NQG00uWJaGKTH\",\"YCKlLQluSqFqlIZlqdL8\"]": [
+      {
+        "id": "M2LDMpPTxQEa8DCxU1xI",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-24T16:23:27.173Z",
+        "legacy": true
+      }
+    ],
+    "[\"LWLDWetI3fVgD0Z3hqsf\"]": [
+      {
+        "id": "aqNXpozAOu4yQXyHyXyB",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-10-26T12:58:50.471Z",
+        "legacy": true
+      }
+    ],
+    "[\"OHMfwMDRXJPzzWPucyBW\"]": [
+      {
+        "id": "TxhxcHvHLREZWUUE0qfF",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-20T14:30:00.311Z",
+        "legacy": true
+      }
+    ],
+    "[\"qAXLOZHnkJeHggXz0TEg\"]": [
+      {
+        "id": "kaBVFJXjwMQGsHRdOKvG",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-17T16:20:44.265Z",
+        "legacy": true
+      }
+    ],
+    "[\"section 39.1 (caderno)\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ],
+    "[\"section 39.2 (caderno)\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section 39.3 (caderno)\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-1\"]": [
+      {
+        "id": "5cx3KS7AIayPLtqCL8C7",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-26T14:47:13.687Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-1\",\"variacao1\"]": [
+      {
+        "id": "9FSH35Z6cQlWtX9px9Lj",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-26T14:47:57.048Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-10\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-10\",\"variao-1-animado\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-11\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-12\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-13\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-14\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-15\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-16\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-17\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-19\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-2\"]": [
+      {
+        "id": "QdXmugdIGdePibl873Lo",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-26T14:49:00.744Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-2\",\"variacao1\"]": [
+      {
+        "id": "Sv3C1GpnMF8O2eJJqvFn",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-26T14:49:46.542Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-20\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-21\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.141Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-21\",\"variante-2\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-21\",\"variante1\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-22\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.168Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-23\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-24\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-25\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-26\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.211Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-27\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-27\",\"variante-1\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.161Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-28\"]": [
+      {
+        "id": "aocy50LS56nhcXDbqnP7",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-10-26T16:27:24.135Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.211Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-3\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-32\"]": [
+      {
+        "id": "IbplgNfP4zGBWLj9YlEr",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-09-01T12:39:09.555Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-32\",\"variacao1\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-32\",\"varicao-2\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-33\"]": [
+      {
+        "id": "VwxyBm99TRznmUT7tztp",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-09-08T14:19:00.766Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-33\",\"section-33-1\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-4\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-46\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-5\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.138Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-6\"]": [
+      {
+        "id": "gU8PoRj0T163TQD3aGPx",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-27T18:00:03.812Z",
+        "legacy": true
+      },
+      {
+        "id": "tZuB5zVAQfrWnZlBCEM5",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-27T14:40:19.645Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-6\",\"section-6-1\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-7\"]": [
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-8\"]": [
+      {
+        "id": "tZqoDlZAxv8FKkTvPzNE",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-27T20:02:44.809Z",
+        "legacy": true
+      },
+      {
+        "id": "rEUThPwj8VPldw8VqBB4",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-21T16:37:06.976Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.165Z",
+        "legacy": true
+      }
+    ],
+    "[\"section-9\"]": [
+      {
+        "id": "60FFC6hkDYXKSlF3cuDT",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T21:42:51.973Z",
+        "legacy": true
+      },
+      {
+        "id": "legacy-import-v1",
+        "calver": "",
+        "description": "",
+        "createdAt": "2026-08-15T15:14:08.140Z",
+        "legacy": true
+      }
+    ]
   }
 };
 })();

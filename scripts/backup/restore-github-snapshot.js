@@ -336,6 +336,27 @@ function validateDocument(entry, data, sourceWorkspaceId) {
     }
     validateContent(entry, data);
   }
+  if (entry.type.startsWith('library') &&
+      ['calver', 'historyDay', 'historySequence'].some(field => data[field] !== undefined)) {
+    const day = String(data.historyDay);
+    const expected = `${day.slice(0, 4)}.${day.slice(4, 6)}.${day.slice(6, 8)}` +
+      (data.historySequence ? `.${data.historySequence}` : '');
+    if (!Number.isSafeInteger(data.historyDay) || !/^\d{8}$/.test(day) ||
+        !Number.isSafeInteger(data.historySequence) || data.historySequence < 0 || data.calver !== expected) {
+      throw new Error(`${entry.filePath}: metadados CalVer invalidos.`);
+    }
+    if (entry.type.endsWith('Revision') &&
+        (typeof data.description !== 'string' || !data.description.trim() || data.description.length > 2000)) {
+      throw new Error(`${entry.filePath}: descricao do historico invalida.`);
+    }
+    if (entry.type.endsWith('Revision')) {
+      const localDate = new Date(Date.parse(data.createdAt) - 10800000);
+      if (!Number.isFinite(localDate.getTime()) ||
+          localDate.toISOString().slice(0, 10).replaceAll('-', '') !== day) {
+        throw new Error(`${entry.filePath}: dia CalVer nao corresponde ao horario do registro.`);
+      }
+    }
+  }
 }
 
 function resourceKey(entry) {
@@ -370,6 +391,7 @@ function parentKey(entry) {
 function validateRelationships(entries) {
   const byKey = new Map(entries.map((entry) => [resourceKey(entry), entry]));
   const reservations = new Map();
+  const historyVersions = new Set();
   const groups = new Set(entries.filter((entry) => entry.type === 'group')
     .map((entry) => entry.resourceId));
 
@@ -400,6 +422,18 @@ function validateRelationships(entries) {
       if (!entry.data.currentRevisionId || !byKey.has(revisionKey)) {
         throw new Error(`${entry.filePath}: revisao atual ausente no snapshot.`);
       }
+      if (entry.data.calver !== undefined) {
+        const revision = byKey.get(revisionKey).data;
+        if (['calver', 'historyDay', 'historySequence'].some(field => revision[field] !== entry.data[field])) {
+          throw new Error(`${entry.filePath}: contador CalVer diverge da revisao atual.`);
+        }
+      }
+    }
+
+    if (entry.type.endsWith('Revision') && entry.data.calver) {
+      const versionKey = `${parentKey(entry)}:${entry.data.calver}`;
+      if (historyVersions.has(versionKey)) throw new Error(`${entry.filePath}: CalVer duplicado.`);
+      historyVersions.add(versionKey);
     }
 
     if (entry.type.endsWith('Revision') && entry.data.baseRevisionId) {

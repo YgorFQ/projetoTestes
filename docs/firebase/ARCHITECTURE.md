@@ -22,6 +22,11 @@ GitHub Actions.
 - **Salvar** executa uma transacao no Firestore.
 - Listeners do Firestore entregam o save aos outros computadores em tempo real.
 - HTML e CSS usam revisao imutavel por save.
+- Na Biblioteca, revisoes novas incluem descricao e CalVer diario por recurso.
+  Nome/tags/HTML/CSS sem mudanca nao geram save. O modal de registro confirma
+  a descricao antes da transacao atomica de conteudo, revisao e contador.
+  Rules validam data do commit em UTC-03, sequencia e correspondencia do
+  conteudo; nenhuma escrita administrativa de historico e oferecida.
 - Colecoes e grupos usam contador de versao.
 - Secoes e paginas de Notas usam contador de versao e reserva de nomes.
 - O template compartilhado do HTML Basico usa um singleton com contador de versao.

@@ -9,6 +9,7 @@ npm run test:access-modal
 npm run test:static-backup
 npm run test:static-independence
 npm run test:library-analysis-editor
+npm run test:library-history
 npm run test:copy-base-editor
 npm run test:firebase-health
 npm run test:faq-prototype
@@ -59,6 +60,28 @@ Validar presenca propria, leitura por membro, bloqueio de visitante, owner,
 admin e tentativa de promover owner sem permissao.
 
 ## Smoke test de Biblioteca
+
+### Historico de atualizacoes
+
+- Executar `node tests/library-history-rules.test.js` com Firestore Emulator
+  em 127.0.0.1:8080. Cobre criacao automatica, ausencia de mudanca, descricao
+  em branco, concorrencia, CalVer adulterado, contador/data/autoria incorretos,
+  revisao ausente, conteudo divergente, imutabilidade para owner/admin/editor,
+  visitante bloqueado, contador independente das variacoes e reinicio diario.
+- Abrir Historico: lista decrescente, legado identificado, icone administrativo
+  visivel e indisponivel, fechamento restaura foco e so a caixa interna rola.
+- Salvar sem mudanca nao abre modal. Alterar nome/tags/HTML/CSS abre registro;
+  descricao obrigatoria; X/Escape preserva editor e nao salva. Check confirma
+  uma vez, desabilita controles e fecha ambos somente em sucesso.
+- Simular conflito/permissao/rede: codigo e descricao continuam preenchidos.
+- Durante modal superior, editor e pagina ficam inert; Tab/Shift+Tab ficam no
+  modal e o foco retorna ao acionador ao cancelar. Validar claro/escuro/mobile.
+- Modo static mostra somente resumo do ultimo backup; nao permite save.
+- `test:static-backup` confere que o resumo nao revela UID/autoria/codigo antigo;
+  `test:restore-emulator` restaura revisoes e contadores CalVer em workspace
+  descartavel. Testes locais nao substituem publicar Rules antes do frontend.
+
+### Demais fluxos
 
 - abre e mostra contagem;
 - pesquisa por nome e tag;

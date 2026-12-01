@@ -37,6 +37,8 @@ function namedData(id, name, extra = {}) {
 
 function revisionData(resourceId, revisionId, kind, name) {
   return {
+    ...(kind === 'collectionLayout' ? {} : { calver: '2026.08.15', historyDay: 20260815,
+      historySequence: 0, description: 'Criação da seção' }),
     revisionId,
     resourceId,
     workspaceId: sourceWorkspaceId,
@@ -71,6 +73,7 @@ function buildFixture(root) {
     [`${snapshotRoot}/workspaces/${sourceWorkspaceId}/bibliotecaLayouts/layout-a.json`,
       namedData('layout-a', 'Layout A', {
         kind: 'libraryLayout',
+        calver: '2026.08.15', historyDay: 20260815, historySequence: 0,
         parentId: null,
         tags: ['teste'],
         html: '<main>Layout A</main>',
@@ -91,6 +94,7 @@ function buildFixture(root) {
     [`${snapshotRoot}/workspaces/${sourceWorkspaceId}/bibliotecaLayouts/layout-a/variants/variant-a.json`,
       namedData('variant-a', 'Variant A', {
         kind: 'libraryVariant',
+        calver: '2026.08.15', historyDay: 20260815, historySequence: 0,
         parentId: 'layout-a',
         tags: [],
         html: '<main>Variant A</main>',
@@ -219,6 +223,10 @@ async function main() {
     assert(workspaceSnapshot.data().restoreStatus === 'completed',
       'O workspace nao registrou restauracao concluida.');
     assert(workspaceSnapshot.data().dataVersion === 42, 'dataVersion incorreta.');
+    const history = await layout.ref.collection('revisions').doc('revision-1').get();
+    assert(history.data().description === 'Criação da seção' && history.data().calver === '2026.08.15',
+      'O historico CalVer nao foi restaurado.');
+    assert(layout.data().historySequence === 0, 'O contador CalVer nao foi restaurado.');
     assert(group.exists && copyBase.exists && layout.exists && analysis.exists && variant.exists && collection.exists && internal.exists &&
       noteSection.exists && notePage.exists,
       'Um recurso esperado nao foi restaurado.');

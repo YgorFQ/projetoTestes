@@ -158,6 +158,30 @@ service cloud.firestore {
         && data.updatedByName.size() <= 320;
     }
 
+    function libraryHistoryAdvance(before, after, revisionPath) {
+      let localTime = request.time - duration.value(3, 'h');
+      let today = localTime.year() * 10000 + localTime.month() * 100 + localTime.day();
+      let sequence = before.get('historyDay', 0) == today ? before.historySequence + 1 : 0;
+      let dayText = string(localTime.year()) + '.'
+        + (localTime.month() < 10 ? '0' : '') + string(localTime.month()) + '.'
+        + (localTime.day() < 10 ? '0' : '') + string(localTime.day());
+      let revision = getAfter(revisionPath).data;
+      return after.historyDay is int && after.historySequence is int
+        && after.historyDay == today && after.historySequence == sequence
+        && after.calver == dayText + (sequence == 0 ? '' : '.' + string(sequence))
+        && after.currentRevisionId != before.get('currentRevisionId', '')
+        && revision.createdAt == request.time
+        && revision.baseRevisionId == before.get('currentRevisionId', null)
+        && revision.historyDay == after.historyDay
+        && revision.historySequence == after.historySequence
+        && revision.calver == after.calver
+        && revision.name == after.name && revision.tags == after.tags
+        && revision.html == after.html && revision.css == after.css
+        && revision.description is string && revision.description.trim().size() > 0
+        && revision.description.size() <= 2000
+        && (before.size() != 0 || revision.description == 'Criação da seção');
+    }
+
     function validVersionedCreate(workspaceId, resourceId, kind) {
       return validVersionedDocument(request.resource.data, workspaceId, resourceId, kind)
         // Creates use a closed schema. Updates below may retain an unchanged
@@ -166,7 +190,7 @@ service cloud.firestore {
           'id', 'workspaceId', 'kind', 'parentId', 'collectionId',
           'name', 'nameKey', 'tags', 'html', 'css', 'currentRevisionId',
           'version', 'createdAt', 'createdBy', 'updatedAt', 'updatedBy',
-          'updatedByName'
+          'updatedByName', 'historyDay', 'historySequence', 'calver'
         ])
         && request.resource.data.version == 1
         && request.resource.data.createdAt == request.time
@@ -174,6 +198,7 @@ service cloud.firestore {
         && request.resource.data.createdBy == request.auth.uid
         && request.resource.data.updatedBy == request.auth.uid
         && !request.resource.data.keys().hasAny(['deleting'])
+        && (kind != 'collectionLayout' || !request.resource.data.keys().hasAny(['historyDay', 'historySequence', 'calver']))
         && dataVersionAdvanced(workspaceId);
     }
 
@@ -181,11 +206,15 @@ service cloud.firestore {
       return validVersionedDocument(request.resource.data, workspaceId, resourceId, kind)
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
           'name', 'nameKey', 'tags', 'html', 'css', 'currentRevisionId',
-          'version', 'updatedAt', 'updatedBy', 'updatedByName'
+          'version', 'updatedAt', 'updatedBy', 'updatedByName',
+          'historyDay', 'historySequence', 'calver'
         ])
         && request.resource.data.version == resource.data.version + 1
         && request.resource.data.updatedAt == request.time
         && request.resource.data.updatedBy == request.auth.uid
+        && (kind == 'collectionLayout'
+          ? !request.resource.data.diff(resource.data).affectedKeys().hasAny(['historyDay', 'historySequence', 'calver'])
+          : request.resource.data.diff(resource.data).affectedKeys().hasAny(['name', 'tags', 'html', 'css']))
         && dataVersionAdvanced(workspaceId);
     }
 
@@ -210,7 +239,7 @@ service cloud.firestore {
         && data.keys().hasOnly([
           'revisionId', 'resourceId', 'workspaceId', 'kind', 'name', 'tags',
           'html', 'css', 'baseRevisionId', 'createdAt', 'createdBy',
-          'createdByName'
+          'createdByName', 'historyDay', 'historySequence', 'calver', 'description'
         ])
         && data.revisionId == revisionId
         && data.resourceId == resourceId
@@ -226,7 +255,10 @@ service cloud.firestore {
         && data.createdAt == request.time
         && data.createdBy == request.auth.uid
         && data.createdByName is string
-        && data.createdByName.size() <= 320;
+        && data.createdByName.size() <= 320
+        && (kind == 'collectionLayout'
+          ? !data.keys().hasAny(['historyDay', 'historySequence', 'calver', 'description'])
+          : data.keys().hasAll(['historyDay', 'historySequence', 'calver', 'description']));
     }
 
     function validCopyBaseTemplate(data, workspaceId) {
@@ -552,13 +584,17 @@ service cloud.firestore {
         allow read: if isMember(workspaceId);
         allow create: if isMember(workspaceId)
           && validVersionedCreate(workspaceId, layoutId, 'libraryLayout')
+          && libraryHistoryAdvance({}, request.resource.data,
+            /databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/revisions/$(request.resource.data.currentRevisionId))
           && request.resource.data.parentId == null
           && request.resource.data.collectionId == null;
         allow update: if isMember(workspaceId)
           && request.resource.data.parentId == null
           && request.resource.data.collectionId == null
           && (
-            validVersionedUpdate(workspaceId, layoutId, 'libraryLayout')
+            (validVersionedUpdate(workspaceId, layoutId, 'libraryLayout')
+              && libraryHistoryAdvance(resource.data, request.resource.data,
+                /databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/revisions/$(request.resource.data.currentRevisionId)))
             || validDeletingMarker(workspaceId, layoutId, 'libraryLayout')
           );
         allow delete: if isMember(workspaceId) && resource.data.deleting == true;
@@ -628,6 +664,8 @@ service cloud.firestore {
           allow read: if isMember(workspaceId);
           allow create: if isMember(workspaceId)
             && validVersionedCreate(workspaceId, variantId, 'libraryVariant')
+            && libraryHistoryAdvance({}, request.resource.data,
+              /databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/variants/$(variantId)/revisions/$(request.resource.data.currentRevisionId))
             && request.resource.data.parentId == layoutId
             && request.resource.data.collectionId == null
             && exists(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId));
@@ -635,7 +673,9 @@ service cloud.firestore {
             && request.resource.data.parentId == layoutId
             && request.resource.data.collectionId == null
             && (
-              validVersionedUpdate(workspaceId, variantId, 'libraryVariant')
+              (validVersionedUpdate(workspaceId, variantId, 'libraryVariant')
+                && libraryHistoryAdvance(resource.data, request.resource.data,
+                  /databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/variants/$(variantId)/revisions/$(request.resource.data.currentRevisionId)))
               || validDeletingMarker(workspaceId, variantId, 'libraryVariant')
             );
           allow delete: if isMember(workspaceId) && (

@@ -1,6 +1,24 @@
 SENKOLIB - CONTEXTO COMPLETO PARA TRANSFERENCIA ENTRE INSTANCIAS DO CODEX
 =======================================================================
 
+ATUALIZACAO 2026-12-01 - HISTORICO DA BIBLIOTECA
+
+- Layouts e variacoes possuem historico descritivo, usando revisions existentes.
+- Criacao gera "Criacao da secao" (valor com acentos); uma atualizacao real
+  exige descricao e check no modal superior antes de gravar qualquer dado.
+- Conteudo, revisao, CalVer e contador sao atomicos. Rules validam o dia do
+  commit em UTC-03. Cada recurso tem contador diario iniciado em zero.
+- Sem alteracoes nao ha registro; cancelar/erro preserva codigo e descricao.
+- Registros antigos continuam como Legado. Nenhum cargo edita os originais;
+  o icone administrativo e visivel, mas ainda nao possui fluxo aprovado.
+- controllers/history.js e styles/history.css pertencem somente a Biblioteca.
+- O backup publico leva resumo sem autoria e sem codigo antigo; o tecnico
+  preserva tudo para restauracao. Fallback local foi reconstruido do snapshot
+  existente, sem criar backup do Firebase real ou publicar commit.
+- Regras e restauracao foram testadas em emulador. Nesta entrega a CLI nao
+  estava autenticada: publique as regras novas antes de distribuir o frontend
+  2026.12.01.2. Nao confundir testes locais com deploy em producao.
+
 ATUALIZACAO 2026-08-27 - NOTAS DA EQUIPE E CONFIRMACAO DE CRIACAO
 
 - Notas da equipe virou feature oficial em app/features/team-notes.

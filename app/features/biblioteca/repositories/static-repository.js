@@ -64,6 +64,12 @@
     getLayouts: getLayouts,
     getVariants: getVariants,
     getCopyBase: getCopyBase,
-    getAnalysis: getAnalysis
+    getAnalysis: getAnalysis,
+    getHistory: function (layoutId, variantId) {
+      var data = source();
+      var key = variantId ? JSON.stringify([layoutId, variantId]) : JSON.stringify([layoutId]);
+      return data && data.history && data.history[key]
+        ? data.history[key].map(function (entry) { return Object.assign({}, entry); }) : [];
+    }
   };
 })();

@@ -41,6 +41,26 @@ npm run firebase:deploy:rules
 Evite deploy sem `--only`. O hosting do site e as regras possuem ritmos e
 permissoes diferentes.
 
+### Publicacao do historico da Biblioteca
+
+O release `2026.12.01.2` adiciona CalVer e descricoes obrigatorias nas revisoes
+novas. Publique `firestore:rules` antes de disponibilizar o frontend novo;
+o schema antigo recusa esses campos. Apos a publicacao, clientes antigos
+precisam atualizar a pagina para usar o registro de atualizacoes.
+
+Se a CLI nao estiver autenticada, entre com uma conta autorizada no projeto
+`senkolibtestes` e entao publique somente as regras. Nao e necessario alterar
+cargos de membros ou migrar revisoes antigas. Em um terminal com Node:
+
+```powershell
+node node_modules/firebase-tools/lib/bin/firebase.js login
+node node_modules/firebase-tools/lib/bin/firebase.js deploy --only firestore:rules --project senkolibtestes
+```
+
+Depois publique os arquivos do frontend pelo fluxo GitHub Pages ja usado.
+`backup:build-static` reconstrói o fallback local a partir de `backup/data`;
+isso nao representa um novo backup do Firebase real nem um commit no GitHub.
+
 ## Gestao de membros
 
 Fluxo normal:

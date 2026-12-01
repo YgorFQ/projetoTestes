@@ -143,6 +143,9 @@ Caminho: `workspaces/{workspaceId}/bibliotecaLayouts/{layoutId}`
 | `css` | string | Ate 250.000 caracteres |
 | `currentRevisionId` | string | Revisao exigida no proximo save |
 | `version` | number | Contador informativo de saves |
+| `calver` | string | Versao atual: YYYY.MM.DD ou YYYY.MM.DD.N |
+| `historyDay` | integer | Dia atual do historico em YYYYMMDD, horario UTC-03 |
+| `historySequence` | integer | 0 no primeiro registro do dia, depois 1, 2... |
 | `createdAt` / `createdBy` | timestamp/string | Auditoria de criacao |
 | `updatedAt` / `updatedBy` | timestamp/string | Auditoria de alteracao |
 | `updatedByName` | string | Nome mostrado no aviso ao vivo |
@@ -215,6 +218,22 @@ Cada save cria um documento novo com `revisionId`, `resourceId`, `workspaceId`,
 Revisoes podem ser criadas somente junto de uma nova `currentRevisionId` e nao
 podem ser editadas. A exclusao em duas fases remove revisoes e filhos por lotes
 de ate 400 referencias.
+
+Nas novas revisoes de Biblioteca/variacoes, adicionam-se `calver`, `historyDay`,
+`historySequence` e `description` (1 a 2.000 caracteres apos trim). A criacao
+usa `Criacao da secao` com acentos no valor persistido. Atualizacoes precisam
+de descricao fornecida no modal; a infraestrutura recusa descricao em branco.
+O dia e o contador sao calculados dentro da transacao com base no recurso.
+As Rules conferem UTC-03 a partir de request.time, incremento correto,
+conteudo correspondente e existencia atomica da revisao nova. Nenhum save
+sem mudanca de nome/tags/HTML/CSS pode criar revisao na Biblioteca.
+
+Registros legados sem esses campos continuam legiveis e nao sao reescritos.
+O primeiro save novo inicia o contador do dia. O snapshot publico adiciona
+`biblioteca.history`, indexado por JSON.stringify([layoutId]) ou
+JSON.stringify([layoutId, variantId]); cada resumo leva apenas `id`, `calver`,
+`description`, `createdAt` e `legacy`. Autoria e codigo antigo ficam de fora.
+Esses campos nao se aplicam a revisoes de layouts internos de Colecoes.
 
 ## Notas da equipe
 

@@ -69,8 +69,7 @@
           '</div>' +
           '<div class="library-editor-presence" id="layoutEditorPresence" role="status">Conectando pessoas...</div>' +
           '<div class="library-editor-actions">' +
-            // Reserva visual: o historico ainda nao possui fluxo ou listener.
-            '<button class="library-editor-btn" id="layoutEditorHistoryBtn" type="button" aria-disabled="true" title="Histórico de alterações (em breve)">Histórico de alterações</button>' +
+            '<button class="library-editor-btn" id="layoutEditorHistoryBtn" type="button" title="Abrir histórico de atualizações">Histórico de alterações</button>' +
             '<button class="library-editor-btn library-editor-primary-btn" id="layoutEditorSaveBtn">Salvar</button>' +
             '<button class="library-editor-btn" id="layoutEditorCopyHtmlBtn">Copiar HTML</button>' +
             '<button class="library-editor-btn" id="layoutEditorCopyCssBtn">Copiar CSS</button>' +
@@ -323,7 +322,7 @@
     }
     setBusy(false);
     setStatus(successMessage);
-    setTimeout(closeEditor, 500);
+    // O modal de registro fecha junto com este editor somente depois do commit.
   }
 
   function handleFirebaseFailure(error, fallback) {
@@ -610,7 +609,7 @@
     return '';
   }
 
-  function saveLayout() {
+  function saveLayout(updateDescription) {
     var data = getCurrentData();
     var issue = validateLayout(data);
     if (issue) {
@@ -625,19 +624,22 @@
 
     var firebaseRepository = getFirebaseRepository();
     if (firebaseRepository) {
-      firebaseRepository.saveLayout({
+      return firebaseRepository.saveLayout({
         id: data.id,
         name: data.name,
         tags: data.tags,
         html: data.html,
         css: data.css,
+        updateDescription: updateDescription,
         baseRevisionId: data.layout && data.layout._firebaseRevisionId
           ? data.layout._firebaseRevisionId
           : null
       }).then(function (result) {
         finishFirebaseSave(data.layout, result, 'Layout salvo no Firebase.');
+        return result;
       }).catch(function (error) {
-        handleFirebaseFailure(error, 'Erro ao salvar o layout.');
+        setBusy(false);
+        throw new Error(getSaveErrorMessage(error, 'Erro ao salvar o layout.'));
       });
       return;
     }
@@ -681,7 +683,7 @@
     alert('Integracao de salvamento indisponivel.');
   }
 
-  function saveVariant() {
+  function saveVariant(updateDescription) {
     var data = getCurrentData();
     var issue = validateVariant(data);
     if (issue) {
@@ -697,18 +699,21 @@
 
     var firebaseRepository = getFirebaseRepository();
     if (firebaseRepository) {
-      firebaseRepository.saveVariant(data.id, {
+      return firebaseRepository.saveVariant(data.id, {
         id: data.variant && data.variant.id,
         name: data.name,
         html: data.html,
         css: data.css,
+        updateDescription: updateDescription,
         baseRevisionId: data.variant && data.variant._firebaseRevisionId
           ? data.variant._firebaseRevisionId
           : null
       }).then(function (result) {
         finishFirebaseSave(data.variant, result, 'Variacao salva no Firebase.');
+        return result;
       }).catch(function (error) {
-        handleFirebaseFailure(error, 'Erro ao salvar a variacao.');
+        setBusy(false);
+        throw new Error(getSaveErrorMessage(error, 'Erro ao salvar a variacao.'));
       });
       return;
     }
@@ -760,9 +765,24 @@
       setStatus('Backup publico: somente leitura.');
       return;
     }
-    syncCurrentEditor();
-    if (editorState.mode === 'variant') saveVariant();
-    else saveLayout();
+    var data = getCurrentData();
+    var issue = editorState.mode === 'variant' ? validateVariant(data) : validateLayout(data);
+    if (issue) { setStatus(issue); return; }
+    var originalName = editorState.mode === 'variant'
+      ? normalizeVariantName(editorState.originalName) : sanitizeLayoutName(editorState.originalName).trim();
+    var changed = data.name !== originalName || data.html !== editorState.originalHtml ||
+      data.css !== editorState.originalCss || (editorState.mode === 'layout' &&
+        JSON.stringify(data.tags) !== JSON.stringify(parseTags(editorState.originalTags)));
+    if (!changed) { setStatus('Nenhuma alteração para salvar.'); return; }
+    if (!window.SenkoLibraryHistory || !getFirebaseRepository()) {
+      setStatus('O histórico e o Firebase precisam estar disponíveis para salvar.'); return;
+    }
+    window.SenkoLibraryHistory.requestUpdate(function (description) {
+      if (isReadOnlyMode() || !getFirebaseRepository()) {
+        throw new Error('Sua sessão não permite salvar. O rascunho foi preservado.');
+      }
+      return editorState.mode === 'variant' ? saveVariant(description) : saveLayout(description);
+    }, closeEditor);
   }
 
   function deleteCurrent() {
@@ -830,6 +850,11 @@
   }
 
   function bindModalEvents() {
+    document.getElementById('layoutEditorHistoryBtn').addEventListener('click', function () {
+      if (!window.SenkoLibraryHistory) return;
+      window.SenkoLibraryHistory.openHistory(editorState.layout.id,
+        editorState.mode === 'variant' && editorState.variant ? editorState.variant.id : null);
+    });
     document.getElementById('layoutEditorCloseBtn').addEventListener('click', closeEditor);
     document.getElementById('layoutEditorLayoutOverlay').addEventListener('click', function (event) {
       if (event.target === this) closeEditor();
@@ -899,6 +924,18 @@
 
     document.getElementById('layoutEditorPreviewIframe').addEventListener('load', resizeIframeHeight);
     window.addEventListener('resize', fitPreview);
+    document.addEventListener('keydown', function (event) {
+      if (!isOpen() || (window.SenkoLibraryHistory && window.SenkoLibraryHistory.isActive())) return;
+      if (event.key === 'Escape') { event.preventDefault(); closeEditor(); return; }
+      if (event.key !== 'Tab') return;
+      var controls = Array.from(document.getElementById('layoutEditorLayoutModal')
+        .querySelectorAll('button:not(:disabled), input, textarea')).filter(function (item) {
+          return item.getClientRects().length > 0;
+        });
+      var first = controls[0], last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    });
   }
 
   function applyModeChrome() {
@@ -918,6 +955,7 @@
   function openLayout(layout) {
     if (!layout) return;
     ensureModal();
+    if (window.SenkoLibraryHistory) window.SenkoLibraryHistory.resetDraft();
 
     editorState.mode = 'layout';
     editorState.layout = layout;
@@ -948,12 +986,14 @@
     document.getElementById('layoutEditorLayoutOverlay').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     startPresence();
+    document.getElementById('layoutEditorHistoryBtn').focus();
     setTimeout(fitPreview, 0);
   }
 
   function openVariant(parentLayout, variant) {
     if (!parentLayout || !variant) return;
     ensureModal();
+    if (window.SenkoLibraryHistory) window.SenkoLibraryHistory.resetDraft();
 
     editorState.mode = 'variant';
     editorState.layout = parentLayout;
@@ -985,6 +1025,7 @@
     document.getElementById('layoutEditorLayoutOverlay').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     startPresence();
+    document.getElementById('layoutEditorHistoryBtn').focus();
     setTimeout(fitPreview, 0);
   }
 

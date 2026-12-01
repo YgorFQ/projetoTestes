@@ -224,6 +224,7 @@
     loadPromise = (async function () {
       loadStyle('styles/index.css?v=20260816-structure');
       loadStyle('styles/layout-editor.css?v=20260909-style-html-download');
+      loadStyle('styles/history.css');
       loadStyle('styles/copy-base-editor.css?v=20260826-copy-base-firebase');
       loadStyle('styles/analysis.css?v=20261027-analysis-code');
 
@@ -247,6 +248,7 @@
       var staticLoaded = loadStaticSnapshot();
       await Promise.all([
         loadScript('controllers/layout-editor.js?v=20260909-style-html-download'),
+        loadScript('controllers/history.js'),
         loadScript('controllers/index.js?v=20260816-structure'),
         loadScript('controllers/analysis.js?v=20261027-analysis-code'),
         loadScript('controllers/copy-base-template.js?v=20260816-structure').then(function () {

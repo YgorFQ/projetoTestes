@@ -7,8 +7,8 @@
     "prototype"
   ],
   "counts": {
-    "official": 137,
-    "generated": 233,
+    "official": 141,
+    "generated": 245,
     "prototype": 5
   },
   "entries": [
@@ -45,6 +45,10 @@
       "status": "official"
     },
     {
+      "path": "app/features/biblioteca/controllers/history.js",
+      "status": "official"
+    },
+    {
       "path": "app/features/biblioteca/controllers/index.js",
       "status": "official"
     },
@@ -74,6 +78,10 @@
     },
     {
       "path": "app/features/biblioteca/styles/copy-base-editor.css",
+      "status": "official"
+    },
+    {
+      "path": "app/features/biblioteca/styles/history.css",
       "status": "official"
     },
     {
@@ -393,6 +401,10 @@
       "status": "generated"
     },
     {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/revisions/W0ytKk9FfP9EHZ1AYtb6.json",
+      "status": "generated"
+    },
+    {
       "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/revisions/wsWCQX0J0Azz1YIEGOVd.json",
       "status": "generated"
     },
@@ -402,6 +414,14 @@
     },
     {
       "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/5zlr987NQG00uWJaGKTH/variants/YCKlLQluSqFqlIZlqdL8/revisions/M2LDMpPTxQEa8DCxU1xI.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/LWLDWetI3fVgD0Z3hqsf.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/LWLDWetI3fVgD0Z3hqsf/revisions/aqNXpozAOu4yQXyHyXyB.json",
       "status": "generated"
     },
     {
@@ -473,6 +493,10 @@
       "status": "generated"
     },
     {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-10/analysis/current.json",
+      "status": "generated"
+    },
+    {
       "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-10/revisions/legacy-import-v1.json",
       "status": "generated"
     },
@@ -522,14 +546,6 @@
     },
     {
       "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/revisions/legacy-import-v1.json",
-      "status": "generated"
-    },
-    {
-      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/variants/varicao-1.json",
-      "status": "generated"
-    },
-    {
-      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-15/variants/varicao-1/revisions/legacy-import-v1.json",
       "status": "generated"
     },
     {
@@ -670,6 +686,14 @@
     },
     {
       "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28/analysis/current.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/bibliotecaLayouts/section-28/revisions/aocy50LS56nhcXDbqnP7.json",
       "status": "generated"
     },
     {
@@ -821,6 +845,30 @@
       "status": "generated"
     },
     {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/Dx7z99Yqchra4ptPLivd.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/Dx7z99Yqchra4ptPLivd/revisions/9iBMaWkD3rgKYH9EnC19.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/lkYGgkeMBkxidkb886Cb.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/oyFiFzzWhMTkDawJqbfG.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/lvkdPjCyIGOwiBcrzWyc/revisions/yjlRkRrRvX3itg2sMf0z.json",
+      "status": "generated"
+    },
+    {
       "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/modelo2.json",
       "status": "generated"
     },
@@ -877,14 +925,6 @@
       "status": "generated"
     },
     {
-      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/padrao1.json",
-      "status": "generated"
-    },
-    {
-      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/padrao1/revisions/legacy-import-v1.json",
-      "status": "generated"
-    },
-    {
       "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/padrao3.json",
       "status": "generated"
     },
@@ -898,6 +938,14 @@
     },
     {
       "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/padrao6/revisions/legacy-import-v1.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/SZciDjqtcD2bmJ6wIm7H.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/carneiro-colecoes/layouts/SZciDjqtcD2bmJ6wIm7H/revisions/fs3xri45r11yBmQCVOQp.json",
       "status": "generated"
     },
     {
@@ -1193,6 +1241,14 @@
       "status": "generated"
     },
     {
+      "path": "backup/data/workspaces/senkolib/collections/maicon-colecoes/layouts/HCkUy3IdOTh2VaZerlhN.json",
+      "status": "generated"
+    },
+    {
+      "path": "backup/data/workspaces/senkolib/collections/maicon-colecoes/layouts/HCkUy3IdOTh2VaZerlhN/revisions/k4babLNQf5HBVNWsViBt.json",
+      "status": "generated"
+    },
+    {
       "path": "backup/data/workspaces/senkolib/collections/maicon-colecoes/layouts/padrao-1.json",
       "status": "generated"
     },
@@ -1265,11 +1321,11 @@
       "status": "generated"
     },
     {
-      "path": "backup/data/workspaces/senkolib/teamNoteSections/lista-de-fazeres-17d59300e92b.json",
+      "path": "backup/data/workspaces/senkolib/teamNoteSections/prompts-testes-cdd42ef307f0.json",
       "status": "generated"
     },
     {
-      "path": "backup/data/workspaces/senkolib/teamNoteSections/lista-de-fazeres-17d59300e92b/pages/nova-pagina-63498db66b5a.json",
+      "path": "backup/data/workspaces/senkolib/teamNoteSections/prompts-testes-cdd42ef307f0/pages/nova-pagina-40e6dbb244c2.json",
       "status": "generated"
     },
     {
@@ -1494,6 +1550,14 @@
     },
     {
       "path": "tests/library-analysis-editor.test.js",
+      "status": "official"
+    },
+    {
+      "path": "tests/library-history-model.test.js",
+      "status": "official"
+    },
+    {
+      "path": "tests/library-history-rules.test.js",
       "status": "official"
     },
     {

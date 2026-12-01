@@ -197,8 +197,17 @@ conhece somente o manifesto global; cada feature carrega sua propria pasta.
 Eles contem somente a versao atual de layouts, suas analises publicas,
 variacoes, colecoes, layouts internos, grupos, HTML Basico compartilhado,
 secoes e paginas de Notas. Nao incluem documentos de revisao, autoria, membros,
-e-mails, presenca, tokens ou logs. O HTML e o CSS ficam publicos por decisao
+e-mails, presenca, tokens ou logs. A excecao de apresentacao e o resumo do
+historico da Biblioteca: ID da revisao, CalVer, descricao, horario e marca de
+legado. Esse resumo nao inclui autoria nem HTML/CSS das revisoes antigas.
+O HTML e o CSS atuais ficam publicos por decisao
 de produto.
+
+O snapshot tecnico preserva os novos campos de historico nas revisoes e os
+contadores nos recursos. A restauracao valida descricoes, formato CalVer,
+duplicidade por recurso e correspondencia entre contador e revisao atual.
+Snapshots anteriores continuam aceitos como legado. O teste
+`tests/backup/restore-emulator.test.js` cobre a restauracao desses campos.
 
 Se uma feature ou seu snapshot for removido, as outras continuam lendo suas
 pastas normalmente. O botao global ainda publica todas as pastas existentes na

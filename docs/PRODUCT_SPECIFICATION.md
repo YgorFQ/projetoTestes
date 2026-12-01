@@ -49,8 +49,16 @@ banco, e o GitHub nao participa de criar, editar ou excluir conteudo.
 - mostra alteracoes remotas no editor aberto.
 - o modal de layout usa cabecalho sem subtitulo, Nome menor a esquerda e Tags
   maior a direita; a barra ordena Historico de alteracoes, Salvar, Copiar HTML,
-  Copiar CSS, Excluir, download e fechar. Historico de alteracoes e um botao
-  reservado, sem acao. O preview usa controles centralizados e paineis compactos.
+  Copiar CSS, Excluir, download e fechar. O preview usa controles centralizados
+  e paineis compactos.
+- historico individual por layout e variacao: criacao automatica, descricao
+  obrigatoria antes de confirmar cada atualizacao real e CalVer diario no
+  horario de Sao Paulo (UTC-03). Sem mudanca real nao ha modal nem versao nova.
+  X fecha so o registro e preserva o editor; sucesso fecha ambos. Falhas mantem
+  codigo e descricao. Os modais superiores bloqueiam o inferior e retêm foco.
+  Apenas a caixa interna do historico rola; os registros sao ordenados do mais
+  recente ao mais antigo. Originais sao imutaveis para todos os cargos; o icone
+  administrativo e visivel, mas fica indisponivel ate definir esse fluxo.
 - oferece **Mais informações** em cada card: prévia do layout à esquerda e
   análise de leitura à direita, com nome descritivo, estrutura principal,
   explicação, finalidade, motivo, uso, limitações e tags;
@@ -124,6 +132,20 @@ membro no workspace. O produto autoriza pelo documento
 
 Layouts e variacoes com HTML/CSS usam `currentRevisionId` e enviam
 `baseRevisionId`; cada save cria uma revisao imutavel.
+
+Na Biblioteca, cada revisao nova guarda tambem `description`, `calver`,
+`historyDay` (YYYYMMDD) e `historySequence` (0 no primeiro registro do dia).
+O recurso guarda os tres campos de versao para calcular o proximo contador
+na transacao. O cliente propoe a data e as Rules conferem o dia com
+`request.time` em UTC-03, assim um relogio errado nao grava uma data falsa.
+Uma corrida nao refaz o save sobre a base nova: recusa o segundo save e
+preserva seu rascunho. Revisoes antigas continuam legadas, sem migracao
+destrutiva ou descricao fabricada. Colecoes mantem o contrato anterior.
+
+O historico publico e o resumo do ultimo backup, sem UID, nome do autor ou
+HTML/CSS antigos. Registros completos continuam no snapshot tecnico. Ao
+excluir uma secao inteira, a limpeza existente remove tambem suas revisoes;
+nao existe exclusao individual de registro nem edicao administrativa.
 
 O HTML Basico e um singleton versionado, nao um layout com revisoes. O editor
 envia `expectedVersion`; o primeiro salvamento cria o documento e os seguintes

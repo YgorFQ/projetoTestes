@@ -185,6 +185,30 @@
     }
   }
 
+  // Politica de calendario do produto: America/Sao_Paulo (UTC-03).
+  // O cliente propoe a data; as Rules a comparam com request.time no commit.
+  // Relogio incorreto ou virada de dia recusam a operacao inteira, sem perder rascunhos.
+  function libraryHistoryMetadata(existing, description) {
+    var date = new Date(Date.now() - 3 * 60 * 60 * 1000);
+    var year = date.getUTCFullYear();
+    var month = date.getUTCMonth() + 1;
+    var day = date.getUTCDate();
+    var historyDay = year * 10000 + month * 100 + day;
+    var historySequence = existing && existing.historyDay === historyDay
+      ? Number(existing.historySequence) + 1 : 0;
+    var text = existing ? String(description || '').trim() : 'Criação da seção';
+    if (!text || text.length > 2000) {
+      throw appError('invalid-argument', 'Descreva as alterações em até 2.000 caracteres.');
+    }
+    var calver = year + '.' + String(month).padStart(2, '0') + '.' + String(day).padStart(2, '0');
+    return {
+      historyDay: historyDay,
+      historySequence: historySequence,
+      calver: calver + (historySequence ? '.' + historySequence : ''),
+      description: text
+    };
+  }
+
   // -----------------------------------------------------------------------
   // Layouts, variacoes e layouts internos
   // -----------------------------------------------------------------------
@@ -249,6 +273,14 @@
               throw appError('already-exists', 'Ja existe outro item com esse nome.');
             }
 
+            var isLibrary = target.kind === 'libraryLayout' || target.kind === 'libraryVariant';
+            if (isLibrary && existing && existing.name === name && existing.html === html &&
+                existing.css === css && JSON.stringify(existing.tags) === JSON.stringify(tags)) {
+              return { id: resourceId, revisionId: existing.currentRevisionId,
+                version: existing.version, unchanged: true };
+            }
+            var history = isLibrary ? libraryHistoryMetadata(existing, data.updateDescription) : null;
+
             var now = base.sdk.serverTimestamp();
             var version = existing ? Number(existing.version || 0) + 1 : 1;
             var resourceData = {
@@ -272,9 +304,14 @@
               resourceData.createdAt = now;
               resourceData.createdBy = context.user.uid;
             }
+            if (history) {
+              resourceData.historyDay = history.historyDay;
+              resourceData.historySequence = history.historySequence;
+              resourceData.calver = history.calver;
+            }
 
             transaction.set(resourceRef, resourceData, { merge: true });
-            transaction.set(revisionRef, {
+            transaction.set(revisionRef, Object.assign({
               revisionId: revisionRef.id,
               resourceId: resourceId,
               workspaceId: context.workspaceId,
@@ -287,7 +324,7 @@
               createdAt: now,
               createdBy: context.user.uid,
               createdByName: actorName(context)
-            });
+            }, history || {}));
             transaction.set(reservationRef, {
               scope: target.scope,
               name: name,
@@ -313,6 +350,19 @@
             }
             return { id: resourceId, revisionId: revisionRef.id, version: version };
           });
+        }).catch(function (error) {
+          // Uma corrida pode ser recusada pelas Rules antes do retry do SDK.
+          // Releitura so classifica o conflito; nunca refaz o save com uma base nova.
+          if ((target.kind === 'libraryLayout' || target.kind === 'libraryVariant') &&
+              baseRevisionId && String(error.code || '').indexOf('permission-denied') !== -1) {
+            return base.sdk.getDoc(resourceRef).then(function (latest) {
+              if (latest.exists() && latest.data().currentRevisionId !== baseRevisionId) {
+                throw appError('aborted', 'Outra pessoa salvou uma versão mais recente. Seu rascunho foi preservado.');
+              }
+              throw error;
+            });
+          }
+          throw error;
         });
       });
     });

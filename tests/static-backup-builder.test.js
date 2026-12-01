@@ -20,7 +20,9 @@ const files = {
   }),
   [root + 'bibliotecaLayouts/layout-1/revisions/revision-old.json']: JSON.stringify({
     html: '<main>antigo</main>',
-    css: 'main { color: blue; }'
+    css: 'main { color: blue; }',
+    calver: '2026.08.15.1', description: 'Ajustar responsividade', createdAt: '2026-08-15T12:00:00.000Z',
+    createdBy: 'uid-privado', createdByName: 'Nome privado'
   }),
   [root + 'bibliotecaLayouts/layout-1/analysis/current.json']: JSON.stringify({
     id: 'current', kind: 'libraryAnalysis', layoutId: 'layout-1',
@@ -99,6 +101,10 @@ assert.equal(snapshot.biblioteca.layouts[0].analysis.descriptiveName, 'Cards cir
 assert.deepEqual(snapshot.biblioteca.layouts[0].analysis.tags, ['Grid', 'Cards']);
 assert.equal(snapshot.biblioteca.layouts[0].analysis.updatedByName, undefined);
 assert.equal(snapshot.biblioteca.variants[0].layoutId, 'layout-1');
+assert.equal(snapshot.biblioteca.history['["layout-1"]'][0].description, 'Ajustar responsividade');
+assert.equal(snapshot.biblioteca.history['["layout-1"]'][0].calver, '2026.08.15.1');
+assert.equal(snapshot.biblioteca.history['["layout-1"]'][0].createdBy, undefined);
+assert.equal(snapshot.biblioteca.history['["layout-1"]'][0].html, undefined);
 assert.equal(snapshot.biblioteca.copyBase.html, '<div>HTML básico compartilhado</div>');
 assert.equal(snapshot.biblioteca.copyBase.version, 4);
 assert.equal(snapshot.biblioteca.copyBase.updatedByName, undefined);
@@ -113,6 +119,7 @@ assert.ok(generatedText.includes('<main>atual</main>'));
 assert.ok(!generatedText.includes('<main>antigo</main>'));
 assert.ok(!generatedText.includes('privado@example.com'));
 assert.ok(!generatedText.includes('Nome privado'));
+assert.ok(!generatedText.includes('uid-privado'));
 assert.ok(!generatedText.includes('Nome privado do editor'));
 assert.ok(!generatedText.includes('Nome privado das notas'));
 assert.ok(!generatedText.includes('Nome privado da análise'));

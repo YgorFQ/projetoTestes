@@ -139,6 +139,7 @@
       tags: layout.tags || [],
       html: layout.html || '',
       css: layout.css || '',
+      updateDescription: layout.updateDescription,
       baseRevisionId: layout.baseRevisionId === undefined
         ? null
         : layout.baseRevisionId
@@ -154,6 +155,7 @@
       name: variant.name,
       html: variant.html || '',
       css: variant.css || '',
+      updateDescription: variant.updateDescription,
       baseRevisionId: variant.baseRevisionId === undefined
         ? null
         : variant.baseRevisionId
@@ -199,11 +201,26 @@
     );
   }
 
+  function watchHistory(layoutId, variantId, callback, onError) {
+    var path = 'bibliotecaLayouts/' + layoutId;
+    if (variantId) path += '/variants/' + variantId;
+    return window.SenkoFirebase.listenCollection(workspacePath(path + '/revisions'),
+      { orderBy: [['createdAt', 'desc']], errorScope: 'feature' },
+      function (documents) {
+        callback(documents.map(function (item) {
+          return { id: item.revisionId || item.id, calver: item.calver || '',
+            description: item.description || '', createdAt: item.createdAt,
+            legacy: !item.calver };
+        }));
+      }, onError);
+  }
+
   window.SenkoBibliotecaFirebase = {
     isActive: firebaseReady,
     watchLayouts: watchLayouts,
     watchCopyBase: watchCopyBase,
     watchAnalysis: watchAnalysis,
+    watchHistory: watchHistory,
     watchVariantsForLayouts: watchVariantsForLayouts,
     saveLayout: saveLayout,
     saveVariant: saveVariant,

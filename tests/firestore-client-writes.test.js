@@ -384,7 +384,8 @@ async function main() {
       tags: ['layout', 'editado'],
       html: '<section>Editado</section>',
       css: '.teste { color: blue; }',
-      baseRevisionId: libraryLayout.revisionId
+      baseRevisionId: libraryLayout.revisionId,
+      updateDescription: 'Atualização de HTML, CSS e tags.'
     });
     assert.equal(libraryUpdate.version, 2);
 
