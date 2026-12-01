@@ -1,6 +1,10 @@
 {
-  "updatedAt": "2026-11-05T16:59:45.489Z",
+  "createdAt": "2026-11-05T16:59:45.489Z",
+  "descriptiveName": "Banner Clicável para Acesso a Documento PDF",
+  "rationale": "A imagem em largura total concentra o destaque visual em uma única área de interação. A composição gráfica integrada ao banner comunica o tipo de documento, enquanto a legenda inferior esclarece o comportamento do link. A ausência de elementos adicionais mantém a navegação direta.",
+  "limitations": "O texto incorporado à imagem pode perder legibilidade em telas pequenas. A altura fixa no desktop exige atenção ao enquadramento. O link fornecido aponta para um manual, sendo necessário substituí-lo pelo PDF nutricional correspondente.",
   "id": "current",
+  "mainStructure": "Outra",
   "tags": [
     "banner",
     "imagem-clicavel",
@@ -10,19 +14,15 @@
     "responsivo",
     "legenda"
   ],
-  "workspaceId": "senkolib",
   "layoutId": "section-5",
   "purpose": "Facilita o acesso a documentos complementares do produto, como tabelas nutricionais, manuais e certificados, por meio de uma chamada visual identificável.",
-  "rationale": "A imagem em largura total concentra o destaque visual em uma única área de interação. A composição gráfica integrada ao banner comunica o tipo de documento, enquanto a legenda inferior esclarece o comportamento do link. A ausência de elementos adicionais mantém a navegação direta.",
-  "descriptiveName": "Banner Clicável para Acesso a Documento PDF",
   "whatIsIt": "Seção composta por um banner horizontal de imagem única, totalmente clicável, que abre um documento PDF em nova aba. Uma legenda centralizada abaixo da imagem informa a ação disponível.",
-  "createdAt": "2026-11-05T16:59:45.489Z",
-  "mainStructure": "Outra",
-  "kind": "libraryAnalysis",
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "whenToUse": "Indicado para páginas de produtos que disponibilizam documentos complementares em PDF, especialmente alimentos com tabelas nutricionais, eletrodomésticos com manuais ou produtos com certificados técnicos.",
-  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "updatedByName": "Maicon Santos Silva",
+  "updatedAt": "2026-11-05T16:59:45.489Z",
   "version": 1,
-  "limitations": "O texto incorporado à imagem pode perder legibilidade em telas pequenas. A altura fixa no desktop exige atenção ao enquadramento. O link fornecido aponta para um manual, sendo necessário substituí-lo pelo PDF nutricional correspondente."
+  "whenToUse": "Indicado para páginas de produtos que disponibilizam documentos complementares em PDF, especialmente alimentos com tabelas nutricionais, eletrodomésticos com manuais ou produtos com certificados técnicos.",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "updatedByName": "Maicon Santos Silva",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "kind": "libraryAnalysis",
+  "workspaceId": "senkolib"
 }

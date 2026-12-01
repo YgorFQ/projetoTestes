@@ -1,18 +1,7 @@
 {
-  "id": "current",
   "mainStructure": "Table / Specs",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "kind": "libraryAnalysis",
-  "whenToUse": "Indicado para alimentos, cosméticos, produtos de limpeza e outros itens que exigem informações de composição acompanhadas de alertas, restrições de uso ou orientações relevantes.",
-  "whatIsIt": "Seção informativa com título e descrição centralizados, seguida de um quadro de alerta destacado por borda colorida, ícone de atenção e texto explicativo. Organiza informações objetivas em dois níveis visuais.",
-  "purpose": "Apresentar ingredientes, composição e informações complementares, destacando avisos importantes que precisam ser facilmente identificados durante a consulta ao produto.",
-  "updatedByName": "Ygor Ferreira",
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "limitations": "Listas extensas de ingredientes podem comprometer a leitura em telas pequenas. É importante preservar a legibilidade dos textos, manter contraste suficiente e evitar misturar informações secundárias com alertas essenciais.",
-  "createdAt": "2026-11-05T17:25:18.093Z",
-  "rationale": "A centralização e os espaçamentos criam uma leitura organizada das informações principais. O quadro com fundo suave, borda amarela e ícone utiliza contraste e agrupamento para diferenciar os avisos do conteúdo descritivo, estabelecendo uma hierarquia visual clara.",
-  "version": 1,
-  "descriptiveName": "Bloco de Composição com Alerta Informativo",
+  "layoutId": "section-16",
+  "workspaceId": "senkolib",
   "tags": [
     "table-specs",
     "bloco-informativo",
@@ -22,7 +11,18 @@
     "composicao",
     "responsivo"
   ],
-  "workspaceId": "senkolib",
-  "layoutId": "section-16",
-  "updatedAt": "2026-11-05T17:25:18.093Z"
+  "id": "current",
+  "whatIsIt": "Seção informativa com título e descrição centralizados, seguida de um quadro de alerta destacado por borda colorida, ícone de atenção e texto explicativo. Organiza informações objetivas em dois níveis visuais.",
+  "updatedAt": "2026-11-05T17:25:18.093Z",
+  "purpose": "Apresentar ingredientes, composição e informações complementares, destacando avisos importantes que precisam ser facilmente identificados durante a consulta ao produto.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "version": 1,
+  "whenToUse": "Indicado para alimentos, cosméticos, produtos de limpeza e outros itens que exigem informações de composição acompanhadas de alertas, restrições de uso ou orientações relevantes.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "updatedByName": "Ygor Ferreira",
+  "rationale": "A centralização e os espaçamentos criam uma leitura organizada das informações principais. O quadro com fundo suave, borda amarela e ícone utiliza contraste e agrupamento para diferenciar os avisos do conteúdo descritivo, estabelecendo uma hierarquia visual clara.",
+  "descriptiveName": "Bloco de Composição com Alerta Informativo",
+  "createdAt": "2026-11-05T17:25:18.093Z",
+  "kind": "libraryAnalysis",
+  "limitations": "Listas extensas de ingredientes podem comprometer a leitura em telas pequenas. É importante preservar a legibilidade dos textos, manter contraste suficiente e evitar misturar informações secundárias com alertas essenciais."
 }

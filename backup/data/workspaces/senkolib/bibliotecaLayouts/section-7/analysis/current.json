@@ -1,7 +1,17 @@
 {
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "descriptiveName": "Hero com Texto Sobreposto e Elementos em Queda",
+  "whatIsIt": "Banner de grande formato com imagem de fundo dominante, bloco de textos centralizado na região inferior e cinco elementos gráficos sobrepostos que apresentam animação contínua de queda e rotação.",
+  "version": 1,
+  "layoutId": "section-7",
+  "id": "current",
+  "kind": "libraryAnalysis",
+  "purpose": "Destacar uma mensagem principal em uma composição visual de grande impacto, combinando imagem, informações complementares e elementos animados para enriquecer a apresentação.",
+  "updatedAt": "2026-11-05T17:04:17.085Z",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
   "updatedByName": "Maicon Santos Silva",
+  "workspaceId": "senkolib",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "whenToUse": "Indicado para campanhas promocionais, lançamentos e apresentações temáticas que disponham de uma imagem de destaque. Pode ser aplicado a eletrodomésticos, eletrônicos ou produtos sazonais com elementos gráficos personalizados.",
+  "rationale": "A imagem ocupa toda a largura e estabelece o contexto visual. O texto centralizado cria um ponto secundário de leitura, enquanto os elementos animados acrescentam movimento à composição. O contraste entre texto e fundo favorece a legibilidade quando há separação tonal suficiente.",
   "tags": [
     "hero",
     "overlay",
@@ -11,18 +21,8 @@
     "elementos-animados",
     "responsivo"
   ],
-  "version": 1,
   "createdAt": "2026-11-05T17:04:17.085Z",
-  "id": "current",
-  "rationale": "A imagem ocupa toda a largura e estabelece o contexto visual. O texto centralizado cria um ponto secundário de leitura, enquanto os elementos animados acrescentam movimento à composição. O contraste entre texto e fundo favorece a legibilidade quando há separação tonal suficiente.",
-  "workspaceId": "senkolib",
-  "mainStructure": "Hero",
-  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "whenToUse": "Indicado para campanhas promocionais, lançamentos e apresentações temáticas que disponham de uma imagem de destaque. Pode ser aplicado a eletrodomésticos, eletrônicos ou produtos sazonais com elementos gráficos personalizados.",
-  "layoutId": "section-7",
+  "descriptiveName": "Hero com Texto Sobreposto e Elementos em Queda",
   "limitations": "Imagens visualmente carregadas podem comprometer a leitura do texto. A animação contínua pode distrair e deve respeitar preferências de movimento reduzido. O posicionamento percentual e as fontes em vw exigem atenção à legibilidade e ao possível transbordamento em telas menores.",
-  "whatIsIt": "Banner de grande formato com imagem de fundo dominante, bloco de textos centralizado na região inferior e cinco elementos gráficos sobrepostos que apresentam animação contínua de queda e rotação.",
-  "purpose": "Destacar uma mensagem principal em uma composição visual de grande impacto, combinando imagem, informações complementares e elementos animados para enriquecer a apresentação.",
-  "updatedAt": "2026-11-05T17:04:17.085Z",
-  "kind": "libraryAnalysis"
+  "mainStructure": "Hero"
 }

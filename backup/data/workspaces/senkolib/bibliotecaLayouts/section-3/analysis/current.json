@@ -1,15 +1,16 @@
 {
-  "updatedByName": "Maicon Santos Silva",
-  "updatedAt": "2026-11-05T16:49:22.480Z",
-  "purpose": "Apresentar uma característica ou diferencial do produto associando uma mensagem objetiva a uma imagem contextualizada, permitindo comunicar visualmente sua proposta principal.",
-  "layoutId": "section-3",
-  "workspaceId": "senkolib",
-  "mainStructure": "Hero",
+  "descriptiveName": "Hero com Imagem Ambientada e Card Sobreposto",
   "kind": "libraryAnalysis",
-  "createdAt": "2026-11-05T16:49:22.480Z",
-  "version": 1,
   "limitations": "Imagens sem espaço livre podem provocar sobreposição inadequada ao produto. É necessário garantir contraste entre texto, painel e fundo. O recorte da imagem com object-fit: cover exige atenção ao enquadramento, especialmente na adaptação para dispositivos móveis.",
+  "updatedByName": "Maicon Santos Silva",
+  "createdAt": "2026-11-05T16:49:22.480Z",
   "rationale": "A imagem dominante estabelece o contexto visual, enquanto o painel agrupa título e descrição em uma área delimitada. A sobreposição aproveita o espaço disponível sem dividir a composição em colunas independentes. O posicionamento lateral preserva a área de destaque do produto e estabelece uma hierarquia entre imagem e informação.",
+  "layoutId": "section-3",
+  "whatIsIt": "Seção de destaque composta por uma imagem ambientada de grande dimensão e um painel de texto sobreposto na região central direita. Utiliza cantos arredondados, título destacado e descrição complementar. Em telas menores, o painel passa a ocupar uma área abaixo da imagem.",
+  "whenToUse": "Indicado para destacar um benefício ou conceito principal quando existe uma fotografia ambientada com espaço adequado para sobreposição. Pode ser utilizado em cosméticos, eletrodomésticos e produtos de decoração.",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "workspaceId": "senkolib",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
   "tags": [
     "hero",
     "overlay",
@@ -19,10 +20,9 @@
     "responsivo",
     "cantos-arredondados"
   ],
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "descriptiveName": "Hero com Imagem Ambientada e Card Sobreposto",
-  "whenToUse": "Indicado para destacar um benefício ou conceito principal quando existe uma fotografia ambientada com espaço adequado para sobreposição. Pode ser utilizado em cosméticos, eletrodomésticos e produtos de decoração.",
+  "purpose": "Apresentar uma característica ou diferencial do produto associando uma mensagem objetiva a uma imagem contextualizada, permitindo comunicar visualmente sua proposta principal.",
+  "updatedAt": "2026-11-05T16:49:22.480Z",
+  "mainStructure": "Hero",
   "id": "current",
-  "whatIsIt": "Seção de destaque composta por uma imagem ambientada de grande dimensão e um painel de texto sobreposto na região central direita. Utiliza cantos arredondados, título destacado e descrição complementar. Em telas menores, o painel passa a ocupar uma área abaixo da imagem.",
-  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2"
+  "version": 1
 }

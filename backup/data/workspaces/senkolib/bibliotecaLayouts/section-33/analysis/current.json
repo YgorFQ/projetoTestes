@@ -1,6 +1,13 @@
 {
-  "id": "current",
+  "kind": "libraryAnalysis",
+  "createdAt": "2026-11-05T16:53:54.028Z",
+  "whatIsIt": "Seção de mídia com player de vídeo centralizado em uma área ampla, com proporção 16:9, cantos arredondados e espaçamento lateral. Permite incorporar vídeos externos ou utilizar arquivos de vídeo próprios.",
+  "rationale": "O player ocupa a área principal da composição, concentrando a atenção no conteúdo audiovisual. A proporção 16:9 preserva o formato horizontal convencional, enquanto o alinhamento centralizado e os espaços laterais estabelecem equilíbrio visual.",
+  "layoutId": "section-33",
+  "version": 1,
   "updatedByName": "Ygor Ferreira",
+  "purpose": "Apresentar demonstrações visuais do produto, como funcionamento, utilização, montagem ou detalhes que podem ser mais facilmente compreendidos por meio de vídeos.",
+  "workspaceId": "senkolib",
   "tags": [
     "video",
     "video-incorporado",
@@ -11,18 +18,11 @@
     "responsivo"
   ],
   "updatedAt": "2026-11-05T16:53:54.028Z",
+  "id": "current",
   "descriptiveName": "Seção de Vídeo Centralizado em Formato 16:9",
-  "workspaceId": "senkolib",
-  "purpose": "Apresentar demonstrações visuais do produto, como funcionamento, utilização, montagem ou detalhes que podem ser mais facilmente compreendidos por meio de vídeos.",
-  "mainStructure": "Outra",
-  "whatIsIt": "Seção de mídia com player de vídeo centralizado em uma área ampla, com proporção 16:9, cantos arredondados e espaçamento lateral. Permite incorporar vídeos externos ou utilizar arquivos de vídeo próprios.",
-  "limitations": "Depende da disponibilidade e das permissões de reprodução do vídeo. Incorporações externas podem apresentar bloqueios, como o erro 153 exibido. Manter iframe e vídeo HTML ativos simultaneamente pode causar conflitos de apresentação.",
-  "createdAt": "2026-11-05T16:53:54.028Z",
-  "rationale": "O player ocupa a área principal da composição, concentrando a atenção no conteúdo audiovisual. A proporção 16:9 preserva o formato horizontal convencional, enquanto o alinhamento centralizado e os espaços laterais estabelecem equilíbrio visual.",
   "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "version": 1,
-  "layoutId": "section-33",
   "whenToUse": "Indicado quando existem vídeos demonstrativos relevantes, especialmente para eletrodomésticos, ferramentas, eletrônicos ou produtos que exigem explicações práticas de funcionamento e utilização.",
-  "kind": "libraryAnalysis",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "limitations": "Depende da disponibilidade e das permissões de reprodução do vídeo. Incorporações externas podem apresentar bloqueios, como o erro 153 exibido. Manter iframe e vídeo HTML ativos simultaneamente pode causar conflitos de apresentação.",
+  "mainStructure": "Outra"
 }

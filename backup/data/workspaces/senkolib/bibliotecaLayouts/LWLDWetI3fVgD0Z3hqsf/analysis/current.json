@@ -1,4 +1,19 @@
 {
+  "updatedByName": "Ygor Ferreira",
+  "purpose": "Apresentar diferentes funcionalidades ou características de um produto em uma única área, permitindo explorar individualmente cada recurso sem exibir todas as explicações simultaneamente.",
+  "limitations": "Apenas um painel fica visível por vez, exigindo interação para consultar os demais conteúdos. Muitos cartões podem dificultar a navegação, especialmente em dispositivos móveis. A implementação utiliza seletores CSS :has(), exigindo compatibilidade do navegador e atenção à acessibilidade dos controles.",
+  "id": "current",
+  "updatedAt": "2026-11-05T16:56:20.571Z",
+  "version": 1,
+  "kind": "libraryAnalysis",
+  "descriptiveName": "Tabs de Recursos com Cards e Painel Dinâmico",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whenToUse": "Indicado para produtos com múltiplas funcionalidades independentes, como tecnologias de televisores, programas de lavadoras ou modos de operação de eletrodomésticos, especialmente quando cada recurso possui um ícone e uma explicação breve.",
+  "workspaceId": "senkolib",
+  "rationale": "Os cartões mantêm as opções disponíveis para seleção direta, enquanto o painel superior concentra a informação principal. A hierarquia tipográfica destaca o conteúdo selecionado, e as mudanças de cor e borda identificam a opção ativa. Essa organização utiliza divulgação progressiva para reduzir a quantidade de informações exibidas simultaneamente.",
+  "mainStructure": "Tabs",
+  "createdAt": "2026-11-05T16:56:20.571Z",
   "tags": [
     "tabs",
     "cards",
@@ -8,21 +23,6 @@
     "interativo",
     "responsivo"
   ],
-  "rationale": "Os cartões mantêm as opções disponíveis para seleção direta, enquanto o painel superior concentra a informação principal. A hierarquia tipográfica destaca o conteúdo selecionado, e as mudanças de cor e borda identificam a opção ativa. Essa organização utiliza divulgação progressiva para reduzir a quantidade de informações exibidas simultaneamente.",
-  "createdAt": "2026-11-05T16:56:20.571Z",
-  "updatedByName": "Ygor Ferreira",
-  "version": 1,
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "descriptiveName": "Tabs de Recursos com Cards e Painel Dinâmico",
-  "mainStructure": "Tabs",
-  "whenToUse": "Indicado para produtos com múltiplas funcionalidades independentes, como tecnologias de televisores, programas de lavadoras ou modos de operação de eletrodomésticos, especialmente quando cada recurso possui um ícone e uma explicação breve.",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
   "layoutId": "LWLDWetI3fVgD0Z3hqsf",
-  "workspaceId": "senkolib",
-  "updatedAt": "2026-11-05T16:56:20.571Z",
-  "whatIsIt": "Seção interativa com cinco cartões de seleção organizados abaixo de um painel de destaque. Cada cartão alterna o título, a descrição e o ícone exibidos no painel superior, que utiliza uma composição Split.",
-  "purpose": "Apresentar diferentes funcionalidades ou características de um produto em uma única área, permitindo explorar individualmente cada recurso sem exibir todas as explicações simultaneamente.",
-  "id": "current",
-  "limitations": "Apenas um painel fica visível por vez, exigindo interação para consultar os demais conteúdos. Muitos cartões podem dificultar a navegação, especialmente em dispositivos móveis. A implementação utiliza seletores CSS :has(), exigindo compatibilidade do navegador e atenção à acessibilidade dos controles.",
-  "kind": "libraryAnalysis"
+  "whatIsIt": "Seção interativa com cinco cartões de seleção organizados abaixo de um painel de destaque. Cada cartão alterna o título, a descrição e o ícone exibidos no painel superior, que utiliza uma composição Split."
 }

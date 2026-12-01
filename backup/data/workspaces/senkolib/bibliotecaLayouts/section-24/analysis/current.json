@@ -1,5 +1,6 @@
 {
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "updatedAt": "2026-11-05T17:10:47.214Z",
+  "limitations": "Apenas uma imagem e sua legenda ficam visíveis por vez, exigindo interação para consultar as demais. Textos extensos podem desequilibrar os cartões, e a navegação deve permanecer clara em dispositivos móveis.",
   "tags": [
     "tabs",
     "split",
@@ -9,20 +10,19 @@
     "interativo",
     "responsivo"
   ],
-  "updatedByName": "Ygor Ferreira",
-  "rationale": "A divisão em duas colunas equilibra informações textuais e demonstrações visuais. Os cartões mantêm as opções acessíveis, enquanto o destaque em laranja identifica a seleção ativa. A troca de imagens e legendas concentra a atenção no recurso escolhido.",
-  "createdAt": "2026-11-05T17:10:47.214Z",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "layoutId": "section-24",
-  "version": 1,
   "mainStructure": "Tabs",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
   "whenToUse": "Indicado para produtos com duas ou três características que possam ser ilustradas separadamente, como materiais de utensílios, funcionalidades de eletrodomésticos ou detalhes de ferramentas.",
-  "workspaceId": "senkolib",
-  "whatIsIt": "Seção interativa em formato Split, com três cartões selecionáveis e um painel visual. Cada seleção altera a imagem e a legenda correspondente, mantendo as opções disponíveis para navegação.",
-  "descriptiveName": "Tabs de Benefícios com Cards e Imagens Alternáveis",
-  "updatedAt": "2026-11-05T17:10:47.214Z",
-  "id": "current",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "createdAt": "2026-11-05T17:10:47.214Z",
   "kind": "libraryAnalysis",
-  "limitations": "Apenas uma imagem e sua legenda ficam visíveis por vez, exigindo interação para consultar as demais. Textos extensos podem desequilibrar os cartões, e a navegação deve permanecer clara em dispositivos móveis.",
-  "purpose": "Apresentar características e benefícios individualmente, associando explicações curtas a imagens específicas para facilitar a exploração visual dos diferenciais de um produto."
+  "rationale": "A divisão em duas colunas equilibra informações textuais e demonstrações visuais. Os cartões mantêm as opções acessíveis, enquanto o destaque em laranja identifica a seleção ativa. A troca de imagens e legendas concentra a atenção no recurso escolhido.",
+  "workspaceId": "senkolib",
+  "descriptiveName": "Tabs de Benefícios com Cards e Imagens Alternáveis",
+  "updatedByName": "Ygor Ferreira",
+  "version": 1,
+  "id": "current",
+  "whatIsIt": "Seção interativa em formato Split, com três cartões selecionáveis e um painel visual. Cada seleção altera a imagem e a legenda correspondente, mantendo as opções disponíveis para navegação.",
+  "purpose": "Apresentar características e benefícios individualmente, associando explicações curtas a imagens específicas para facilitar a exploração visual dos diferenciais de um produto.",
+  "layoutId": "section-24"
 }
