@@ -1,0 +1,28 @@
+{
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whatIsIt": "Seção dividida em duas colunas, com um vídeo incorporado em formato 16:9 e um bloco textual composto por título, descrição e lista de tópicos com ícones. Em telas menores, os elementos são empilhados verticalmente.",
+  "workspaceId": "senkolib",
+  "whenToUse": "Indicado para produtos com vídeos demonstrativos ou tutoriais, como eletrodomésticos, ferramentas e cosméticos, especialmente quando a demonstração pode ser complementada por instruções ou características relevantes.",
+  "kind": "libraryAnalysis",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "version": 1,
+  "rationale": "A divisão em colunas permite relacionar a demonstração visual às explicações sem sobrepor informações. O título estabelece a hierarquia, enquanto a lista com ícones facilita a identificação dos pontos principais. O espaçamento entre os blocos favorece a leitura.",
+  "createdAt": "2026-11-05T16:51:31.006Z",
+  "id": "current",
+  "limitations": "Depende da disponibilidade e das permissões de incorporação do vídeo externo. É necessário verificar a reprodução, a acessibilidade e a legibilidade dos textos. Descrições extensas podem desequilibrar as colunas.",
+  "mainStructure": "Split",
+  "tags": [
+    "split",
+    "video",
+    "iframe",
+    "lista-com-icones",
+    "duas-colunas",
+    "responsivo",
+    "layout-reversivel"
+  ],
+  "descriptiveName": "Split de Vídeo Demonstrativo com Lista de Destaques",
+  "layoutId": "OHMfwMDRXJPzzWPucyBW",
+  "updatedByName": "Ygor Ferreira",
+  "updatedAt": "2026-11-05T16:51:31.006Z",
+  "purpose": "Apresentar demonstrações práticas, instruções de utilização ou funcionalidades do produto, combinando conteúdo audiovisual com informações resumidas para orientar o consumidor."
+}

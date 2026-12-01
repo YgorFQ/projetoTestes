@@ -1,0 +1,27 @@
+{
+  "updatedByName": "Ygor Ferreira",
+  "workspaceId": "senkolib",
+  "version": 1,
+  "whatIsIt": "Seção dividida em duas áreas: imagem destacada com cantos arredondados à esquerda e conteúdo textual à direita, composto por título, descrição e lista de benefícios com ícones de confirmação.",
+  "kind": "libraryAnalysis",
+  "mainStructure": "Split",
+  "id": "current",
+  "descriptiveName": "Split de Imagem Lateral com Lista de Benefícios",
+  "updatedAt": "2026-11-05T16:59:37.975Z",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whenToUse": "Indicado para produtos com uma imagem representativa, uma mensagem principal e três ou mais benefícios objetivos. Pode apresentar características de cosméticos, eletrodomésticos ou acessórios.",
+  "limitations": "Imagens inadequadas ou indisponíveis comprometem a composição. Títulos extensos e listas muito longas podem desequilibrar as colunas. Em telas menores que 768px, o conteúdo é empilhado verticalmente, exigindo atenção ao comprimento dos textos.",
+  "tags": [
+    "split",
+    "imagem-lateral",
+    "lista-de-beneficios",
+    "icones",
+    "layout-assimetrico",
+    "responsivo"
+  ],
+  "purpose": "Relacionar a apresentação visual do produto aos seus principais benefícios, combinando uma imagem de destaque com informações curtas e fáceis de consultar.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "createdAt": "2026-11-05T16:59:37.975Z",
+  "layoutId": "qAXLOZHnkJeHggXz0TEg",
+  "rationale": "A divisão assimétrica de 56% para imagem e 44% para texto equilibra destaque visual e informação. O título estabelece a hierarquia, enquanto a lista com ícones repetidos facilita a identificação dos benefícios. O espaçamento separa os grupos sem comprometer sua relação."
+}

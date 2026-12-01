@@ -1,15 +1,15 @@
 {
-  "workspaceId": "senkolib",
+  "id": "maicon-colecoes",
+  "createdBy": "legacy-import",
+  "updatedByName": "Importacao inicial",
+  "groupId": "maicon",
+  "createdAt": "2026-08-15T15:14:08.221Z",
+  "updatedBy": "legacy-import",
+  "version": 1,
   "nameKey": "maicon colecoes",
   "name": "Maicon Coleções",
-  "groupId": "maicon",
-  "updatedBy": "legacy-import",
   "legacyId": "maicon-colecoes",
-  "createdAt": "2026-08-15T15:14:08.221Z",
   "updatedAt": "2026-08-15T15:14:08.221Z",
-  "id": "maicon-colecoes",
-  "version": 1,
-  "createdBy": "legacy-import",
-  "tags": [],
-  "updatedByName": "Importacao inicial"
+  "workspaceId": "senkolib",
+  "tags": []
 }

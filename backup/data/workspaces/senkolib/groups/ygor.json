@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-08-15T15:14:08.138Z",
-  "createdAt": "2026-08-15T15:14:08.138Z",
-  "name": "Ygor",
+  "version": 1,
   "updatedByName": "Importacao inicial",
-  "nameKey": "ygor",
-  "updatedBy": "legacy-import",
-  "color": "#1a9e52",
-  "workspaceId": "senkolib",
-  "id": "ygor",
   "createdBy": "legacy-import",
-  "version": 1
+  "name": "Ygor",
+  "createdAt": "2026-08-15T15:14:08.138Z",
+  "nameKey": "ygor",
+  "color": "#1a9e52",
+  "updatedAt": "2026-08-15T15:14:08.138Z",
+  "workspaceId": "senkolib",
+  "updatedBy": "legacy-import",
+  "id": "ygor"
 }

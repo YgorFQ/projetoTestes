@@ -1,0 +1,28 @@
+{
+  "purpose": "Apresentar demonstrações práticas, funcionalidades ou experiências de uso por meio de vídeos, permitindo visualizar o produto em movimento.",
+  "kind": "libraryAnalysis",
+  "descriptiveName": "Vídeo Demonstrativo em Moldura de Smartphone",
+  "whatIsIt": "Seção centralizada com vídeo vertical reproduzido dentro de uma moldura que simula um smartphone, incluindo bordas arredondadas, notch superior e uma legenda descritiva abaixo.",
+  "updatedByName": "Maicon Santos Silva",
+  "mainStructure": "Outra",
+  "workspaceId": "senkolib",
+  "updatedAt": "2026-11-05T17:17:24.702Z",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "version": 1,
+  "whenToUse": "Indicado quando há vídeos demonstrativos em formato vertical, como aplicações de cosméticos, funcionamento de eletrodomésticos ou demonstrações de acessórios. Especialmente útil para materiais produzidos originalmente para dispositivos móveis.",
+  "id": "current",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "limitations": "O formato vertical ocupa bastante altura em telas desktop. A reprodução automática em loop pode distrair, e a ausência de controles e legendas limita a acessibilidade. Arquivos MOV podem apresentar problemas de compatibilidade entre navegadores.",
+  "tags": [
+    "video",
+    "smartphone",
+    "demonstracao",
+    "midia-vertical",
+    "centralizado",
+    "responsivo",
+    "autoplay"
+  ],
+  "createdAt": "2026-11-05T17:17:24.702Z",
+  "layoutId": "section-13",
+  "rationale": "A moldura de smartphone contextualiza o formato vertical do vídeo. O alinhamento centralizado e o espaço negativo direcionam a atenção para a demonstração, enquanto a legenda inferior complementa o conteúdo sem competir com o elemento visual principal."
+}

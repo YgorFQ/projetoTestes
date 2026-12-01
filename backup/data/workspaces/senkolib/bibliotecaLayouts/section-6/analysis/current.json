@@ -1,0 +1,28 @@
+{
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "kind": "libraryAnalysis",
+  "rationale": "A imagem dominante estabelece o foco visual, enquanto o agrupamento do título e da descrição cria uma hierarquia de leitura. O painel translúcido busca melhorar o contraste sobre a fotografia. A disposição vertical no mobile separa imagem e texto, preservando espaço para leitura.",
+  "mainStructure": "Hero",
+  "descriptiveName": "Hero com Imagem Panorâmica e Texto Sobreposto",
+  "createdAt": "2026-11-05T17:02:20.814Z",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "layoutId": "section-6",
+  "id": "current",
+  "updatedByName": "Maicon Santos Silva",
+  "whenToUse": "Indicado para apresentações que possuem uma imagem horizontal de qualidade e uma mensagem breve, como o destaque inicial de eletrodomésticos, móveis, cosméticos ou produtos de papelaria.",
+  "workspaceId": "senkolib",
+  "purpose": "Apresentar visualmente um produto ou campanha, associando uma imagem de destaque a uma mensagem curta que contextualiza seus principais atributos ou benefícios.",
+  "whatIsIt": "Seção de destaque com imagem panorâmica em largura total, título e descrição. No desktop, o texto é posicionado sobre a imagem em um painel translúcido. No mobile, o conteúdo textual aparece abaixo da imagem.",
+  "updatedAt": "2026-11-05T17:02:20.814Z",
+  "limitations": "Imagens com muitos detalhes podem comprometer a legibilidade do texto sobreposto. É necessário ajustar contraste, posicionamento e enquadramento. No mobile, o recorte em proporção 4:3 pode ocultar partes importantes da imagem.",
+  "version": 1,
+  "tags": [
+    "hero",
+    "overlay",
+    "texto-sobreposto",
+    "full-width",
+    "imagem-responsiva",
+    "painel-translucido",
+    "responsivo"
+  ]
+}

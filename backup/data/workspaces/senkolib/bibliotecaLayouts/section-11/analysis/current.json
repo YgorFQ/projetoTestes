@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-11-05T17:11:54.717Z",
+  "descriptiveName": "Grid Responsivo de Diferenciais com Cards e Ícones",
+  "id": "current",
+  "updatedByName": "Maicon Santos Silva",
+  "limitations": "Textos extensos podem gerar cartões desproporcionais e prejudicar a leitura. A grade prevê até cinco colunas em telas grandes, mas poucos itens podem deixar espaços vazios. É importante manter ícones consistentes e descrições concisas.",
+  "whatIsIt": "Seção com título centralizado e grade de cartões informativos. Cada card apresenta um ícone superior, um subtítulo e uma descrição, com bordas suaves, cantos arredondados e conteúdo centralizado.",
+  "tags": [
+    "grid",
+    "cards",
+    "icones",
+    "responsivo",
+    "diferenciais",
+    "conteudo-estatico"
+  ],
+  "mainStructure": "Grid",
+  "version": 1,
+  "rationale": "A repetição dos cartões cria consistência visual, enquanto o agrupamento de ícone, título e descrição facilita a associação das informações. O título estabelece a hierarquia principal e os espaçamentos separam os conteúdos, favorecendo a leitura individual.",
+  "layoutId": "section-11",
+  "createdAt": "2026-11-05T17:11:54.717Z",
+  "workspaceId": "senkolib",
+  "kind": "libraryAnalysis",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "purpose": "Organizar características, benefícios ou diferenciais em blocos independentes, permitindo que o consumidor identifique e consulte rapidamente as informações mais relevantes.",
+  "whenToUse": "Indicado para produtos com diferentes características que podem ser explicadas brevemente, como recursos de eletrodomésticos, propriedades de materiais ou funcionalidades de equipamentos eletrônicos.",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2"
+}

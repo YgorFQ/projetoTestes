@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-05T17:13:21.711Z",
+  "descriptiveName": "Comparador Visual Antes e Depois com Divisor Animado",
+  "rationale": "A sobreposição mantém as imagens na mesma posição, facilitando a identificação das diferenças. O divisor animado direciona a atenção para as áreas comparadas, enquanto a legenda inferior contextualiza a demonstração sem competir com as imagens.",
+  "limitations": "Imagens desalinhadas ou com enquadramentos diferentes prejudicam a comparação. A animação contínua pode distrair, não oferece controle manual e deve considerar usuários sensíveis a movimento. Textos incorporados às imagens podem perder legibilidade em telas pequenas.",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "whenToUse": "Indicado para demonstrar melhorias visuais, resultados de tratamentos, recursos de imagem ou transformações de superfícies. Funciona melhor quando existem duas imagens equivalentes, com enquadramento e proporções compatíveis.",
+  "layoutId": "section-12",
+  "kind": "libraryAnalysis",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "workspaceId": "senkolib",
+  "updatedAt": "2026-11-05T17:13:21.711Z",
+  "tags": [
+    "comparison",
+    "antes-depois",
+    "imagens-sobrepostas",
+    "divisor-animado",
+    "animacao-css",
+    "responsivo",
+    "legenda"
+  ],
+  "purpose": "Demonstrar visualmente diferenças entre duas condições, resultados ou tecnologias, permitindo comparar características por meio de uma transição automática.",
+  "whatIsIt": "Seção comparativa composta por duas imagens sobrepostas, com uma linha divisória que se desloca horizontalmente por animação CSS, revelando alternadamente as diferenças visuais. Possui legenda centralizada abaixo.",
+  "mainStructure": "Comparison",
+  "id": "current",
+  "updatedByName": "Maicon Santos Silva"
+}

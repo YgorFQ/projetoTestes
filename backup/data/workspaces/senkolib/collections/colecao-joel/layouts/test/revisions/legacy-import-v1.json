@@ -1,14 +1,14 @@
 {
-  "createdByName": "Importacao inicial",
-  "css": "",
   "createdAt": "2026-08-15T15:14:08.167Z",
   "tags": [],
-  "html": "teste",
+  "resourceId": "test",
   "workspaceId": "senkolib",
-  "baseRevisionId": null,
   "name": "test",
   "createdBy": "legacy-import",
+  "baseRevisionId": null,
+  "css": "",
   "revisionId": "legacy-import-v1",
-  "resourceId": "test",
-  "kind": "collectionLayout"
+  "html": "teste",
+  "kind": "collectionLayout",
+  "createdByName": "Importacao inicial"
 }

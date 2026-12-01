@@ -1,17 +1,17 @@
 {
-  "updatedBy": "legacy-import",
-  "groupId": "joel",
-  "nameKey": "colecao joel",
-  "legacyId": "colecao-joel",
+  "id": "colecao-joel",
   "name": "Coleção Joel",
-  "updatedByName": "Importacao inicial",
-  "createdBy": "legacy-import",
+  "nameKey": "colecao joel",
   "tags": [
     "Responsivo"
   ],
   "workspaceId": "senkolib",
-  "createdAt": "2026-08-15T15:14:08.218Z",
   "updatedAt": "2026-08-15T15:14:08.218Z",
+  "createdBy": "legacy-import",
+  "updatedBy": "legacy-import",
+  "updatedByName": "Importacao inicial",
   "version": 1,
-  "id": "colecao-joel"
+  "legacyId": "colecao-joel",
+  "createdAt": "2026-08-15T15:14:08.218Z",
+  "groupId": "joel"
 }

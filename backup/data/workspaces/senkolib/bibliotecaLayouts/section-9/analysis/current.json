@@ -1,0 +1,28 @@
+{
+  "mainStructure": "Accordion",
+  "descriptiveName": "Accordion de FAQ com Cards Expansíveis",
+  "purpose": "Organizar dúvidas frequentes, orientações e informações complementares sobre produtos, permitindo consultar respostas individualmente sem sobrecarregar a página.",
+  "layoutId": "section-9",
+  "limitations": "Respostas muito extensas podem gerar cartões desproporcionais quando expandidos. O conteúdo oculto exige interação para leitura, e listas excessivamente longas podem dificultar a localização de perguntas. É importante manter títulos objetivos e controles acessíveis.",
+  "updatedByName": "Maicon Santos Silva",
+  "id": "current",
+  "kind": "libraryAnalysis",
+  "updatedAt": "2026-11-05T17:08:39.370Z",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "workspaceId": "senkolib",
+  "tags": [
+    "accordion",
+    "faq",
+    "cards",
+    "interativo",
+    "expansivel",
+    "layout-vertical",
+    "responsivo"
+  ],
+  "whenToUse": "Indicado para produtos com diversas dúvidas recorrentes, como eletrodomésticos, eletrônicos ou cosméticos. Funciona especialmente bem quando há várias respostas independentes que não precisam permanecer visíveis simultaneamente.",
+  "version": 1,
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "createdAt": "2026-11-05T17:08:39.370Z",
+  "rationale": "O alinhamento centralizado estabelece a hierarquia inicial, enquanto os cartões repetidos criam consistência e ritmo visual. Os espaçamentos separam as perguntas, e os ícones de expansão indicam a interação. A divulgação progressiva mantém as respostas ocultas até serem solicitadas.",
+  "whatIsIt": "Seção de perguntas frequentes com título e subtítulo centralizados, seguida de cinco cartões empilhados. Cada cartão possui uma pergunta, um ícone de expansão e uma resposta revelada ao clicar."
+}

@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-11-05T17:12:51.830Z",
+  "updatedByName": "Ygor Ferreira",
+  "purpose": "Apresentar diferentes perspectivas, detalhes e situações de uso de um produto por meio de sequências visuais organizadas em temas, permitindo explorar as imagens individualmente.",
+  "layoutId": "section-23",
+  "workspaceId": "senkolib",
+  "mainStructure": "Carousel",
+  "kind": "libraryAnalysis",
+  "createdAt": "2026-11-05T17:12:51.830Z",
+  "version": 1,
+  "limitations": "As imagens não selecionadas dependem de interação para serem visualizadas. Fotografias precisam comportar cortes em diferentes proporções, e os textos sobrepostos exigem contraste adequado. A implementação prevê até três grupos e quatro slides por grupo.",
+  "rationale": "As miniaturas circulares agrupam os temas e oferecem acesso direto a cada sequência. O visualizador concentra a atenção em uma imagem por vez, enquanto as setas, o contador e a barra de progresso orientam a navegação. Os textos sobrepostos contextualizam cada imagem sem ocupar uma área separada.",
+  "tags": [
+    "carrossel",
+    "tabs",
+    "gallery",
+    "imagens-circulares",
+    "texto-sobreposto",
+    "interativo",
+    "responsivo"
+  ],
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "descriptiveName": "Carrossel de Stories com Miniaturas Circulares",
+  "whenToUse": "Indicado para produtos com diversas fotografias de uso, ambientação ou detalhes, como calçados, roupas e acessórios. Funciona especialmente quando as imagens podem ser organizadas em pequenas sequências temáticas.",
+  "id": "current",
+  "whatIsIt": "Seção interativa com três miniaturas circulares que selecionam grupos de stories. Um painel amplo apresenta imagens com textos sobrepostos, barra de progresso, identificação do grupo e setas para navegar entre os slides.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
+}

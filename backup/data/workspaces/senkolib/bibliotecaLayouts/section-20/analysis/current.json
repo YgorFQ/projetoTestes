@@ -1,0 +1,28 @@
+{
+  "descriptiveName": "Grid de Benefícios com Texto Lateral e Ícones",
+  "purpose": "Apresentar múltiplos benefícios ou diferenciais de um produto de forma resumida, permitindo consultar rapidamente suas principais características.",
+  "updatedByName": "Ygor Ferreira",
+  "updatedAt": "2026-11-05T17:18:32.695Z",
+  "whatIsIt": "Seção informativa que combina um bloco lateral de título e descrição com uma grade de cartões. Cada cartão apresenta uma característica acompanhada de um ícone circular de confirmação.",
+  "id": "current",
+  "tags": [
+    "grid",
+    "split",
+    "cards",
+    "icones",
+    "checklist",
+    "beneficios",
+    "responsivo"
+  ],
+  "limitations": "Descrições extensas podem gerar cartões desproporcionais e dificultar a leitura. Muitos benefícios aumentam a altura da seção, especialmente em dispositivos móveis, onde a grade passa a apresentar menos colunas.",
+  "mainStructure": "Grid",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "createdAt": "2026-11-05T17:18:32.695Z",
+  "kind": "libraryAnalysis",
+  "rationale": "A divisão entre introdução e cartões estabelece dois níveis de leitura: contextualização e consulta rápida. A repetição dos cartões cria consistência visual, enquanto os ícones e o alinhamento facilitam a identificação de cada característica. Os espaçamentos separam as informações sem comprometer o agrupamento.",
+  "version": 1,
+  "workspaceId": "senkolib",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whenToUse": "Indicado para produtos com diversos benefícios que podem ser descritos em frases curtas, como características de eletrodomésticos, ferramentas ou produtos de cuidados pessoais. Não exige imagens individuais para cada informação.",
+  "layoutId": "section-20"
+}

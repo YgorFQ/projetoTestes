@@ -1,0 +1,28 @@
+{
+  "layoutId": "section-26",
+  "kind": "libraryAnalysis",
+  "updatedAt": "2026-11-05T17:06:29.245Z",
+  "limitations": "Apenas um painel fica visível por vez, exigindo interação para consultar os demais. Textos extensos podem desequilibrar a composição. Recomenda-se validar a navegação por teclado e a acessibilidade dos painéis ocultos.",
+  "id": "current",
+  "version": 1,
+  "whenToUse": "Indicado para produtos com poucas funcionalidades distintas e explicações curtas, como modos de um eletrodoméstico, tecnologias de uma televisão ou recursos de um equipamento multifuncional.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "descriptiveName": "Tabs de Funcionalidades com Split e Imagem Lateral",
+  "mainStructure": "Tabs",
+  "rationale": "A divisão em duas colunas equilibra a referência visual e as informações. As abas agrupam opções relacionadas e permanecem visíveis durante a navegação. O contraste da aba ativa indica a seleção, enquanto a troca de conteúdo favorece a divulgação progressiva.",
+  "workspaceId": "senkolib",
+  "createdAt": "2026-11-05T17:06:29.245Z",
+  "whatIsIt": "Seção interativa em layout Split, com imagem à esquerda e conteúdo à direita. Apresenta três abas horizontais que alternam títulos e descrições em um painel, mantendo a imagem principal fixa.",
+  "purpose": "Organizar diferentes funcionalidades ou características de um produto, permitindo consultar explicações individuais sem ocupar espaço com vários blocos de texto simultâneos.",
+  "updatedByName": "Ygor Ferreira",
+  "tags": [
+    "tabs",
+    "split",
+    "interativo",
+    "painel-dinamico",
+    "imagem-lateral",
+    "seletor-horizontal",
+    "responsivo"
+  ],
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
+}

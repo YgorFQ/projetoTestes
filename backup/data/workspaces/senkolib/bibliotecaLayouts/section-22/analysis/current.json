@@ -1,0 +1,28 @@
+{
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "tags": [
+    "tabela",
+    "duas-colunas",
+    "linhas-alternadas",
+    "cabecalho-destacado",
+    "dados-estruturados",
+    "hover",
+    "produtos-relacionados"
+  ],
+  "whenToUse": "Indicado para apresentar listas de produtos relacionados, variações de tamanho e cor, códigos de referência ou especificações organizadas em registros. Também pode ser utilizado para listar modelos e capacidades de eletrodomésticos.",
+  "purpose": "Organizar informações de produtos, como códigos SKU, nomes, modelos e variações, permitindo identificar e consultar diferentes itens em uma mesma estrutura.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "workspaceId": "senkolib",
+  "rationale": "O cabeçalho contrastante identifica as categorias de informação. A alternância de cores entre as linhas facilita o acompanhamento horizontal dos dados, enquanto o alinhamento consistente das colunas favorece a comparação e a localização dos registros.",
+  "createdAt": "2026-11-05T17:14:40.817Z",
+  "whatIsIt": "Seção composta por uma tabela de duas colunas, com cabeçalho colorido, linhas de fundo alternado e separadores horizontais. Os dados são apresentados em um contêiner branco com cantos arredondados e sombra suave.",
+  "descriptiveName": "Tabela de Produtos com Cabeçalho Destacado e Linhas Alternadas",
+  "updatedByName": "Ygor Ferreira",
+  "version": 1,
+  "layoutId": "section-22",
+  "limitations": "Títulos extensos podem comprometer a leitura em telas pequenas, pois não há rolagem horizontal específica. O destaque ao passar o cursor não oferece o mesmo feedback em dispositivos sensíveis ao toque.",
+  "mainStructure": "Table / Specs",
+  "kind": "libraryAnalysis",
+  "id": "current",
+  "updatedAt": "2026-11-05T17:14:40.817Z"
+}

@@ -1,0 +1,28 @@
+{
+  "updatedByName": "Ygor Ferreira",
+  "purpose": "Apresentar diferentes aplicações, características ou situações de uso de um produto, associando imagens contextualizadas a explicações individuais.",
+  "layoutId": "section-19",
+  "workspaceId": "senkolib",
+  "mainStructure": "Carousel",
+  "updatedAt": "2026-11-05T17:21:15.321Z",
+  "kind": "libraryAnalysis",
+  "whenToUse": "Indicado para produtos com três aplicações ou características distintas que possam ser ilustradas individualmente, como usos de ferramentas, acessórios e eletrodomésticos em diferentes ambientes.",
+  "descriptiveName": "Carrossel Responsivo de Aplicações com Cards",
+  "tags": [
+    "carrossel",
+    "cards",
+    "imagens",
+    "grid",
+    "responsivo",
+    "navegacao-horizontal",
+    "indicadores"
+  ],
+  "id": "current",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "version": 1,
+  "createdAt": "2026-11-05T17:21:15.321Z",
+  "rationale": "A repetição dos cartões cria consistência visual e facilita a identificação de cada aplicação. As imagens contextualizam as informações, enquanto os textos complementam a explicação. O layout adapta a quantidade de cartões destacados ao espaço disponível.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "limitations": "Textos extensos podem gerar cartões desproporcionais. No código fornecido, os seletores CSS exigem inputs radio antes da seção, mas eles estão dentro dela, impedindo a ativação dos estados e da navegação. É necessário corrigir essa estrutura.",
+  "whatIsIt": "Seção com título centralizado e três cartões compostos por imagem, título e descrição. No desktop, os cartões aparecem lado a lado; em telas menores, o CSS prevê navegação horizontal por setas e indicadores."
+}

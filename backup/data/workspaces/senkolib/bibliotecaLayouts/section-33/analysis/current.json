@@ -1,0 +1,28 @@
+{
+  "id": "current",
+  "updatedByName": "Ygor Ferreira",
+  "tags": [
+    "video",
+    "video-incorporado",
+    "midia",
+    "centralizado",
+    "proporcao-16-9",
+    "bordas-arredondadas",
+    "responsivo"
+  ],
+  "updatedAt": "2026-11-05T16:53:54.028Z",
+  "descriptiveName": "Seção de Vídeo Centralizado em Formato 16:9",
+  "workspaceId": "senkolib",
+  "purpose": "Apresentar demonstrações visuais do produto, como funcionamento, utilização, montagem ou detalhes que podem ser mais facilmente compreendidos por meio de vídeos.",
+  "mainStructure": "Outra",
+  "whatIsIt": "Seção de mídia com player de vídeo centralizado em uma área ampla, com proporção 16:9, cantos arredondados e espaçamento lateral. Permite incorporar vídeos externos ou utilizar arquivos de vídeo próprios.",
+  "limitations": "Depende da disponibilidade e das permissões de reprodução do vídeo. Incorporações externas podem apresentar bloqueios, como o erro 153 exibido. Manter iframe e vídeo HTML ativos simultaneamente pode causar conflitos de apresentação.",
+  "createdAt": "2026-11-05T16:53:54.028Z",
+  "rationale": "O player ocupa a área principal da composição, concentrando a atenção no conteúdo audiovisual. A proporção 16:9 preserva o formato horizontal convencional, enquanto o alinhamento centralizado e os espaços laterais estabelecem equilíbrio visual.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "version": 1,
+  "layoutId": "section-33",
+  "whenToUse": "Indicado quando existem vídeos demonstrativos relevantes, especialmente para eletrodomésticos, ferramentas, eletrônicos ou produtos que exigem explicações práticas de funcionamento e utilização.",
+  "kind": "libraryAnalysis",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
+}

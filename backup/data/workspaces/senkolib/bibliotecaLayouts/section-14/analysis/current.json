@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "grid",
+    "imagem-central",
+    "icones",
+    "colunas-laterais",
+    "caracteristicas",
+    "responsivo"
+  ],
+  "rationale": "A imagem central estabelece o foco visual, enquanto os blocos laterais distribuem as informações de maneira equilibrada. A repetição de ícones, títulos e espaçamentos cria consistência e facilita a identificação de cada característica.",
+  "createdAt": "2026-11-05T17:22:06.096Z",
+  "updatedByName": "Maicon Santos Silva",
+  "version": 1,
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "descriptiveName": "Grid de Características com Imagem Central",
+  "mainStructure": "Grid",
+  "whenToUse": "Indicado para produtos com quatro características principais e uma imagem representativa, como eletrodomésticos, eletrônicos ou ferramentas. Funciona melhor com descrições curtas e independentes.",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "layoutId": "section-14",
+  "workspaceId": "senkolib",
+  "updatedAt": "2026-11-05T17:22:06.096Z",
+  "whatIsIt": "Seção com título e descrição superiores, seguida de uma composição em três colunas: imagem central em destaque e quatro blocos informativos distribuídos nas laterais, cada um com ícone, título e descrição.",
+  "id": "current",
+  "purpose": "Apresentar características e diferenciais de um produto de forma simultânea, relacionando informações objetivas a uma imagem de referência.",
+  "limitations": "Textos extensos podem desequilibrar as colunas e reduzir a legibilidade. Em telas menores, os elementos passam a uma disposição vertical, aumentando a extensão da seção. A imagem precisa funcionar em diferentes proporções.",
+  "kind": "libraryAnalysis"
+}

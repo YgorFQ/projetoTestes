@@ -1,0 +1,28 @@
+{
+  "whatIsIt": "Seção visual composta por uma imagem centralizada em um bloco com perspectiva tridimensional, profundidade simulada e sombra. Ao passar o cursor, o elemento gira suavemente no eixo vertical, reforçando o efeito 3D.",
+  "updatedAt": "2026-11-05T16:46:56.515Z",
+  "limitations": "As dimensões fixas podem provocar problemas em telas pequenas. A interação depende do hover, pouco adequado a dispositivos sensíveis ao toque. Textos incorporados à imagem podem comprometer a legibilidade e a acessibilidade.",
+  "descriptiveName": "Mockup 3D de Imagem com Rotação no Hover",
+  "version": 1,
+  "kind": "libraryAnalysis",
+  "rationale": "A composição centralizada concentra a atenção em um único elemento. A perspectiva, a sombra projetada e as bordas simulam volume, enquanto a rotação no hover permite observar a representação sob outro ângulo. O espaço livre ao redor favorece o isolamento visual da imagem.",
+  "createdAt": "2026-11-05T16:46:56.515Z",
+  "tags": [
+    "mockup-3d",
+    "imagem-centralizada",
+    "perspectiva",
+    "rotacao-hover",
+    "efeito-3d",
+    "sombra",
+    "animacao-css"
+  ],
+  "mainStructure": "Outra",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "workspaceId": "senkolib",
+  "layoutId": "section 39.3 (caderno)",
+  "id": "current",
+  "whenToUse": "Indicado para destacar imagens de produtos, guias de medidas, embalagens ou materiais ilustrativos que se beneficiem de uma apresentação tridimensional. Pode ser aplicado a eletrodomésticos, móveis e produtos com informações dimensionais.",
+  "updatedByName": "Ygor Ferreira",
+  "purpose": "Apresentar imagens, dimensões ou informações visuais em um formato de destaque, utilizando profundidade e movimento para oferecer uma visualização diferenciada do conteúdo.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
+}

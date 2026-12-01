@@ -1,0 +1,28 @@
+{
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "mainStructure": "Outra",
+  "createdAt": "2026-11-05T16:52:29.907Z",
+  "rationale": "A imagem concentra a comunicação em uma única área clicável, facilitando o reconhecimento da ação. O contraste entre fundo e elementos gráficos destaca a mensagem, enquanto a legenda esclarece o destino do link e sua abertura em outra aba.",
+  "version": 1,
+  "limitations": "Textos incorporados à imagem podem perder legibilidade em telas pequenas. A altura fixa de 250 px no desktop pode provocar recortes pelo object-fit: cover. O acesso depende da disponibilidade do PDF externo.",
+  "updatedByName": "Maicon Santos Silva",
+  "tags": [
+    "banner",
+    "full-width",
+    "imagem-clicavel",
+    "link-externo",
+    "pdf",
+    "responsivo",
+    "documentacao"
+  ],
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "whenToUse": "Indicado para páginas de produtos que disponibilizam documentação externa, como eletrodomésticos, ferramentas e equipamentos eletrônicos. Requer um arquivo acessível e uma imagem que identifique claramente seu conteúdo.",
+  "whatIsIt": "Seção composta por um banner horizontal de largura total, com ícone e texto incorporados à imagem. Toda a área visual funciona como link para um documento PDF, com legenda centralizada abaixo.",
+  "workspaceId": "senkolib",
+  "id": "current",
+  "purpose": "Oferecer acesso direto a documentos complementares, como manuais de instruções, guias de instalação e orientações de uso, sem ocupar espaço com explicações extensas.",
+  "kind": "libraryAnalysis",
+  "updatedAt": "2026-11-05T16:52:29.907Z",
+  "layoutId": "section-4",
+  "descriptiveName": "Banner de Acesso ao Manual com Imagem Clicável"
+}

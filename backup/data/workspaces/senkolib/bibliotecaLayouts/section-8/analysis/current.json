@@ -1,0 +1,28 @@
+{
+  "descriptiveName": "Tabs de Benefícios com Painel Split Dinâmico",
+  "rationale": "As abas mantêm as opções identificáveis, enquanto o painel concentra a informação selecionada. A divisão entre imagem e texto favorece a associação visual, e o destaque da aba ativa fornece feedback imediato. A alternância das posições cria variedade na apresentação.",
+  "createdAt": "2026-11-05T17:05:34.596Z",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "tags": [
+    "tabs",
+    "split",
+    "painel-dinamico",
+    "icones",
+    "interativo",
+    "responsivo",
+    "transicao-animada"
+  ],
+  "whenToUse": "Indicado para produtos com três ou mais benefícios independentes e imagens correspondentes, como eletrodomésticos com diferentes funções ou cosméticos com propriedades específicas.",
+  "workspaceId": "senkolib",
+  "whatIsIt": "Seção interativa com quatro abas ilustradas por ícones que alternam painéis compostos por imagem, título e descrição. Cada painel utiliza um layout Split, com alternância na posição da imagem e do texto.",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "version": 1,
+  "updatedAt": "2026-11-05T17:05:34.596Z",
+  "id": "current",
+  "layoutId": "section-8",
+  "mainStructure": "Tabs",
+  "kind": "libraryAnalysis",
+  "updatedByName": "Maicon Santos Silva",
+  "purpose": "Organizar diferentes benefícios ou funcionalidades em uma única área, permitindo explorar individualmente cada característica por meio de imagens e explicações.",
+  "limitations": "Apenas um painel fica visível por vez, exigindo interação para acessar os demais. Textos extensos podem ser cortados pela altura limitada dos painéis, e muitas abas podem dificultar a navegação em dispositivos móveis."
+}
