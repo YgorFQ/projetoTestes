@@ -6,11 +6,11 @@
   "schemaVersion": 1,
   "featureId": "team-notes",
   "workspaceId": "senkolib",
-  "exportedAt": "2026-12-01T11:27:55.884Z",
-  "dataVersion": 87,
+  "exportedAt": "2026-11-04T12:02:47.945Z",
+  "dataVersion": 50,
   "counts": {
     "teamNoteSections": 1,
-    "teamNotePages": 2
+    "teamNotePages": 1
   }
 };
 })();

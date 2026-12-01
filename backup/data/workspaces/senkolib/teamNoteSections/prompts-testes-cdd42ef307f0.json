@@ -1,13 +1,13 @@
 {
-  "version": 1,
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "nameKey": "prompts testes",
-  "updatedAt": "2026-10-27T18:58:30.673Z",
-  "order": 10,
-  "workspaceId": "senkolib",
-  "createdAt": "2026-10-27T18:58:30.673Z",
   "updatedByName": "Ygor Ferreira",
+  "order": 10,
   "id": "prompts-testes-cdd42ef307f0",
+  "version": 1,
+  "createdAt": "2026-10-27T18:58:30.673Z",
+  "updatedAt": "2026-10-27T18:58:30.673Z",
+  "workspaceId": "senkolib",
+  "name": "prompts testes",
   "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "name": "prompts testes"
+  "nameKey": "prompts testes",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83"
 }

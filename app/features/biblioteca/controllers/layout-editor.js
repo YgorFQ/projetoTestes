@@ -59,21 +59,22 @@
     overlay.id = 'layoutEditorLayoutOverlay';
     overlay.className = 'library-editor-layout-overlay hidden';
     overlay.innerHTML =
-      '<div class="library-editor-layout-modal" id="layoutEditorLayoutModal">' +
+      '<div class="library-editor-layout-modal" id="layoutEditorLayoutModal" role="dialog" aria-modal="true" aria-labelledby="layoutEditorEditorHeading">' +
         '<div class="library-editor-layout-topbar">' +
           '<div class="library-editor-title-area">' +
-            '<div class="library-editor-kicker" id="layoutEditorKicker">Editor</div>' +
             '<div class="library-editor-name-row">' +
               '<div class="library-editor-editor-heading" id="layoutEditorEditorHeading">Editar layout</div>' +
               '<div class="library-editor-file-pill" id="layoutEditorFilePill"></div>' +
             '</div>' +
-            '<div class="library-editor-presence" id="layoutEditorPresence">Conectando pessoas...</div>' +
           '</div>' +
+          '<div class="library-editor-presence" id="layoutEditorPresence" role="status">Conectando pessoas...</div>' +
           '<div class="library-editor-actions">' +
-            '<button class="library-editor-btn library-editor-danger-btn" id="layoutEditorDeleteBtn">Excluir</button>' +
+            // Reserva visual: o historico ainda nao possui fluxo ou listener.
+            '<button class="library-editor-btn" id="layoutEditorHistoryBtn" type="button" aria-disabled="true" title="Histórico de alterações (em breve)">Histórico de alterações</button>' +
             '<button class="library-editor-btn library-editor-primary-btn" id="layoutEditorSaveBtn">Salvar</button>' +
             '<button class="library-editor-btn" id="layoutEditorCopyHtmlBtn">Copiar HTML</button>' +
             '<button class="library-editor-btn" id="layoutEditorCopyCssBtn">Copiar CSS</button>' +
+            '<button class="library-editor-btn library-editor-danger-btn" id="layoutEditorDeleteBtn">Excluir</button>' +
             '<button class="library-editor-btn library-editor-icon-btn" id="layoutEditorDownloadBtn" type="button" title="Baixar HTML completo" aria-label="Baixar HTML completo">' +
               '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">' +
                 '<path d="M12 3v12"></path>' +
@@ -81,19 +82,21 @@
                 '<path d="M5 21h14"></path>' +
               '</svg>' +
             '</button>' +
-            '<button class="library-editor-btn library-editor-icon-btn" id="layoutEditorCloseBtn" title="Fechar">x</button>' +
+            '<button class="library-editor-btn library-editor-icon-btn" id="layoutEditorCloseBtn" type="button" title="Fechar" aria-label="Fechar editor">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>' +
+            '</button>' +
           '</div>' +
         '</div>' +
         '<div class="library-editor-body" id="layoutEditorBody">' +
           '<section class="library-editor-pane library-editor-editor-pane">' +
             '<div class="library-editor-meta-grid">' +
-              '<div class="library-editor-field library-editor-field--tags" id="layoutEditorTagsField">' +
-                '<label for="layoutEditorTagsInput">Tags</label>' +
-                '<input id="layoutEditorTagsInput" />' +
-              '</div>' +
               '<div class="library-editor-field library-editor-field--name">' +
                 '<label for="layoutEditorNameInput" id="layoutEditorNameLabel">Nome</label>' +
                 '<input class="library-editor-name-input" id="layoutEditorNameInput" aria-label="Nome" />' +
+              '</div>' +
+              '<div class="library-editor-field library-editor-field--tags" id="layoutEditorTagsField">' +
+                '<label for="layoutEditorTagsInput">Tags</label>' +
+                '<input id="layoutEditorTagsInput" />' +
               '</div>' +
             '</div>' +
             '<div class="library-editor-tabs">' +
@@ -113,21 +116,17 @@
           '</section>' +
           '<section class="library-editor-pane library-editor-preview-pane">' +
             '<div class="library-editor-preview-toolbar">' +
-              '<div class="library-editor-preview-title">' +
-                '<span class="library-editor-dot"></span>' +
-                '<span>Visualizacao</span>' +
-              '</div>' +
               '<div class="library-editor-size-tools">' +
+                '<label class="library-editor-width-control" for="editorWidthRange">' +
+                  '<input id="editorWidthRange" type="range" min="340" max="1500" value="1200" aria-label="Largura do preview" />' +
+                  '<input class="library-editor-width-number" id="editorWidthNumber" type="number" min="340" max="1500" value="1200" aria-label="Largura do preview em pixels" />' +
+                  '<span class="library-editor-zoom-label" id="layoutEditorZoomLabel">100%</span>' +
+                '</label>' +
                 '<button class="library-editor-seg" data-editor-width="390">390</button>' +
                 '<button class="library-editor-seg" data-editor-width="760">760</button>' +
                 '<button class="library-editor-seg active" data-editor-width="1200">1200</button>' +
                 '<button class="library-editor-seg" data-editor-width="1500">1500</button>' +
-                '<label class="library-editor-width-control" for="editorWidthRange">' +
-                  '<input id="editorWidthRange" type="range" min="340" max="1500" value="1200" />' +
-                  '<input class="library-editor-width-number" id="editorWidthNumber" type="number" min="340" max="1500" value="1200" />' +
-                  '<span class="library-editor-zoom-label" id="layoutEditorZoomLabel">100%</span>' +
-                '</label>' +
-                '<button class="library-editor-btn library-editor-icon-btn" id="layoutEditorRefreshBtn" title="Recarregar preview">R</button>' +
+                '<button class="library-editor-btn library-editor-icon-btn" id="layoutEditorRefreshBtn" title="Recarregar preview" aria-label="Recarregar preview">R</button>' +
               '</div>' +
             '</div>' +
             '<div class="library-editor-preview-stage" id="layoutEditorPreviewStage">' +
@@ -384,7 +383,10 @@
     var label = document.getElementById('layoutEditorZoomLabel');
     if (!stage || !shell || !scaleEl || !frame || !iframe || !label) return;
 
-    var available = stage.clientWidth - 2;
+    // O frame escalado deve caber na area util, sem invadir o padding do palco.
+    var stageStyle = window.getComputedStyle(stage);
+    var available = stage.clientWidth - parseFloat(stageStyle.paddingLeft || 0)
+      - parseFloat(stageStyle.paddingRight || 0) - 2;
     if (available < 40) return;
 
     var scale = Math.min(1, available / editorState.width);
@@ -902,7 +904,7 @@
   function applyModeChrome() {
     var isVariant = editorState.mode === 'variant';
     var parentName = editorState.layout ? (editorState.layout.name || editorState.layout.id || '') : '';
-    document.getElementById('layoutEditorKicker').textContent = isVariant ? 'Editor de variacao' : 'Editor de layout';
+    document.getElementById('layoutEditorLayoutModal').classList.toggle('is-variant', isVariant);
     document.getElementById('layoutEditorEditorHeading').textContent = isVariant
       ? 'Editar variacao de ' + parentName
       : 'Editar layout';

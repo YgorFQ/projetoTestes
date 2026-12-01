@@ -883,7 +883,7 @@
         {
           title: 'Editar layout ou variacao',
           badge: 'editor',
-          terms: 'editar layout variacao editor oficial layout-editor id gerado tags preview salvar excluir baixar download html completo',
+          terms: 'editar layout variacao editor oficial layout-editor id gerado tags preview salvar excluir baixar download html completo historico alteracoes',
           paragraphs: [
             'O editor oficial da Biblioteca fica dentro da propria feature e substitui os modais antigos.',
             'Ele edita nome, tags, HTML, CSS e preview, mas nao deve editar o ID tecnico.'
@@ -893,6 +893,11 @@
             'CSS: app/features/biblioteca/styles/layout-editor.css.',
             'Campo editavel: nome do layout ou nome da variacao.',
             'Campo nao editavel: ID gerado.',
+            'O cabecalho mostra somente Editar layout ou Editar variacao, sem a frase Editor de layout acima do titulo; a presenca fica separada dos botoes.',
+            'Nome ocupa o campo menor a esquerda; Tags ocupa o campo maior a direita. Em variacoes, o nome usa toda a linha.',
+            'Acoes na ordem: Historico de alteracoes, Salvar, Copiar HTML, Copiar CSS, Excluir, download e fechar.',
+            'Historico de alteracoes e apenas um botao reservado, sem acao nesta versao.',
+            'O preview tem controles centralizados: ajuste de largura, pixels, zoom, tamanhos prontos e recarregar. Os paineis usam margens compactas e codigo com fundo azul-escuro.',
             'O botao quadrado de download gera um arquivo .html contendo somente o bloco style seguido pelo HTML do editor.',
             'O download usa o rascunho aberto e nao grava dados no Firebase.',
             'Salvar layout ou variacao executa transacao no Firestore.',

@@ -1,28 +1,22 @@
 {
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "limitations": "As informações não visíveis dependem da navegação em telas menores. Textos extensos podem comprometer o equilíbrio dos cartões, e imagens pouco detalhadas reduzem a utilidade dos recortes circulares. Os controles numerados também exigem identificação clara.",
-  "version": 2,
-  "id": "current",
-  "descriptiveName": "Carrossel de Detalhes com Imagens Circulares",
-  "whenToUse": "Indicado para produtos com três ou quatro características que possam ser demonstradas por fotografias específicas, como acabamentos de calçados, detalhes de eletrodomésticos ou componentes de ferramentas.",
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "tags": [
-    "carrossel",
-    "cards",
-    "imagens-circulares",
-    "interativo",
-    "responsivo",
-    "navegacao-numerada",
-    "css-puro"
-  ],
-  "rationale": "As imagens circulares destacam detalhes específicos, enquanto a repetição dos cartões cria consistência visual. O alinhamento centralizado estabelece uma leitura organizada, e os indicadores numerados facilitam a navegação. A opção ativa recebe contraste de cor e um marcador animado, oferecendo feedback visual.",
-  "createdAt": "2026-10-16T17:39:01.432Z",
-  "whatIsIt": "Seção com título centralizado e cartões compostos por imagens circulares, subtítulos e descrições. Utiliza navegação numerada para deslocar os cartões, exibindo um ou dois por vez conforme a tela e quatro simultaneamente no desktop amplo.",
-  "kind": "libraryAnalysis",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "mainStructure": "Test",
   "workspaceId": "senkolib",
-  "updatedByName": "Maicon Santos Silva",
+  "rationale": "test",
+  "whenToUse": "Test",
+  "descriptiveName": "Teste",
+  "kind": "libraryAnalysis",
+  "limitations": "Tes",
+  "whatIsIt": "Test",
+  "tags": [
+    "teste"
+  ],
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "id": "current",
+  "purpose": "Test",
   "layoutId": "section-10",
-  "purpose": "Apresentar características e detalhes visuais de um produto, associando fotografias ampliadas a explicações curtas e permitindo explorar diferentes informações em uma área compacta.",
-  "mainStructure": "Carousel",
-  "updatedAt": "2026-11-05T17:10:00.866Z"
+  "version": 1,
+  "updatedByName": "Ygor Ferreira",
+  "createdAt": "2026-10-16T17:39:01.432Z",
+  "updatedAt": "2026-10-16T17:39:01.432Z"
 }

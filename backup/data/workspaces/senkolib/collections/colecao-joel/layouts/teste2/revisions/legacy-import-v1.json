@@ -1,14 +1,14 @@
 {
-  "revisionId": "legacy-import-v1",
-  "name": "teste2",
-  "html": "teste2",
-  "createdBy": "legacy-import",
-  "kind": "collectionLayout",
-  "resourceId": "teste2",
-  "tags": [],
   "createdAt": "2026-08-15T15:14:08.167Z",
-  "workspaceId": "senkolib",
+  "name": "teste2",
+  "kind": "collectionLayout",
   "css": "",
   "createdByName": "Importacao inicial",
-  "baseRevisionId": null
+  "baseRevisionId": null,
+  "revisionId": "legacy-import-v1",
+  "html": "teste2",
+  "tags": [],
+  "createdBy": "legacy-import",
+  "workspaceId": "senkolib",
+  "resourceId": "teste2"
 }

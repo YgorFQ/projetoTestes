@@ -1,13 +1,13 @@
 {
-  "createdAt": "2026-08-15T15:14:08.138Z",
   "name": "Seleção Francesa",
-  "updatedAt": "2026-08-15T15:14:08.138Z",
-  "updatedBy": "legacy-import",
-  "version": 1,
   "workspaceId": "senkolib",
-  "color": "#ef4444",
-  "nameKey": "selecao francesa",
-  "id": "selecao-francesa",
   "createdBy": "legacy-import",
-  "updatedByName": "Importacao inicial"
+  "id": "selecao-francesa",
+  "updatedBy": "legacy-import",
+  "nameKey": "selecao francesa",
+  "updatedByName": "Importacao inicial",
+  "color": "#ef4444",
+  "version": 1,
+  "createdAt": "2026-08-15T15:14:08.138Z",
+  "updatedAt": "2026-08-15T15:14:08.138Z"
 }

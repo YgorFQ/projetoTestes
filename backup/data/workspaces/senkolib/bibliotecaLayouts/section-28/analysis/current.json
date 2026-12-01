@@ -1,10 +1,9 @@
 {
   "rationale": "As opções permanecem visíveis enquanto o painel principal exibe apenas o conteúdo selecionado, reduzindo a quantidade de informações simultâneas. O destaque da opção ativa e os indicadores inferiores reforçam a navegação. A sobreposição do texto cria uma composição integrada à imagem.",
-  "workspaceId": "senkolib",
-  "mainStructure": "Tabs",
-  "whatIsIt": "Seção interativa com duas opções selecionáveis que alternam painéis de imagem, título e descrição. Em telas amplas, o texto aparece sobre a imagem; em telas menores, fica abaixo dela.",
-  "createdAt": "2026-10-27T18:49:04.698Z",
+  "whenToUse": "Indicado para produtos com benefícios distintos que possuem imagens e explicações próprias, como televisores com recursos de imagem e som ou eletrodomésticos com diferentes funcionalidades.",
   "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "mainStructure": "Tabs",
+  "kind": "libraryAnalysis",
   "tags": [
     "tabs",
     "overlay",
@@ -14,15 +13,16 @@
     "responsivo",
     "css-only"
   ],
-  "whenToUse": "Indicado para produtos com benefícios distintos que possuem imagens e explicações próprias, como televisores com recursos de imagem e som ou eletrodomésticos com diferentes funcionalidades.",
-  "descriptiveName": "Tabs de Benefícios com Banner e Texto Sobreposto",
-  "updatedByName": "Ygor Ferreira",
   "id": "current",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "version": 1,
-  "updatedAt": "2026-10-27T18:49:04.698Z",
-  "limitations": "A visualização dos conteúdos alternativos depende de interação. É importante manter os controles identificáveis, garantir contraste no painel sobreposto e considerar que a alternância utiliza o seletor CSS :has(), exigindo navegadores compatíveis.",
-  "kind": "libraryAnalysis",
   "layoutId": "section-28",
-  "purpose": "Apresentar diferentes benefícios ou funcionalidades de um produto, permitindo explorar individualmente cada informação acompanhada de uma imagem contextual."
+  "updatedByName": "Ygor Ferreira",
+  "limitations": "A visualização dos conteúdos alternativos depende de interação. É importante manter os controles identificáveis, garantir contraste no painel sobreposto e considerar que a alternância utiliza o seletor CSS :has(), exigindo navegadores compatíveis.",
+  "whatIsIt": "Seção interativa com duas opções selecionáveis que alternam painéis de imagem, título e descrição. Em telas amplas, o texto aparece sobre a imagem; em telas menores, fica abaixo dela.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "workspaceId": "senkolib",
+  "purpose": "Apresentar diferentes benefícios ou funcionalidades de um produto, permitindo explorar individualmente cada informação acompanhada de uma imagem contextual.",
+  "descriptiveName": "Tabs de Benefícios com Banner e Texto Sobreposto",
+  "createdAt": "2026-10-27T18:49:04.698Z",
+  "updatedAt": "2026-10-27T18:49:04.698Z",
+  "version": 1
 }

@@ -47,6 +47,10 @@ banco, e o GitHub nao participa de criar, editar ou excluir conteudo.
 - cria e edita variacoes ligadas a um layout;
 - exclui layouts e variacoes;
 - mostra alteracoes remotas no editor aberto.
+- o modal de layout usa cabecalho sem subtitulo, Nome menor a esquerda e Tags
+  maior a direita; a barra ordena Historico de alteracoes, Salvar, Copiar HTML,
+  Copiar CSS, Excluir, download e fechar. Historico de alteracoes e um botao
+  reservado, sem acao. O preview usa controles centralizados e paineis compactos.
 - oferece **Mais informações** em cada card: prévia do layout à esquerda e
   análise de leitura à direita, com nome descritivo, estrutura principal,
   explicação, finalidade, motivo, uso, limitações e tags;
