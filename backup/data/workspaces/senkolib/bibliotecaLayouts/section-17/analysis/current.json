@@ -1,6 +1,7 @@
 {
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "descriptiveName": "Tabs de Imagens com Navegação Vertical Sobreposta",
+  "rationale": "A imagem dominante concentra a atenção no conteúdo visual, enquanto os controles agrupados verticalmente mantêm as opções identificáveis. O contraste dos botões sobre a fotografia facilita sua localização, e o destaque da opção ativa associa o controle à imagem exibida.",
+  "createdAt": "2026-11-05T17:23:23.206Z",
+  "workspaceId": "senkolib",
   "tags": [
     "tabs",
     "overlay",
@@ -10,19 +11,18 @@
     "interativo",
     "responsivo"
   ],
-  "mainStructure": "Tabs",
-  "whenToUse": "Indicado para produtos com poucas variações que possam ser demonstradas por imagens distintas, como cores de eletrodomésticos, acabamentos de móveis ou versões de embalagens. Funciona melhor quando as imagens possuem composição e proporções semelhantes.",
-  "limitations": "Apenas uma imagem fica visível por vez, exigindo interação para acessar as demais. O posicionamento dos controles pode prejudicar a composição em telas pequenas. Os radios ocultos com display:none também limitam a acessibilidade por teclado.",
-  "whatIsIt": "Seção interativa com uma imagem de destaque que ocupa toda a largura disponível e dois controles de seleção sobrepostos à direita. Cada opção identificada por texto exibe uma imagem correspondente, com transição de opacidade.",
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "rationale": "A imagem dominante concentra a atenção no conteúdo visual, enquanto os controles agrupados verticalmente mantêm as opções identificáveis. O contraste dos botões sobre a fotografia facilita sua localização, e o destaque da opção ativa associa o controle à imagem exibida.",
   "updatedByName": "Ygor Ferreira",
-  "createdAt": "2026-11-05T17:23:23.206Z",
-  "purpose": "Apresentar visualmente diferentes versões, variações ou características de um produto, permitindo alternar diretamente entre imagens sem ocupar espaço adicional na página.",
-  "workspaceId": "senkolib",
   "layoutId": "section-17",
-  "id": "current",
+  "whatIsIt": "Seção interativa com uma imagem de destaque que ocupa toda a largura disponível e dois controles de seleção sobrepostos à direita. Cada opção identificada por texto exibe uma imagem correspondente, com transição de opacidade.",
+  "mainStructure": "Tabs",
+  "limitations": "Apenas uma imagem fica visível por vez, exigindo interação para acessar as demais. O posicionamento dos controles pode prejudicar a composição em telas pequenas. Os radios ocultos com display:none também limitam a acessibilidade por teclado.",
+  "updatedAt": "2026-11-05T17:23:23.206Z",
   "kind": "libraryAnalysis",
-  "version": 1,
-  "updatedAt": "2026-11-05T17:23:23.206Z"
+  "id": "current",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "purpose": "Apresentar visualmente diferentes versões, variações ou características de um produto, permitindo alternar diretamente entre imagens sem ocupar espaço adicional na página.",
+  "whenToUse": "Indicado para produtos com poucas variações que possam ser demonstradas por imagens distintas, como cores de eletrodomésticos, acabamentos de móveis ou versões de embalagens. Funciona melhor quando as imagens possuem composição e proporções semelhantes.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "descriptiveName": "Tabs de Imagens com Navegação Vertical Sobreposta",
+  "version": 1
 }

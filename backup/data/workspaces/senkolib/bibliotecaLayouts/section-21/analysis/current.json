@@ -1,14 +1,21 @@
 {
-  "whenToUse": "Indicado para produtos com duas ou três características que possam ser demonstradas visualmente, como ferramentas elétricas, eletrodomésticos ou equipamentos esportivos, quando existem fotografias específicas para cada recurso.",
+  "version": 1,
   "updatedByName": "Ygor Ferreira",
-  "workspaceId": "senkolib",
-  "id": "current",
   "purpose": "Apresentar características e funcionalidades de um produto, permitindo relacionar cada explicação a uma imagem demonstrativa por meio de seleção direta.",
   "whatIsIt": "Seção interativa com três cartões informativos distribuídos ao redor de uma imagem circular central. A seleção de cada cartão altera a fotografia exibida, mantendo os títulos e descrições visíveis.",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "limitations": "Depende de imagens distintas e relevantes para cada característica. Em telas menores, a organização passa para uma coluna, aumentando a distância entre os cartões. A navegação por teclado nos rótulos selecionáveis exige atenção.",
+  "descriptiveName": "Tabs de Características com Imagem Circular Dinâmica",
   "createdAt": "2026-11-05T17:16:29.440Z",
-  "mainStructure": "Tabs",
+  "layoutId": "section-21",
+  "id": "current",
+  "kind": "libraryAnalysis",
   "rationale": "A imagem central estabelece o foco visual, enquanto os cartões ao redor equilibram a composição. A borda destacada identifica a opção ativa, e a troca de imagens permite explorar diferentes características sem substituir os textos informativos.",
+  "mainStructure": "Tabs",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whenToUse": "Indicado para produtos com duas ou três características que possam ser demonstradas visualmente, como ferramentas elétricas, eletrodomésticos ou equipamentos esportivos, quando existem fotografias específicas para cada recurso.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "updatedAt": "2026-11-05T17:16:29.440Z",
+  "workspaceId": "senkolib",
   "tags": [
     "tabs",
     "cards",
@@ -17,12 +24,5 @@
     "painel-dinamico",
     "interativo",
     "responsivo"
-  ],
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "kind": "libraryAnalysis",
-  "version": 1,
-  "limitations": "Depende de imagens distintas e relevantes para cada característica. Em telas menores, a organização passa para uma coluna, aumentando a distância entre os cartões. A navegação por teclado nos rótulos selecionáveis exige atenção.",
-  "descriptiveName": "Tabs de Características com Imagem Circular Dinâmica",
-  "updatedAt": "2026-11-05T17:16:29.440Z",
-  "layoutId": "section-21"
+  ]
 }

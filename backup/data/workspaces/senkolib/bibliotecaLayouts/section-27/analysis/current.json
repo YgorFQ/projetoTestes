@@ -1,7 +1,16 @@
 {
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "version": 1,
+  "createdAt": "2026-11-05T17:03:22.940Z",
   "descriptiveName": "Galeria de Imagens Diagonais com Carrossel Responsivo",
-  "updatedByName": "Ygor Ferreira",
+  "id": "current",
+  "purpose": "Apresentar diferentes perspectivas, detalhes e situações de uso de um produto, reunindo informações visuais complementares em uma única composição.",
+  "limitations": "Os recortes diagonais podem ocultar detalhes importantes nas bordas das imagens. É necessário escolher fotografias com enquadramento adequado e garantir que as setas de navegação sejam acessíveis e facilmente identificáveis em telas menores.",
+  "rationale": "Os recortes diagonais criam continuidade e ritmo visual entre as fotografias. A repetição das formas estabelece unidade, enquanto o contraste entre o fundo e as imagens delimita as áreas. O texto contextualiza a apresentação sem competir com os elementos visuais.",
+  "kind": "libraryAnalysis",
+  "mainStructure": "Gallery",
+  "updatedAt": "2026-11-05T17:03:22.940Z",
+  "workspaceId": "senkolib",
+  "whatIsIt": "Seção composta por título, descrição e três imagens organizadas em painéis com recortes diagonais. Em telas maiores, as imagens aparecem simultaneamente; em telas menores, a galeria oferece navegação por carrossel.",
   "tags": [
     "gallery",
     "carrossel",
@@ -11,18 +20,9 @@
     "interativo",
     "responsivo"
   ],
-  "version": 1,
-  "createdAt": "2026-11-05T17:03:22.940Z",
-  "id": "current",
-  "rationale": "Os recortes diagonais criam continuidade e ritmo visual entre as fotografias. A repetição das formas estabelece unidade, enquanto o contraste entre o fundo e as imagens delimita as áreas. O texto contextualiza a apresentação sem competir com os elementos visuais.",
-  "workspaceId": "senkolib",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "mainStructure": "Gallery",
-  "whenToUse": "Indicado para produtos com três fotografias complementares, como calçados, roupas, acessórios e móveis, especialmente quando é importante apresentar detalhes, diferentes ângulos e imagens de uso.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
   "layoutId": "section-27",
-  "limitations": "Os recortes diagonais podem ocultar detalhes importantes nas bordas das imagens. É necessário escolher fotografias com enquadramento adequado e garantir que as setas de navegação sejam acessíveis e facilmente identificáveis em telas menores.",
-  "whatIsIt": "Seção composta por título, descrição e três imagens organizadas em painéis com recortes diagonais. Em telas maiores, as imagens aparecem simultaneamente; em telas menores, a galeria oferece navegação por carrossel.",
-  "purpose": "Apresentar diferentes perspectivas, detalhes e situações de uso de um produto, reunindo informações visuais complementares em uma única composição.",
-  "updatedAt": "2026-11-05T17:03:22.940Z",
-  "kind": "libraryAnalysis"
+  "whenToUse": "Indicado para produtos com três fotografias complementares, como calçados, roupas, acessórios e móveis, especialmente quando é importante apresentar detalhes, diferentes ângulos e imagens de uso.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "updatedByName": "Ygor Ferreira"
 }

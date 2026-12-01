@@ -1,13 +1,13 @@
 {
-  "updatedBy": "legacy-import",
-  "workspaceId": "senkolib",
   "createdBy": "legacy-import",
-  "id": "maicon",
-  "version": 1,
-  "createdAt": "2026-08-15T15:14:08.138Z",
-  "updatedAt": "2026-08-15T15:14:08.138Z",
-  "name": "Maicon",
   "updatedByName": "Importacao inicial",
+  "name": "Maicon",
+  "color": "#64748b",
+  "version": 1,
   "nameKey": "maicon",
-  "color": "#64748b"
+  "updatedBy": "legacy-import",
+  "id": "maicon",
+  "updatedAt": "2026-08-15T15:14:08.138Z",
+  "workspaceId": "senkolib",
+  "createdAt": "2026-08-15T15:14:08.138Z"
 }

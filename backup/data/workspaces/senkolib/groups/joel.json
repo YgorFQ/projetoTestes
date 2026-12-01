@@ -1,13 +1,13 @@
 {
-  "name": "Joel",
+  "updatedByName": "Importacao inicial",
   "workspaceId": "senkolib",
+  "updatedBy": "legacy-import",
+  "version": 1,
+  "id": "joel",
   "color": "#06b6d4",
   "nameKey": "joel",
-  "updatedByName": "Importacao inicial",
+  "createdBy": "legacy-import",
   "createdAt": "2026-08-15T15:14:08.138Z",
   "updatedAt": "2026-08-15T15:14:08.138Z",
-  "createdBy": "legacy-import",
-  "id": "joel",
-  "version": 1,
-  "updatedBy": "legacy-import"
+  "name": "Joel"
 }

@@ -1,4 +1,6 @@
 {
+  "version": 1,
+  "mainStructure": "Hero",
   "tags": [
     "hero",
     "overlay",
@@ -8,21 +10,19 @@
     "identidade-visual",
     "responsivo"
   ],
-  "id": "current",
   "limitations": "Imagens com proporções inadequadas podem sofrer cortes devido ao object-fit: cover. Títulos extensos aumentam a altura da seção, enquanto banners muito detalhados podem comprometer a composição. É necessário verificar a legibilidade e o posicionamento do logotipo em telas menores.",
-  "updatedByName": "Maicon Santos Silva",
-  "updatedAt": "2026-11-05T16:44:25.272Z",
-  "layoutId": "section-1",
-  "version": 1,
-  "mainStructure": "Hero",
-  "descriptiveName": "Hero com Banner Superior e Logo Circular Sobreposto",
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "whatIsIt": "Seção composta por banner horizontal, logotipo circular centralizado e sobreposto à borda inferior da imagem, seguido por marca, título e descrição. Os elementos textuais são organizados verticalmente e alinhados ao centro.",
-  "workspaceId": "senkolib",
-  "createdAt": "2026-11-05T16:44:25.272Z",
   "rationale": "O banner estabelece o destaque visual inicial, enquanto o logotipo sobreposto conecta a imagem à área informativa. O alinhamento central cria uma sequência de leitura organizada, e os espaços entre os elementos ajudam a diferenciar marca, título e descrição.",
-  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "purpose": "Apresentar a identidade visual da marca e introduzir o produto por meio de uma imagem de destaque, título e descrição resumida, estabelecendo o contexto inicial da página.",
+  "createdAt": "2026-11-05T16:44:25.272Z",
+  "workspaceId": "senkolib",
+  "whatIsIt": "Seção composta por banner horizontal, logotipo circular centralizado e sobreposto à borda inferior da imagem, seguido por marca, título e descrição. Os elementos textuais são organizados verticalmente e alinhados ao centro.",
+  "updatedByName": "Maicon Santos Silva",
+  "layoutId": "section-1",
   "kind": "libraryAnalysis",
-  "whenToUse": "Indicado para a abertura de páginas de produtos que possuem banner promocional ou institucional e identidade visual definida. Pode ser aplicado a eletrodomésticos, cosméticos, móveis e outras categorias com imagens horizontais adequadas.",
-  "purpose": "Apresentar a identidade visual da marca e introduzir o produto por meio de uma imagem de destaque, título e descrição resumida, estabelecendo o contexto inicial da página."
+  "updatedAt": "2026-11-05T16:44:25.272Z",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "descriptiveName": "Hero com Banner Superior e Logo Circular Sobreposto",
+  "id": "current",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "whenToUse": "Indicado para a abertura de páginas de produtos que possuem banner promocional ou institucional e identidade visual definida. Pode ser aplicado a eletrodomésticos, cosméticos, móveis e outras categorias com imagens horizontais adequadas."
 }

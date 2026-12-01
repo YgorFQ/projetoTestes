@@ -1,9 +1,17 @@
 {
   "updatedByName": "Ygor Ferreira",
+  "version": 1,
+  "limitations": "Apenas um painel permanece visível por vez, exigindo interação para acessar os demais. Muitas abas podem dificultar a navegação horizontal em dispositivos móveis. Imagens com proporções inconsistentes e textos extensos podem prejudicar o equilíbrio visual.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "whenToUse": "Indicado para produtos com três ou mais temas distintos que possuam imagens e explicações próprias, como tecnologias de eletrodomésticos, materiais de fabricação, etapas de produção ou funcionalidades de equipamentos.",
   "purpose": "Organizar diferentes aspectos de um produto em categorias selecionáveis, permitindo explorar características, processos, benefícios ou informações complementares sem criar uma seção extensa.",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
   "whatIsIt": "Seção interativa com quatro abas horizontais que controlam painéis individuais. Cada painel apresenta uma composição Split com imagem lateral, título e descrição, alternando o posicionamento dos elementos entre as opções.",
-  "descriptiveName": "Tabs Horizontais com Painéis Split de Imagem e Texto",
+  "kind": "libraryAnalysis",
+  "updatedAt": "2026-11-05T17:08:34.727Z",
+  "layoutId": "section-25",
   "id": "current",
+  "workspaceId": "senkolib",
   "mainStructure": "Tabs",
   "tags": [
     "tabs",
@@ -14,15 +22,7 @@
     "interativo",
     "responsivo"
   ],
-  "limitations": "Apenas um painel permanece visível por vez, exigindo interação para acessar os demais. Muitas abas podem dificultar a navegação horizontal em dispositivos móveis. Imagens com proporções inconsistentes e textos extensos podem prejudicar o equilíbrio visual.",
-  "updatedAt": "2026-11-05T17:08:34.727Z",
-  "kind": "libraryAnalysis",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "whenToUse": "Indicado para produtos com três ou mais temas distintos que possuam imagens e explicações próprias, como tecnologias de eletrodomésticos, materiais de fabricação, etapas de produção ou funcionalidades de equipamentos.",
-  "version": 1,
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "workspaceId": "senkolib",
   "createdAt": "2026-11-05T17:08:34.727Z",
-  "rationale": "As abas mantêm as categorias identificáveis, enquanto o painel concentra a informação selecionada. O contraste de cor destaca a opção ativa, e a composição Split aproxima imagem e explicação. A alternância lateral permite variar a apresentação sem alterar o padrão de navegação.",
-  "layoutId": "section-25"
+  "descriptiveName": "Tabs Horizontais com Painéis Split de Imagem e Texto",
+  "rationale": "As abas mantêm as categorias identificáveis, enquanto o painel concentra a informação selecionada. O contraste de cor destaca a opção ativa, e a composição Split aproxima imagem e explicação. A alternância lateral permite variar a apresentação sem alterar o padrão de navegação."
 }

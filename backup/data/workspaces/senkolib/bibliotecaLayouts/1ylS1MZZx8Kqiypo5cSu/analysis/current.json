@@ -1,5 +1,9 @@
 {
   "mainStructure": "Grid",
+  "rationale": "A repetição dos cartões estabelece consistência e facilita a identificação dos recursos. Os ícones e destaques coloridos criam hierarquia visual, enquanto o contraste com o fundo diferencia os blocos. A adaptação responsiva permite distribuir o conteúdo conforme o espaço disponível.",
+  "createdAt": "2026-11-05T16:39:21.414Z",
+  "descriptiveName": "Grid de Recursos com Cards e Carrossel Responsivo",
+  "workspaceId": "senkolib",
   "tags": [
     "grid",
     "carrossel",
@@ -9,20 +13,16 @@
     "navegacao-por-indicadores",
     "destaques-coloridos"
   ],
-  "layoutId": "1ylS1MZZx8Kqiypo5cSu",
-  "id": "current",
-  "updatedAt": "2026-11-05T16:49:35.348Z",
-  "purpose": "Apresentar características ou funcionalidades independentes de um produto em blocos visuais, permitindo identificar e consultar cada recurso individualmente.",
   "updatedByName": "Ygor Ferreira",
-  "workspaceId": "senkolib",
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "descriptiveName": "Grid de Recursos com Cards e Carrossel Responsivo",
-  "version": 2,
-  "createdAt": "2026-11-05T16:39:21.414Z",
-  "rationale": "A repetição dos cartões estabelece consistência e facilita a identificação dos recursos. Os ícones e destaques coloridos criam hierarquia visual, enquanto o contraste com o fundo diferencia os blocos. A adaptação responsiva permite distribuir o conteúdo conforme o espaço disponível.",
-  "kind": "libraryAnalysis",
-  "limitations": "Descrições extensas podem comprometer o equilíbrio dos cartões. Em telas menores, parte do conteúdo fica fora da área visível e depende de navegação, exigindo controles claros e acessíveis.",
+  "whatIsIt": "Seção com quatro cartões informativos organizados horizontalmente, cada um contendo ícone, título e descrição. O CSS prevê adaptação para carrossel com controles de navegação em telas menores.",
+  "updatedAt": "2026-11-05T16:49:35.348Z",
+  "layoutId": "1ylS1MZZx8Kqiypo5cSu",
   "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "version": 2,
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "purpose": "Apresentar características ou funcionalidades independentes de um produto em blocos visuais, permitindo identificar e consultar cada recurso individualmente.",
   "whenToUse": "Indicado para produtos com três ou mais características independentes e explicações curtas, como conexões de televisores, tecnologias de eletrodomésticos ou funcionalidades de equipamentos eletrônicos.",
-  "whatIsIt": "Seção com quatro cartões informativos organizados horizontalmente, cada um contendo ícone, título e descrição. O CSS prevê adaptação para carrossel com controles de navegação em telas menores."
+  "limitations": "Descrições extensas podem comprometer o equilíbrio dos cartões. Em telas menores, parte do conteúdo fica fora da área visível e depende de navegação, exigindo controles claros e acessíveis.",
+  "kind": "libraryAnalysis",
+  "id": "current"
 }

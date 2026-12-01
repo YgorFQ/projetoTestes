@@ -1,17 +1,12 @@
 {
-  "updatedByName": "Maicon Santos Silva",
-  "kind": "libraryAnalysis",
-  "purpose": "Apresentar benefícios e diferenciais de forma organizada, combinando explicações individuais com uma imagem que contextualiza visualmente o produto.",
-  "limitations": "Descrições extensas podem sobrecarregar a coluna textual. É necessário manter contraste e coerência entre imagem e conteúdo. Os ícones utilizam caminhos locais inválidos para publicação, causando falhas de carregamento.",
-  "layoutId": "section-15",
-  "mainStructure": "Split",
-  "updatedAt": "2026-11-05T17:23:23.836Z",
-  "descriptiveName": "Split de Benefícios com Ícones e Imagem Lateral",
   "whenToUse": "Indicado para produtos com três a cinco benefícios relevantes e uma imagem contextual. Funciona em eletrodomésticos, ferramentas e equipamentos que exigem explicações acompanhadas de representação visual.",
-  "whatIsIt": "Seção dividida em duas áreas: uma coluna com título, descrição e lista vertical de benefícios acompanhados por ícones, e outra com imagem de destaque. Em telas menores, as áreas são empilhadas.",
+  "workspaceId": "senkolib",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "descriptiveName": "Split de Benefícios com Ícones e Imagem Lateral",
+  "mainStructure": "Split",
   "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "createdAt": "2026-11-05T17:23:23.836Z",
-  "rationale": "A divisão em colunas estabelece equilíbrio entre informação textual e representação visual. A repetição de ícones, títulos e descrições cria ritmo e facilita a leitura por tópicos. O contraste entre o fundo colorido e os textos claros reforça a hierarquia, enquanto os efeitos de hover oferecem feedback visual.",
+  "purpose": "Apresentar benefícios e diferenciais de forma organizada, combinando explicações individuais com uma imagem que contextualiza visualmente o produto.",
+  "updatedAt": "2026-11-05T17:23:23.836Z",
   "tags": [
     "split",
     "lista-de-beneficios",
@@ -22,7 +17,12 @@
     "animacao-de-entrada"
   ],
   "version": 1,
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "workspaceId": "senkolib",
-  "id": "current"
+  "limitations": "Descrições extensas podem sobrecarregar a coluna textual. É necessário manter contraste e coerência entre imagem e conteúdo. Os ícones utilizam caminhos locais inválidos para publicação, causando falhas de carregamento.",
+  "id": "current",
+  "updatedByName": "Maicon Santos Silva",
+  "createdAt": "2026-11-05T17:23:23.836Z",
+  "layoutId": "section-15",
+  "kind": "libraryAnalysis",
+  "rationale": "A divisão em colunas estabelece equilíbrio entre informação textual e representação visual. A repetição de ícones, títulos e descrições cria ritmo e facilita a leitura por tópicos. O contraste entre o fundo colorido e os textos claros reforça a hierarquia, enquanto os efeitos de hover oferecem feedback visual.",
+  "whatIsIt": "Seção dividida em duas áreas: uma coluna com título, descrição e lista vertical de benefícios acompanhados por ícones, e outra com imagem de destaque. Em telas menores, as áreas são empilhadas."
 }

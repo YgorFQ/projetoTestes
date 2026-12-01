@@ -1,21 +1,12 @@
 {
-  "whatIsIt": "Seção de destaque composta por um vídeo horizontal no topo, selo circular centralizado e sobreposto à transição entre áreas, seguido de marca, título e descrição alinhados verticalmente.",
-  "kind": "libraryAnalysis",
-  "whenToUse": "Indicado para produtos com vídeos demonstrativos ou institucionais, como ferramentas, eletrodomésticos e equipamentos, quando a apresentação audiovisual pode complementar uma mensagem principal objetiva.",
-  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "descriptiveName": "Hero com Vídeo Superior e Selo Circular Sobreposto",
-  "rationale": "O vídeo ocupa a área superior e estabelece o destaque visual. O selo sobreposto conecta visualmente a mídia ao conteúdo textual, enquanto o alinhamento centralizado e a hierarquia tipográfica organizam a leitura do título e da descrição.",
   "createdAt": "2026-11-05T16:46:32.710Z",
-  "workspaceId": "senkolib",
-  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
-  "purpose": "Apresentar um produto ou linha por meio de conteúdo audiovisual, complementado por informações textuais que contextualizam suas características e diferenciais.",
+  "rationale": "O vídeo ocupa a área superior e estabelece o destaque visual. O selo sobreposto conecta visualmente a mídia ao conteúdo textual, enquanto o alinhamento centralizado e a hierarquia tipográfica organizam a leitura do título e da descrição.",
+  "kind": "libraryAnalysis",
   "mainStructure": "Hero",
+  "descriptiveName": "Hero com Vídeo Superior e Selo Circular Sobreposto",
+  "workspaceId": "senkolib",
   "updatedAt": "2026-11-05T16:46:32.710Z",
   "id": "current",
-  "layoutId": "section-2",
-  "updatedByName": "Maicon Santos Silva",
-  "version": 1,
-  "limitations": "Depende de mídia adequada para diferentes proporções de tela. A reprodução automática em loop pode causar distrações; recomenda-se considerar preferências de movimento reduzido, legibilidade e alternativas caso o vídeo não seja reproduzido.",
   "tags": [
     "hero",
     "video",
@@ -24,5 +15,14 @@
     "responsivo",
     "reproducao-automatica",
     "loop"
-  ]
+  ],
+  "purpose": "Apresentar um produto ou linha por meio de conteúdo audiovisual, complementado por informações textuais que contextualizam suas características e diferenciais.",
+  "whenToUse": "Indicado para produtos com vídeos demonstrativos ou institucionais, como ferramentas, eletrodomésticos e equipamentos, quando a apresentação audiovisual pode complementar uma mensagem principal objetiva.",
+  "updatedByName": "Maicon Santos Silva",
+  "updatedBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "version": 1,
+  "layoutId": "section-2",
+  "createdBy": "l3fblWaGsrNGsV6CBjnQKA2TyzA2",
+  "limitations": "Depende de mídia adequada para diferentes proporções de tela. A reprodução automática em loop pode causar distrações; recomenda-se considerar preferências de movimento reduzido, legibilidade e alternativas caso o vídeo não seja reproduzido.",
+  "whatIsIt": "Seção de destaque composta por um vídeo horizontal no topo, selo circular centralizado e sobreposto à transição entre áreas, seguido de marca, título e descrição alinhados verticalmente."
 }

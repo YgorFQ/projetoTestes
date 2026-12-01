@@ -1,14 +1,18 @@
 {
-  "updatedAt": "2026-11-05T16:44:29.625Z",
-  "workspaceId": "senkolib",
-  "whatIsIt": "Seção dividida entre uma imagem de destaque e uma área textual com título, descrição e opções de blocos com ícones ou listas. Os estilos são alternativas de composição, escolhidas durante a edição, com remoção dos elementos não utilizados.",
-  "kind": "libraryAnalysis",
-  "purpose": "Relacionar a representação visual do produto às suas características, benefícios ou funcionalidades, permitindo escolher o formato textual mais adequado à quantidade e ao tipo de informação disponível.",
-  "rationale": "A divisão em duas áreas estabelece uma relação direta entre imagem e explicação. A hierarquia tipográfica organiza as informações, enquanto as variações de listas e blocos com ícones oferecem diferentes formas de agrupamento. A seleção de apenas um estilo complementar evita redundância e excesso visual.",
-  "descriptiveName": "Split com Imagem Lateral e Variações de Conteúdo Textual",
+  "limitations": "Manter todas as variações simultaneamente pode gerar excesso de informações e prejudicar a hierarquia visual. Listas extensas e descrições longas podem desequilibrar as colunas. Em telas menores, é importante verificar a legibilidade e a organização vertical dos elementos.",
+  "updatedByName": "Ygor Ferreira",
+  "version": 1,
   "createdAt": "2026-11-05T16:44:29.625Z",
-  "layoutId": "section-46",
+  "kind": "libraryAnalysis",
+  "rationale": "A divisão em duas áreas estabelece uma relação direta entre imagem e explicação. A hierarquia tipográfica organiza as informações, enquanto as variações de listas e blocos com ícones oferecem diferentes formas de agrupamento. A seleção de apenas um estilo complementar evita redundância e excesso visual.",
+  "purpose": "Relacionar a representação visual do produto às suas características, benefícios ou funcionalidades, permitindo escolher o formato textual mais adequado à quantidade e ao tipo de informação disponível.",
+  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
   "mainStructure": "Split",
+  "whenToUse": "Indicado para destacar uma característica ou um conjunto de informações relacionadas a uma imagem, como funções de uma lavadora, recursos de um eletrodoméstico ou detalhes de fabricação. A escolha entre descrição, ícones e listas depende do conteúdo disponível.",
+  "workspaceId": "senkolib",
+  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
+  "id": "current",
+  "updatedAt": "2026-11-05T16:44:29.625Z",
   "tags": [
     "split",
     "imagem-lateral",
@@ -18,11 +22,7 @@
     "layout-reversivel",
     "responsivo"
   ],
-  "limitations": "Manter todas as variações simultaneamente pode gerar excesso de informações e prejudicar a hierarquia visual. Listas extensas e descrições longas podem desequilibrar as colunas. Em telas menores, é importante verificar a legibilidade e a organização vertical dos elementos.",
-  "updatedBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "whenToUse": "Indicado para destacar uma característica ou um conjunto de informações relacionadas a uma imagem, como funções de uma lavadora, recursos de um eletrodoméstico ou detalhes de fabricação. A escolha entre descrição, ícones e listas depende do conteúdo disponível.",
-  "id": "current",
-  "createdBy": "0CgDxMIM5qaJ8aTHfveyKk7jfl83",
-  "updatedByName": "Ygor Ferreira",
-  "version": 1
+  "whatIsIt": "Seção dividida entre uma imagem de destaque e uma área textual com título, descrição e opções de blocos com ícones ou listas. Os estilos são alternativas de composição, escolhidas durante a edição, com remoção dos elementos não utilizados.",
+  "layoutId": "section-46",
+  "descriptiveName": "Split com Imagem Lateral e Variações de Conteúdo Textual"
 }
