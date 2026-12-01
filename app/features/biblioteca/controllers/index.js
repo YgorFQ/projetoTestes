@@ -1156,7 +1156,7 @@ function senkoFirebaseCreationError(error, fallback) {
   var code = String(error && error.code || '').replace('functions/', '');
   if (code === 'already-exists') return 'Ja existe outro item com esse nome.';
   if (code === 'permission-denied' || code === 'unauthenticated') {
-    return 'Sua conta nao tem permissao para criar este conteudo.';
+    return 'O Firebase recusou a criação. Confira o cargo da conta e se as regras do histórico foram publicadas no projeto correto. Seu rascunho foi preservado.';
   }
   return error && error.message ? error.message : fallback;
 }
@@ -1208,25 +1208,26 @@ function senkoInitFirebaseCreationControls() {
       var html = document.getElementById('addHtml').value;
       var css = document.getElementById('addCss').value;
 
-      senkoSetCreationButtonState(layoutButton, true, 'Salvando...');
-      repository.saveLayout({
-        id: null,
-        name: name,
-        tags: tags,
-        html: html,
-        css: css,
-        baseRevisionId: null
-      }).then(function () {
-        senkoSetCreationButtonState(layoutButton, false, 'Layout salvo');
-        setTimeout(function () {
-          closeAddModal();
+      if (!window.SenkoLibraryHistory) { alert('O registro da criação não está disponível. Atualize a página.'); return; }
+      window.SenkoLibraryHistory.requestUpdate(function (description) {
+        senkoSetCreationButtonState(layoutButton, true, 'Salvando...');
+        return repository.saveLayout({
+          id: null,
+          name: name,
+          tags: tags,
+          html: html,
+          css: css,
+          baseRevisionId: null,
+          updateDescription: description
+        }).then(function (result) {
           senkoSetCreationButtonState(layoutButton, false, 'Salvar layout');
-        }, 400);
-      }).catch(function (error) {
-        var message = senkoFirebaseCreationError(error, 'Erro ao criar o layout.');
-        senkoSetCreationButtonState(layoutButton, false, 'Salvar layout');
-        alert(message);
-      });
+          return result;
+        }).catch(function (error) {
+          var message = senkoFirebaseCreationError(error, 'Erro ao criar o layout.');
+          senkoSetCreationButtonState(layoutButton, false, 'Salvar layout');
+          throw new Error(message);
+        });
+      }, closeAddModal, { creation: true });
     });
   }
 
@@ -1244,25 +1245,25 @@ function senkoInitFirebaseCreationControls() {
         return;
       }
 
-      senkoSetCreationButtonState(variantButton, true, 'Salvando...');
-      repository.saveVariant(parent.id, {
-        id: null,
-        name: name,
-        html: html,
-        css: css,
-        baseRevisionId: null
-      }).then(function () {
-        senkoSetCreationButtonState(variantButton, false, 'Variacao salva');
-        setTimeout(function () {
-          closeNewVariantModal();
-          closeVariantsModal();
+      if (!window.SenkoLibraryHistory) { alert('O registro da criação não está disponível. Atualize a página.'); return; }
+      window.SenkoLibraryHistory.requestUpdate(function (description) {
+        senkoSetCreationButtonState(variantButton, true, 'Salvando...');
+        return repository.saveVariant(parent.id, {
+          id: null,
+          name: name,
+          html: html,
+          css: css,
+          baseRevisionId: null,
+          updateDescription: description
+        }).then(function (result) {
           senkoSetCreationButtonState(variantButton, false, 'Salvar variacao');
-        }, 400);
-      }).catch(function (error) {
-        var message = senkoFirebaseCreationError(error, 'Erro ao criar a variacao.');
-        senkoSetCreationButtonState(variantButton, false, 'Salvar variacao');
-        alert(message);
-      });
+          return result;
+        }).catch(function (error) {
+          var message = senkoFirebaseCreationError(error, 'Erro ao criar a variacao.');
+          senkoSetCreationButtonState(variantButton, false, 'Salvar variacao');
+          throw new Error(message);
+        });
+      }, function () { closeNewVariantModal(); closeVariantsModal(); }, { creation: true });
     });
   }
 }

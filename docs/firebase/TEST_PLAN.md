@@ -69,7 +69,15 @@ admin e tentativa de promover owner sem permissao.
   revisao ausente, conteudo divergente, imutabilidade para owner/admin/editor,
   visitante bloqueado, contador independente das variacoes e reinicio diario.
 - Abrir Historico: lista decrescente, legado identificado, icone administrativo
-  visivel e indisponivel, fechamento restaura foco e so a caixa interna rola.
+  habilitado somente para owner no Firebase. Owner corrige descricoes e
+  confirma por linha; descricao/data/versao/codigo originais permanecem iguais.
+  Admin/editor nao corrigem registros antigos nem pelo SDK diretamente.
+  Fechamento restaura foco e so a caixa interna rola.
+- Campo de registro ocupa toda a caixa; orientacao fica abaixo do titulo,
+  sem rotulo adicional. Ctrl+A, apagar, colar e editar nao removem o prefixo
+  YYYY-MM-DD -. O prefixo sozinho nao conta como descricao valida.
+- Criacao abre Registrar criacao com data protegida e Criacao da secao editavel;
+  owner/admin/editor conseguem criar com texto personalizado e salvar atualizacoes.
 - Salvar sem mudanca nao abre modal. Alterar nome/tags/HTML/CSS abre registro;
   descricao obrigatoria; X/Escape preserva editor e nao salva. Check confirma
   uma vez, desabilita controles e fecha ambos somente em sucesso.

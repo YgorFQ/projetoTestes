@@ -6,12 +6,12 @@
   "schemaVersion": 1,
   "featureId": "biblioteca",
   "workspaceId": "senkolib",
-  "exportedAt": "2026-12-01T13:20:41.088Z",
-  "dataVersion": 125,
+  "exportedAt": "2026-11-04T12:02:47.945Z",
+  "dataVersion": 50,
   "counts": {
-    "bibliotecaLayouts": 37,
-    "bibliotecaVariants": 10,
-    "bibliotecaAnalyses": 34,
+    "bibliotecaLayouts": 38,
+    "bibliotecaVariants": 11,
+    "bibliotecaAnalyses": 2,
     "copyBaseTemplates": 1
   }
 };

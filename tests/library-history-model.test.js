@@ -13,6 +13,8 @@ const entries = [
 const ordered = context.window.SenkoLibraryHistory.orderedEntries(entries);
 assert.deepEqual(Array.from(ordered, e => e.id), ['next', 'ten', 'two', 'old']);
 assert.equal(entries[0].id, 'old', 'Ordenar a tela nao deve alterar o snapshot recebido.');
+assert.equal(context.window.SenkoLibraryHistory.datePrefix('2026-12-01T02:59:59Z'), '2026-11-30 - ');
+assert.equal(context.window.SenkoLibraryHistory.datePrefix('2026-12-01T03:00:00Z'), '2026-12-01 - ');
 
 const repositoryContext = { window: { SenkoStaticBackup: { features: { biblioteca: {
   history: { '["a"]': [{ id: 'one', description: 'Original' }], '["a","v"]': [{ id: 'variant' }] }

@@ -38,7 +38,9 @@ function namedData(id, name, extra = {}) {
 function revisionData(resourceId, revisionId, kind, name) {
   return {
     ...(kind === 'collectionLayout' ? {} : { calver: '2026.08.15', historyDay: 20260815,
-      historySequence: 0, description: 'Criação da seção' }),
+      historySequence: 0, description: 'Criação da seção',
+      descriptionCorrection: 'Seção de exemplo', descriptionCorrectionVersion: 1,
+      descriptionCorrectedAt: timestamp, descriptionCorrectedBy: 'owner-fixture' }),
     revisionId,
     resourceId,
     workspaceId: sourceWorkspaceId,
@@ -227,6 +229,9 @@ async function main() {
     assert(history.data().description === 'Criação da seção' && history.data().calver === '2026.08.15',
       'O historico CalVer nao foi restaurado.');
     assert(layout.data().historySequence === 0, 'O contador CalVer nao foi restaurado.');
+    assert(history.data().descriptionCorrection === 'Seção de exemplo' &&
+      history.data().descriptionCorrectedAt instanceof Timestamp,
+      'A correcao e seu horario nao foram restaurados.');
     assert(group.exists && copyBase.exists && layout.exists && analysis.exists && variant.exists && collection.exists && internal.exists &&
       noteSection.exists && notePage.exists,
       'Um recurso esperado nao foi restaurado.');

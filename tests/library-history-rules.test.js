@@ -124,6 +124,52 @@ async function main() {
       name: 'Variante legada', baseRevisionId: old.currentRevisionId, updateDescription: 'Atualização do legado' });
     assert.equal((await read(variantPath)).historySequence, 0);
     assert.equal((await read(`${path}/revisions/${first.revisionId}`)).description, 'Criação da seção');
+    function setActor(role) {
+      window.SenkoFirebase.getClientContext = () => ({ db: env.authenticatedContext(role).firestore(),
+        firestore: sdk, user: { uid: role, displayName: role }, workspaceId: workspace });
+    }
+    for (const role of ['owner', 'admin', 'editor']) {
+      setActor(role);
+      const created = await writes.saveVersionedContent({ ...initial, name: 'Seção de ' + role,
+        updateDescription: 'Nova seção personalizada por ' + role });
+      const rolePath = `${root}/bibliotecaLayouts/${created.id}`;
+      assert.equal((await read(`${rolePath}/revisions/${created.revisionId}`)).description, 'Nova seção personalizada por ' + role);
+      const saved = await writes.saveVersionedContent({ ...initial, resourceId: created.id, name: 'Seção de ' + role,
+        html: 'Alterado por ' + role, baseRevisionId: created.revisionId, updateDescription: 'Alteração por ' + role });
+      assert.equal(saved.version, 2, role + ' precisa conseguir salvar atualizações');
+    }
+    setActor('owner');
+    const corrected = await writes.correctLibraryHistory({ layoutId: first.id, revisionId: first.revisionId,
+      description: 'Descrição corrigida', expectedCorrectionVersion: 0 });
+    assert.equal(corrected.correctionVersion, 1);
+    const originalAfterCorrection = await read(`${path}/revisions/${first.revisionId}`);
+    assert.equal(originalAfterCorrection.description, 'Criação da seção');
+    assert.equal(originalAfterCorrection.descriptionCorrection, 'Descrição corrigida');
+    assert.equal(originalAfterCorrection.createdAt.toMillis(), creation.createdAt.toMillis());
+    assert.equal(originalAfterCorrection.calver, creation.calver);
+    const correctionDataVersion = (await read(root)).dataVersion;
+    assert.equal((await writes.correctLibraryHistory({ layoutId: first.id, revisionId: first.revisionId,
+      description: 'Descrição corrigida', expectedCorrectionVersion: 1 })).unchanged, true);
+    assert.equal((await read(root)).dataVersion, correctionDataVersion);
+    await assert.rejects(writes.correctLibraryHistory({ layoutId: first.id, revisionId: first.revisionId,
+      description: 'Texto atrasado', expectedCorrectionVersion: 0 }), error => error.code === 'functions/aborted');
+    for (const role of ['admin', 'editor']) {
+      setActor(role);
+      await assert.rejects(writes.correctLibraryHistory({ layoutId: first.id, revisionId: first.revisionId,
+        description: 'Sem permissão', expectedCorrectionVersion: 1 }), error => error.code === 'functions/permission-denied');
+      const roleDb = env.authenticatedContext(role).firestore();
+      const batch = sdk.writeBatch(roleDb);
+      batch.update(sdk.doc(roleDb, `${path}/revisions/${first.revisionId}`), {
+        descriptionCorrection: 'Tentativa direta', descriptionCorrectionVersion: 2,
+        descriptionCorrectedAt: sdk.serverTimestamp(), descriptionCorrectedBy: role
+      });
+      batch.update(sdk.doc(roleDb, root), { dataVersion: sdk.increment(1) });
+      await assertFails(batch.commit());
+    }
+    setActor('owner');
+    await writes.correctLibraryHistory({ layoutId: first.id, variantId: variant.id,
+      revisionId: variant.revisionId, description: 'Correção da variante', expectedCorrectionVersion: 0 });
+    assert.equal((await read(`${variantPath}/revisions/${variant.revisionId}`)).descriptionCorrectionVersion, 1);
     console.log('Library history rules: atomicidade, CalVer, concorrência, legado e permissões OK');
   } finally { await env.cleanup(); }
 }

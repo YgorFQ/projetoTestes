@@ -48,6 +48,19 @@ novas. Publique `firestore:rules` antes de disponibilizar o frontend novo;
 o schema antigo recusa esses campos. Apos a publicacao, clientes antigos
 precisam atualizar a pagina para usar o registro de atualizacoes.
 
+O release `2026.12.01.3` acrescenta data protegida no campo, descricao de
+criacao personalizavel e correcoes administrativas exclusivas de owner. As
+Rules deste release tambem precisam ser publicadas: alterar somente os botoes
+nao concede escrita no backend. Mensagens permission-denied agora orientam
+conferir cargo e regras, sem atribuir toda recusa ao cargo da conta.
+
+Publicacao confirmada em `senkolibtestes` em 01/12/2026, 14:09 (UTC-03),
+somente `firestore:rules`. A leitura posterior do release `cloud.firestore`
+confirmou que o ruleset `110396aa-eb35-4f75-b167-4c2e1dd87fdf` corresponde
+integralmente ao arquivo local `firebase/firestore.rules`. Essa operacao nao
+publicou os arquivos do frontend no GitHub Pages nem gravou conteudo de teste
+no Firestore de producao. Atualize a pagina para usar o frontend atual.
+
 Se a CLI nao estiver autenticada, entre com uma conta autorizada no projeto
 `senkolibtestes` e entao publique somente as regras. Nao e necessario alterar
 cargos de membros ou migrar revisoes antigas. Em um terminal com Node:

@@ -26,7 +26,9 @@ GitHub Actions.
   Nome/tags/HTML/CSS sem mudanca nao geram save. O modal de registro confirma
   a descricao antes da transacao atomica de conteudo, revisao e contador.
   Rules validam data do commit em UTC-03, sequencia e correspondencia do
-  conteudo; nenhuma escrita administrativa de historico e oferecida.
+  conteudo. Owner pode corrigir somente a descricao exibida, com campos de
+  correcao e versao separados; os dados originais permanecem imutaveis. Rules
+  recusam esse fluxo para admin/editor. A correcao incrementa dataVersion.
 - Colecoes e grupos usam contador de versao.
 - Secoes e paginas de Notas usam contador de versao e reserva de nomes.
 - O template compartilhado do HTML Basico usa um singleton com contador de versao.

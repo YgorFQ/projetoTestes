@@ -178,8 +178,25 @@ service cloud.firestore {
         && revision.name == after.name && revision.tags == after.tags
         && revision.html == after.html && revision.css == after.css
         && revision.description is string && revision.description.trim().size() > 0
-        && revision.description.size() <= 2000
-        && (before.size() != 0 || revision.description == 'Criação da seção');
+        && revision.description.size() <= 2000;
+    }
+
+    // Somente a projecao textual pode ser corrigida pelo owner; o registro
+    // original (incluindo description, CalVer e createdAt) nunca muda.
+    function validHistoryCorrection(workspaceId) {
+      return isOwner(workspaceId)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'descriptionCorrection', 'descriptionCorrectionVersion',
+          'descriptionCorrectedAt', 'descriptionCorrectedBy'
+        ])
+        && request.resource.data.descriptionCorrection is string
+        && request.resource.data.descriptionCorrection.trim().size() > 0
+        && request.resource.data.descriptionCorrection.size() <= 2000
+        && request.resource.data.descriptionCorrectionVersion is int
+        && request.resource.data.descriptionCorrectionVersion == resource.data.get('descriptionCorrectionVersion', 0) + 1
+        && request.resource.data.descriptionCorrectedAt == request.time
+        && request.resource.data.descriptionCorrectedBy == request.auth.uid
+        && dataVersionAdvanced(workspaceId);
     }
 
     function validVersionedCreate(workspaceId, resourceId, kind) {
@@ -655,7 +672,8 @@ service cloud.firestore {
           allow create: if isMember(workspaceId)
             && validRevision(request.resource.data, workspaceId, layoutId, revisionId, 'libraryLayout')
             && getAfter(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)).data.currentRevisionId == revisionId;
-          allow update: if false;
+          allow update: if validHistoryCorrection(workspaceId)
+            && get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)).data.get('deleting', false) == false;
           allow delete: if isMember(workspaceId)
             && get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)).data.deleting == true;
         }
@@ -688,7 +706,9 @@ service cloud.firestore {
             allow create: if isMember(workspaceId)
               && validRevision(request.resource.data, workspaceId, variantId, revisionId, 'libraryVariant')
               && getAfter(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/variants/$(variantId)).data.currentRevisionId == revisionId;
-            allow update: if false;
+            allow update: if validHistoryCorrection(workspaceId)
+              && get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)).data.get('deleting', false) == false
+              && get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/variants/$(variantId)).data.get('deleting', false) == false;
             allow delete: if isMember(workspaceId) && (
               get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)/variants/$(variantId)).data.deleting == true
               || get(/databases/$(database)/documents/workspaces/$(workspaceId)/bibliotecaLayouts/$(layoutId)).data.deleting == true

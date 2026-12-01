@@ -186,7 +186,8 @@
         if (!bibliotecaHistory[key]) bibliotecaHistory[key] = [];
         // Projecao publica: nunca exporta autoria nem codigo de revisoes antigas.
         bibliotecaHistory[key].push({ id: data.revisionId || segments[segments.length - 1],
-          calver: data.calver || '', description: data.description || '',
+          calver: data.calver || '', description: data.descriptionCorrection || data.description || '',
+          corrected: Boolean(data.descriptionCorrection),
           createdAt: data.createdAt || null, legacy: !data.calver });
         return;
       }

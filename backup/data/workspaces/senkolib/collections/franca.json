@@ -1,17 +1,17 @@
 {
+  "groupId": "selecao-francesa",
+  "nameKey": "franca",
+  "workspaceId": "senkolib",
+  "updatedBy": "legacy-import",
   "tags": [
     "catalogo"
   ],
-  "groupId": "selecao-francesa",
-  "workspaceId": "senkolib",
-  "createdAt": "2026-08-15T15:14:08.186Z",
-  "nameKey": "franca",
-  "name": "França",
-  "updatedBy": "legacy-import",
-  "updatedByName": "Importacao inicial",
-  "createdBy": "legacy-import",
   "legacyId": "franca",
+  "createdAt": "2026-08-15T15:14:08.186Z",
+  "updatedAt": "2026-08-15T15:14:08.186Z",
+  "name": "França",
+  "updatedByName": "Importacao inicial",
   "id": "franca",
   "version": 1,
-  "updatedAt": "2026-08-15T15:14:08.186Z"
+  "createdBy": "legacy-import"
 }

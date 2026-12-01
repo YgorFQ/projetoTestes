@@ -196,7 +196,7 @@
     var historyDay = year * 10000 + month * 100 + day;
     var historySequence = existing && existing.historyDay === historyDay
       ? Number(existing.historySequence) + 1 : 0;
-    var text = existing ? String(description || '').trim() : 'Criação da seção';
+    var text = description === undefined && !existing ? 'Criação da seção' : String(description || '').trim();
     if (!text || text.length > 2000) {
       throw appError('invalid-argument', 'Descreva as alterações em até 2.000 caracteres.');
     }
@@ -361,6 +361,55 @@
               }
               throw error;
             });
+          }
+          throw error;
+        });
+      });
+    });
+  }
+
+  // Corrige apenas a descricao apresentada. Codigo, autoria, data e descricao
+  // originais permanecem intocados, inclusive para owner.
+  function correctLibraryHistory(data) {
+    return withContext(function (context) {
+      var base = refs(context);
+      var layoutId = cleanId(data.layoutId, 'ID do layout');
+      var path = 'bibliotecaLayouts/' + layoutId;
+      if (data.variantId) path += '/variants/' + cleanId(data.variantId, 'ID da variacao');
+      var resourceRef = base.sdk.doc(base.workspace, path);
+      var revisionRef = base.sdk.doc(resourceRef, 'revisions', cleanId(data.revisionId, 'ID da revisao'));
+      var description = cleanText(data.description, 'Descricao', 2000).trim();
+      if (!description) throw appError('invalid-argument', 'Preencha a descrição da atualização.');
+      return base.sdk.runTransaction(context.db, function (transaction) {
+        return Promise.all([transaction.get(base.member), transaction.get(resourceRef), transaction.get(revisionRef)])
+          .then(function (snapshots) {
+            if (!snapshots[0].exists() || snapshots[0].data().role !== 'owner') {
+              throw appError('permission-denied', 'Somente proprietários podem corrigir o histórico.');
+            }
+            if (!snapshots[1].exists() || snapshots[1].data().deleting || !snapshots[2].exists()) {
+              throw appError('not-found', 'Este registro não está mais disponível.');
+            }
+            var revision = snapshots[2].data();
+            var expected = Number(data.expectedCorrectionVersion || 0);
+            if (Number(revision.descriptionCorrectionVersion || 0) !== expected) {
+              throw appError('aborted', 'Outro proprietário corrigiu este registro. Seu texto foi preservado.');
+            }
+            if (description === (revision.descriptionCorrection || revision.description || '')) return { unchanged: true };
+            transaction.update(revisionRef, {
+              descriptionCorrection: description,
+              descriptionCorrectionVersion: expected + 1,
+              descriptionCorrectedAt: base.sdk.serverTimestamp(),
+              descriptionCorrectedBy: context.user.uid
+            });
+            transaction.set(base.workspace, { dataVersion: base.sdk.increment(1),
+              updatedAt: base.sdk.serverTimestamp(), updatedBy: context.user.uid }, { merge: true });
+            return { correctionVersion: expected + 1 };
+          });
+      }).catch(function (error) {
+        if (error.code !== 'permission-denied') throw error;
+        return base.sdk.getDoc(revisionRef).then(function (latest) {
+          if (latest.exists() && Number(latest.data().descriptionCorrectionVersion || 0) !== Number(data.expectedCorrectionVersion || 0)) {
+            throw appError('aborted', 'Outro proprietário corrigiu este registro. Seu texto foi preservado.');
           }
           throw error;
         });
@@ -1187,6 +1236,7 @@
   }
 
   window.SenkoFirestoreWrites = {
+    correctLibraryHistory: correctLibraryHistory,
     saveVersionedContent: saveVersionedContent,
     saveCopyBaseTemplate: saveCopyBaseTemplate,
     saveLibraryAnalysis: saveLibraryAnalysis,

@@ -21,7 +21,7 @@ const MANAGED_COLLECTIONS = [
   'settings',
   'nameReservations'
 ];
-const TIMESTAMP_FIELDS = new Set(['createdAt', 'updatedAt']);
+const TIMESTAMP_FIELDS = new Set(['createdAt', 'updatedAt', 'descriptionCorrectedAt']);
 
 function parseArgs(argv) {
   const options = {
@@ -355,6 +355,16 @@ function validateDocument(entry, data, sourceWorkspaceId) {
           localDate.toISOString().slice(0, 10).replaceAll('-', '') !== day) {
         throw new Error(`${entry.filePath}: dia CalVer nao corresponde ao horario do registro.`);
       }
+    }
+  }
+  if (entry.type.startsWith('library') && entry.type.endsWith('Revision') &&
+      ['descriptionCorrection', 'descriptionCorrectionVersion', 'descriptionCorrectedAt', 'descriptionCorrectedBy']
+        .some(field => data[field] !== undefined)) {
+    if (typeof data.descriptionCorrection !== 'string' || !data.descriptionCorrection.trim() ||
+        data.descriptionCorrection.length > 2000 || !Number.isSafeInteger(data.descriptionCorrectionVersion) ||
+        data.descriptionCorrectionVersion < 1 || !Number.isFinite(Date.parse(data.descriptionCorrectedAt)) ||
+        typeof data.descriptionCorrectedBy !== 'string' || !data.descriptionCorrectedBy) {
+      throw new Error(`${entry.filePath}: correcao administrativa invalida.`);
     }
   }
 }

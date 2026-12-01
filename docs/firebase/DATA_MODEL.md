@@ -221,7 +221,7 @@ de ate 400 referencias.
 
 Nas novas revisoes de Biblioteca/variacoes, adicionam-se `calver`, `historyDay`,
 `historySequence` e `description` (1 a 2.000 caracteres apos trim). A criacao
-usa `Criacao da secao` com acentos no valor persistido. Atualizacoes precisam
+oferece `Criacao da secao` com acentos como frase inicial editavel. Atualizacoes precisam
 de descricao fornecida no modal; a infraestrutura recusa descricao em branco.
 O dia e o contador sao calculados dentro da transacao com base no recurso.
 As Rules conferem UTC-03 a partir de request.time, incremento correto,
@@ -232,8 +232,22 @@ Registros legados sem esses campos continuam legiveis e nao sao reescritos.
 O primeiro save novo inicia o contador do dia. O snapshot publico adiciona
 `biblioteca.history`, indexado por JSON.stringify([layoutId]) ou
 JSON.stringify([layoutId, variantId]); cada resumo leva apenas `id`, `calver`,
-`description`, `createdAt` e `legacy`. Autoria e codigo antigo ficam de fora.
+`description`, `createdAt`, `legacy` e `corrected`. Autoria e codigo antigo ficam de fora.
 Esses campos nao se aplicam a revisoes de layouts internos de Colecoes.
+
+Proprietarios podem corrigir a apresentacao de uma descricao, inclusive de um
+registro legado, pelo writer `correctLibraryHistory`. A revisao original nunca
+e reescrita: mudam somente `descriptionCorrection` (1 a 2.000 caracteres),
+`descriptionCorrectionVersion` (+1), `descriptionCorrectedAt` (serverTimestamp)
+e `descriptionCorrectedBy` (UID owner). A transacao confere membro, recurso,
+revisao e versao de correcao; incrementa dataVersion na mesma operacao. Rules
+permitem esses quatro campos somente a owner e recusam qualquer modificacao
+da descricao, data, autor, codigo ou CalVer originais. O resumo publico mostra
+a correcao vigente com corrected=true, sem metadados administrativos.
+
+O prefixo YYYY-MM-DD - e de apresentacao, derivado da data original; nao e
+digitado nem enviado como parte de description/descriptionCorrection. Novos
+registros usam o dia validado no commit; corrigir uma descricao mantem sua data.
 
 ## Notas da equipe
 

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-08-15T15:14:08.167Z",
-  "legacyId": "colecao-pedro",
-  "updatedByName": "Importacao inicial",
-  "workspaceId": "senkolib",
-  "updatedBy": "legacy-import",
   "version": 1,
+  "updatedBy": "legacy-import",
+  "name": "Coleção Pedro",
+  "updatedByName": "Importacao inicial",
+  "legacyId": "colecao-pedro",
+  "workspaceId": "senkolib",
   "createdBy": "legacy-import",
   "id": "colecao-pedro",
+  "nameKey": "colecao pedro",
   "createdAt": "2026-08-15T15:14:08.167Z",
-  "groupId": "pedro",
-  "name": "Coleção Pedro",
+  "updatedAt": "2026-08-15T15:14:08.167Z",
   "tags": [],
-  "nameKey": "colecao pedro"
+  "groupId": "pedro"
 }

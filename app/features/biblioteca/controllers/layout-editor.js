@@ -310,7 +310,7 @@
       return 'Ja existe outro item com esse nome.';
     }
     if (code === 'permission-denied' || code === 'unauthenticated') {
-      return 'Sua conta nao tem permissao para salvar este conteudo.';
+      return 'O Firebase recusou o salvamento. Confira o cargo da conta e se as regras do histórico foram publicadas no projeto correto. O rascunho foi preservado.';
     }
     return error && error.message ? error.message : fallback;
   }

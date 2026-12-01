@@ -6,8 +6,8 @@
   "schemaVersion": 1,
   "featureId": "colecoes",
   "workspaceId": "senkolib",
-  "exportedAt": "2026-12-01T13:20:41.088Z",
-  "dataVersion": 125,
+  "exportedAt": "2026-11-04T12:02:47.945Z",
+  "dataVersion": 50,
   "counts": {
     "collections": 5,
     "collectionLayouts": 53,

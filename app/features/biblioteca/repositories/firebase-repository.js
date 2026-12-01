@@ -209,7 +209,9 @@
       function (documents) {
         callback(documents.map(function (item) {
           return { id: item.revisionId || item.id, calver: item.calver || '',
-            description: item.description || '', createdAt: item.createdAt,
+            description: item.descriptionCorrection || item.description || '', createdAt: item.createdAt,
+            correctionVersion: Number(item.descriptionCorrectionVersion || 0),
+            corrected: Boolean(item.descriptionCorrection),
             legacy: !item.calver };
         }));
       }, onError);
@@ -221,6 +223,14 @@
     watchCopyBase: watchCopyBase,
     watchAnalysis: watchAnalysis,
     watchHistory: watchHistory,
+    correctHistory: function (data) {
+      return window.SenkoFirestoreWrites.correctLibraryHistory(data).catch(function (error) {
+        if (error.code === 'permission-denied') {
+          throw new Error('O Firebase recusou a correção. Confira o cargo de proprietário e se as regras atualizadas do histórico foram publicadas. Seu texto foi preservado.');
+        }
+        throw error;
+      });
+    },
     watchVariantsForLayouts: watchVariantsForLayouts,
     saveLayout: saveLayout,
     saveVariant: saveVariant,

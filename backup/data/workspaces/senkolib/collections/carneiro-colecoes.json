@@ -1,18 +1,18 @@
 {
-  "legacyId": "carneiro-colecoes",
-  "updatedBy": "legacy-import",
-  "version": 1,
-  "workspaceId": "senkolib",
-  "createdBy": "legacy-import",
-  "updatedAt": "2026-08-15T15:14:08.211Z",
-  "updatedByName": "Importacao inicial",
   "id": "carneiro-colecoes",
+  "updatedBy": "legacy-import",
   "nameKey": "ygor colecoes",
+  "groupId": "ygor",
   "name": "Ygor Coleções",
+  "updatedAt": "2026-08-15T15:14:08.211Z",
   "createdAt": "2026-08-15T15:14:08.211Z",
+  "version": 1,
   "tags": [
     "Responsivo",
     "adaptativos"
   ],
-  "groupId": "ygor"
+  "updatedByName": "Importacao inicial",
+  "createdBy": "legacy-import",
+  "workspaceId": "senkolib",
+  "legacyId": "carneiro-colecoes"
 }

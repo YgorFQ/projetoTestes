@@ -51,14 +51,20 @@ banco, e o GitHub nao participa de criar, editar ou excluir conteudo.
   maior a direita; a barra ordena Historico de alteracoes, Salvar, Copiar HTML,
   Copiar CSS, Excluir, download e fechar. O preview usa controles centralizados
   e paineis compactos.
-- historico individual por layout e variacao: criacao automatica, descricao
+- historico individual por layout e variacao: registro de criacao, descricao
   obrigatoria antes de confirmar cada atualizacao real e CalVer diario no
   horario de Sao Paulo (UTC-03). Sem mudanca real nao ha modal nem versao nova.
   X fecha so o registro e preserva o editor; sucesso fecha ambos. Falhas mantem
   codigo e descricao. Os modais superiores bloqueiam o inferior e retêm foco.
   Apenas a caixa interna do historico rola; os registros sao ordenados do mais
-  recente ao mais antigo. Originais sao imutaveis para todos os cargos; o icone
-  administrativo e visivel, mas fica indisponivel ate definir esse fluxo.
+  recente ao mais antigo. Originais sao imutaveis para todos os cargos.
+  Proprietarios podem corrigir apenas a descricao exibida pelo lapis do
+  historico, sem alterar o original. Admin/editor registram novas atualizacoes,
+  mas nao corrigem registros anteriores. O modo publico nao permite correcao.
+  O campo de registro ocupa toda a caixa interna. Orientacao fica abaixo do
+  titulo, sem rotulo adicional. O prefixo YYYY-MM-DD - e gerado no fuso de
+  Sao Paulo e protegido contra alteracao, inclusive ao apagar ou colar texto.
+  A criacao abre o mesmo fluxo com Criacao da secao como frase inicial editavel.
 - oferece **Mais informações** em cada card: prévia do layout à esquerda e
   análise de leitura à direita, com nome descritivo, estrutura principal,
   explicação, finalidade, motivo, uso, limitações e tags;
@@ -145,7 +151,10 @@ destrutiva ou descricao fabricada. Colecoes mantem o contrato anterior.
 O historico publico e o resumo do ultimo backup, sem UID, nome do autor ou
 HTML/CSS antigos. Registros completos continuam no snapshot tecnico. Ao
 excluir uma secao inteira, a limpeza existente remove tambem suas revisoes;
-nao existe exclusao individual de registro nem edicao administrativa.
+nao existe exclusao individual de registro. Correcoes administrativas mantem
+`description` intacta e guardam `descriptionCorrection`, versao otimista,
+horario e autor separados. Essa correcao incrementa `dataVersion` junto com
+a revisao corrigida, mas nao cria novo CalVer nem muda HTML/CSS.
 
 O HTML Basico e um singleton versionado, nao um layout com revisoes. O editor
 envia `expectedVersion`; o primeiro salvamento cria o documento e os seguintes
