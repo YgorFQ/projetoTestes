@@ -82,6 +82,16 @@ admin e tentativa de promover owner sem permissao.
   descricao obrigatoria; X/Escape preserva editor e nao salva. Check confirma
   uma vez, desabilita controles e fecha ambos somente em sucesso.
 - Simular conflito/permissao/rede: codigo e descricao continuam preenchidos.
+- `node tests/library-write-deadline.test.js`: segundo save depois de cinco
+  minutos, sessao perdida sem espera por login, SDK/leitura pendente, prazo de
+  30 segundos, retry tardio recusado, nova tentativa apos recuperar conexao e
+  commit tardio sem duplicar registro com revisao-base antiga.
+  O teste executa tambem o controller real do modal com uma escrita pendente:
+  confirma bloqueio inicial, liberacao de campo/check/X ao vencer prazo,
+  descricao preservada, modal ainda aberto e sucesso depois da recuperacao.
+- Rede que nao resolve a Promise: apos o prazo, modal libera campo, confirmacao
+  e X, preservando CSS e descricao. Nao mostrar sucesso nem fechar os modais;
+  a mensagem orienta conferir o historico por possivel commit ja enviado.
 - Durante modal superior, editor e pagina ficam inert; Tab/Shift+Tab ficam no
   modal e o foco retorna ao acionador ao cancelar. Validar claro/escuro/mobile.
 - Modo static mostra somente resumo do ultimo backup; nao permite save.

@@ -124,6 +124,28 @@
     });
   }
 
+  // Saves interativos nao devem ficar enfileirados esperando um proximo login.
+  // O deadline cobre inclusive rede/SDK sem resposta. Nao cancela um commit ja
+  // enviado: a mensagem exige conferir o historico antes de repetir a tentativa.
+  function withLibraryWriteDeadline(operation) {
+    var expired = false;
+    var deadline = Date.now() + 30000;
+    var timer;
+    var timeoutError = appError('save-timeout',
+      'Não foi possível confirmar o salvamento em 30 segundos. Seu rascunho foi preservado. Confira a conexão e o histórico antes de tentar novamente: uma operação já enviada pode ter sido concluída.');
+    function assertActive() { if (expired || Date.now() >= deadline) throw timeoutError; }
+    var timeout = new Promise(function (_, reject) {
+      timer = setTimeout(function () { expired = true; reject(timeoutError); }, 30000);
+    });
+    var work = Promise.resolve().then(function () {
+      assertActive();
+      // getClientContext valida a sessao agora; nao aguarda whenAuthorized.
+      var context = window.SenkoFirebase.getClientContext();
+      return operation(context, assertActive);
+    });
+    return Promise.race([work, timeout]).finally(function () { clearTimeout(timer); });
+  }
+
   function refs(context) {
     var sdk = context.firestore;
     var workspace = sdk.doc(context.db, 'workspaces/' + context.workspaceId);
@@ -216,7 +238,10 @@
   // apenas colecao, pai e escopo da reserva, mantendo uma unica implementacao
   // do protocolo de salvamento.
   function saveVersionedContent(data) {
-    return withContext(function (context) {
+    var isLibraryWrite = data.kind === 'libraryLayout' || data.kind === 'libraryVariant';
+    var execute = isLibraryWrite ? withLibraryWriteDeadline : withContext;
+    return execute(function (context, checkDeadline) {
+      var assertActive = checkDeadline || function () {};
       var base = refs(context);
       var target = resolveVersioned(context, data);
       var resourceId = data.resourceId
@@ -241,6 +266,7 @@
         );
 
         return base.sdk.runTransaction(context.db, function (transaction) {
+          assertActive();
           var reads = [
             transaction.get(base.member),
             transaction.get(resourceRef),
@@ -249,6 +275,7 @@
           if (target.parentRef) reads.push(transaction.get(target.parentRef));
 
           return Promise.all(reads).then(function (snapshots) {
+            assertActive();
             requireMemberSnapshot(snapshots[0]);
             var resourceSnapshot = snapshots[1];
             var reservationSnapshot = snapshots[2];
@@ -340,6 +367,7 @@
 
             if (existing && existing.nameKey && existing.nameKey !== nameKey) {
               return reservationId(target.scope, existing.nameKey).then(function (oldKey) {
+                assertActive();
                 transaction.delete(base.sdk.doc(
                   base.workspace,
                   'nameReservations',
@@ -355,6 +383,7 @@
           // Releitura so classifica o conflito; nunca refaz o save com uma base nova.
           if ((target.kind === 'libraryLayout' || target.kind === 'libraryVariant') &&
               baseRevisionId && String(error.code || '').indexOf('permission-denied') !== -1) {
+            assertActive();
             return base.sdk.getDoc(resourceRef).then(function (latest) {
               if (latest.exists() && latest.data().currentRevisionId !== baseRevisionId) {
                 throw appError('aborted', 'Outra pessoa salvou uma versão mais recente. Seu rascunho foi preservado.');
@@ -371,7 +400,7 @@
   // Corrige apenas a descricao apresentada. Codigo, autoria, data e descricao
   // originais permanecem intocados, inclusive para owner.
   function correctLibraryHistory(data) {
-    return withContext(function (context) {
+    return withLibraryWriteDeadline(function (context, assertActive) {
       var base = refs(context);
       var layoutId = cleanId(data.layoutId, 'ID do layout');
       var path = 'bibliotecaLayouts/' + layoutId;
@@ -381,8 +410,10 @@
       var description = cleanText(data.description, 'Descricao', 2000).trim();
       if (!description) throw appError('invalid-argument', 'Preencha a descrição da atualização.');
       return base.sdk.runTransaction(context.db, function (transaction) {
+        assertActive();
         return Promise.all([transaction.get(base.member), transaction.get(resourceRef), transaction.get(revisionRef)])
           .then(function (snapshots) {
+            assertActive();
             if (!snapshots[0].exists() || snapshots[0].data().role !== 'owner') {
               throw appError('permission-denied', 'Somente proprietários podem corrigir o histórico.');
             }
@@ -407,6 +438,7 @@
           });
       }).catch(function (error) {
         if (error.code !== 'permission-denied') throw error;
+        assertActive();
         return base.sdk.getDoc(revisionRef).then(function (latest) {
           if (latest.exists() && Number(latest.data().descriptionCorrectionVersion || 0) !== Number(data.expectedCorrectionVersion || 0)) {
             throw appError('aborted', 'Outro proprietário corrigiu este registro. Seu texto foi preservado.');

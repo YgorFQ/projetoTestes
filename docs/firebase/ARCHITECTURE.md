@@ -19,6 +19,11 @@ GitHub Actions.
 ## Decisoes principais
 
 - Digitar altera apenas o rascunho local.
+- Salvar layouts/variacoes e corrigir historico tem prazo de confirmacao de
+  30 segundos e valida sessao imediatamente por getClientContext, sem aguardar
+  whenAuthorized. Prazo vencido recusa callbacks/retries tardios e libera os
+  controles preservando rascunhos. Nao cancela commit em voo; antes de repetir,
+  conferir historico. save-timeout e local e nao muda o modo global de dados.
 - **Salvar** executa uma transacao no Firestore.
 - Listeners do Firestore entregam o save aos outros computadores em tempo real.
 - HTML e CSS usam revisao imutavel por save.

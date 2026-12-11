@@ -1,6 +1,17 @@
 SENKOLIB - CONTEXTO COMPLETO PARA TRANSFERENCIA ENTRE INSTANCIAS DO CODEX
 =======================================================================
 
+ATUALIZACAO 2026-12-11 - SALVAMENTO SEM ESPERA INFINITA
+
+- Biblioteca usa getClientContext no inicio de saves/correcoes de historico;
+  nao aguarda whenAuthorized quando a sessao perde autorizacao.
+- Limite local de 30s libera a interface com erro e preserva os rascunhos.
+  Callbacks/retries transacionais expirados nao gravam. Commit ja enviado pode
+  concluir: mensagem exige conferir historico antes de repetir, sem retry
+  automatico nem sucesso sem confirmacao. save-timeout nao altera modo global.
+- Regressao deterministica: tests/library-write-deadline.test.js. Frontend
+  2026.12.11.1. Essa correcao nao altera Security Rules nem publica GitHub Pages.
+
 ATUALIZACAO 2026-12-01 - HISTORICO DA BIBLIOTECA
 
 - Layouts e variacoes possuem historico descritivo, usando revisions existentes.

@@ -303,6 +303,7 @@
 
   function getSaveErrorMessage(error, fallback) {
     var code = String(error && error.code || '').replace('functions/', '');
+    if (code === 'save-timeout') return error.message;
     if (code === 'aborted') {
       return 'Outra pessoa salvou uma versao mais recente. Seu rascunho foi preservado.';
     }
@@ -639,6 +640,7 @@
         return result;
       }).catch(function (error) {
         setBusy(false);
+        setStatus(getSaveErrorMessage(error, 'Erro ao salvar o layout.'));
         throw new Error(getSaveErrorMessage(error, 'Erro ao salvar o layout.'));
       });
       return;
@@ -713,6 +715,7 @@
         return result;
       }).catch(function (error) {
         setBusy(false);
+        setStatus(getSaveErrorMessage(error, 'Erro ao salvar a variacao.'));
         throw new Error(getSaveErrorMessage(error, 'Erro ao salvar a variacao.'));
       });
       return;

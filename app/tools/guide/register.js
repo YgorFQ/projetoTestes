@@ -900,6 +900,7 @@
             'Uma nova secao abre Registrar criacao com Criacao da secao como texto inicial editavel. Criacao e atualizacao mostram o prefixo YYYY-MM-DD - protegido; apenas a frase pode ser alterada.',
             'O textarea ocupa toda a caixa interna, sem rotulo visivel adicional. A orientacao fica abaixo do titulo. X retorna ao editor sem perder o rascunho; o check confirma o salvamento.',
             'Sem alteracoes reais, Salvar nao abre o registro nem gera revisao. Erro de salvamento preserva codigo e descricao.',
+            'Salvar nao espera um proximo login. Se nao houver confirmacao em 30 segundos, o modal libera o campo e mostra erro mantendo os rascunhos. Confira conexao e historico antes de repetir: um commit ja enviado pode ter concluido. A interface nao faz save automatico nem informa sucesso sem resposta.',
             'CalVer e automatico por recurso, no horario de Sao Paulo (UTC-03): YYYY.MM.DD, YYYY.MM.DD.1, YYYY.MM.DD.2. O contador reinicia no novo dia e as Rules validam a data do commit.',
             'Conteudo e historico sao gravados na mesma transacao. Proprietarios usam o lapis do historico para corrigir descricoes, confirmando cada correcao no check da linha. Admin/editor nao corrigem registros existentes, mas podem registrar novas atualizacoes.',
             'Uma correcao guarda texto, versao, horario e UID administrativos separados. Descricao original, codigo, data, autor e CalVer originais permanecem preservados. O backup publico mostra a descricao corrigida, sem UID.',

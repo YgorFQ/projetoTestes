@@ -7,7 +7,7 @@
     "prototype"
   ],
   "counts": {
-    "official": 141,
+    "official": 142,
     "generated": 245,
     "prototype": 5
   },
@@ -1562,6 +1562,10 @@
     },
     {
       "path": "tests/library-layout-download.test.js",
+      "status": "official"
+    },
+    {
+      "path": "tests/library-write-deadline.test.js",
       "status": "official"
     },
     {

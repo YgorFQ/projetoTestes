@@ -148,6 +148,14 @@ Uma corrida nao refaz o save sobre a base nova: recusa o segundo save e
 preserva seu rascunho. Revisoes antigas continuam legadas, sem migracao
 destrutiva ou descricao fabricada. Colecoes mantem o contrato anterior.
 
+Salvamentos e correcoes do historico da Biblioteca verificam a sessao atual
+sem aguardar uma autorizacao futura. A espera por confirmacao tem limite de
+30 segundos; falha devolve os controles e preserva codigo e descricao, sem
+declarar sucesso. O usuario deve conferir o historico antes de repetir porque
+um commit ja enviado pode concluir tardiamente. Tentativas transacionais
+iniciadas ou retomadas apos o prazo nao gravam; um timeout nao cancela um
+commit que ja foi enviado. O frontend nunca repete o save automaticamente.
+
 O historico publico e o resumo do ultimo backup, sem UID, nome do autor ou
 HTML/CSS antigos. Registros completos continuam no snapshot tecnico. Ao
 excluir uma secao inteira, a limpeza existente remove tambem suas revisoes;
